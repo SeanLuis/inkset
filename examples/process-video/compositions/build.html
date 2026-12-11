@@ -1,0 +1,120 @@
+<template>
+  <style>
+    @font-face { font-family: "Archivo"; src: url("assets/fonts/Archivo-400.ttf"); font-weight: 400; }
+    @font-face { font-family: "Archivo"; src: url("assets/fonts/Archivo-800.ttf"); font-weight: 800; }
+    #root { position: absolute; inset: 0; font-family: "Archivo", sans-serif; overflow: hidden; }
+    #bd-bg { position: absolute; inset: 0; background: #2e5bff; }
+    #bd-paper { position: absolute; inset: 0; background: #f3f3ef; opacity: 0; }
+    #bd-black { position: absolute; inset: 0; background: #0b0c0d; clip-path: circle(0px at 560px 540px); }
+    #bd-svg { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+    .bd-g { fill: none; stroke: #f3f3ef; stroke-dasharray: 1 2; stroke-dashoffset: 1; }
+    #bd-read { position: absolute; right: 110px; bottom: 90px; height: 200px; width: 760px; overflow: hidden; text-align: right; }
+    #bd-reel { position: absolute; right: 0; top: 0; width: 760px; }
+    .bd-num { height: 200px; line-height: 200px; font-size: 190px; font-weight: 800; letter-spacing: -0.04em; color: #f3f3ef; }
+    #bd-name { position: absolute; left: 1000px; top: 400px; font-size: 172px; font-weight: 800; letter-spacing: -0.05em; line-height: 1; color: #0b0c0d; white-space: nowrap; }
+    .bd-ch { display: inline-block; }
+    #bd-sub { position: absolute; left: 1008px; top: 600px; font-size: 44px; color: #2e5bff; font-weight: 800; }
+  </style>
+  <div id="root" data-composition-id="build" data-width="1920" data-height="1080">
+    <div id="bd-bg"></div>
+    <div id="bd-paper"></div>
+    <div id="bd-black"></div>
+    <svg id="bd-svg" viewBox="0 0 1920 1080" aria-hidden="true">
+      <g id="bd-cam">
+        <path class="bd-g" id="bd-base" d="M0 0H200" pathLength="1" stroke-width="0.07" />
+        <path class="bd-g" id="bd-arc" d="M8 0A8 8 0 0 0 7.5895 -2.5298" pathLength="1" stroke-width="0.12" />
+        <g id="bd-tilt">
+          <path id="bd-pa" d="M15 -11L9 -5L0 -5A5 5 0 0 0 -5 0A5 5 0 0 0 0 5L8 5L2 11L0 11A11 11 0 0 1 -11 0A11 11 0 0 1 0 -11Z" pathLength="1" fill="#0b0c0d" fill-opacity="0" stroke="#f3f3ef" stroke-width="0.22" stroke-dasharray="1 2" stroke-dashoffset="1" />
+          <g id="bd-copy"><path id="bd-pb" d="M15 -11L9 -5L0 -5A5 5 0 0 0 -5 0A5 5 0 0 0 0 5L8 5L2 11L0 11A11 11 0 0 1 -11 0A11 11 0 0 1 0 -11Z" fill="#0b0c0d" opacity="0" /></g>
+          <g id="bd-ga">
+            <circle class="bd-g" id="bd-r5" cx="0" cy="0" r="5" pathLength="1" stroke-width="0.09" />
+            <circle class="bd-g" id="bd-r11" cx="0" cy="0" r="11" pathLength="1" stroke-width="0.09" />
+            <path class="bd-g bd-tan" d="M-200 -11H200" pathLength="1" stroke-width="0.07" />
+            <path class="bd-g bd-tan" d="M-200 -5H200" pathLength="1" stroke-width="0.07" />
+            <path class="bd-g bd-tan" d="M-200 5H200" pathLength="1" stroke-width="0.07" />
+            <path class="bd-g bd-tan" d="M-200 11H200" pathLength="1" stroke-width="0.07" />
+            <path class="bd-g bd-cut" d="M-196 200L204 -200" pathLength="1" stroke-width="0.09" />
+            <path class="bd-g bd-cut" d="M-187 200L213 -200" pathLength="1" stroke-width="0.09" />
+          </g>
+          <g id="bd-gb">
+            <circle class="bd-g bd-gbd" cx="26" cy="-8" r="5" pathLength="1" stroke-width="0.09" />
+            <circle class="bd-g bd-gbd" cx="26" cy="-8" r="11" pathLength="1" stroke-width="0.09" />
+            <path class="bd-g bd-gbd" d="M-200 3H200" pathLength="1" stroke-width="0.07" />
+            <path class="bd-g bd-gbd" d="M-200 -3H200" pathLength="1" stroke-width="0.07" />
+            <path class="bd-g bd-gbd" d="M-200 -13H200" pathLength="1" stroke-width="0.07" />
+            <path class="bd-g bd-gbd" d="M-200 -19H200" pathLength="1" stroke-width="0.07" />
+            <path class="bd-g bd-gbd" d="M-186 200L214 -200" pathLength="1" stroke-width="0.09" />
+            <path class="bd-g bd-gbd" d="M-195 200L205 -200" pathLength="1" stroke-width="0.09" />
+            <path class="bd-g bd-gbd" d="M-191.2 58.8L191.2 -58.8" pathLength="1" stroke-width="0.07" />
+            <path id="bd-crossB" d="M25 -8H27M26 -9V-7" stroke="#f3f3ef" stroke-width="0.14" opacity="0" />
+          </g>
+          <g id="bd-sa" opacity="0" fill="none" stroke="#f3f3ef" stroke-width="0.09"><circle cx="0" cy="0" r="5" /><circle cx="0" cy="0" r="11" /></g>
+          <g id="bd-sb" opacity="0" fill="none" stroke="#f3f3ef" stroke-width="0.09"><circle cx="26" cy="-8" r="5" /><circle cx="26" cy="-8" r="11" /></g>
+          <circle id="bd-mid" cx="13" cy="-4" r="0.55" fill="#f3f3ef" />
+          <path id="bd-cross" d="M-1 0H1M0 -1V1" stroke="#f3f3ef" stroke-width="0.14" />
+          <path class="bd-g" id="bd-axis" d="M0 0H200" pathLength="1" stroke-width="0.07" />
+        </g>
+      </g>
+    </svg>
+    <div id="bd-read"><div id="bd-reel">
+      <div class="bd-num">R11 · R5</div><div class="bd-num">6 u</div><div class="bd-num">45°</div><div class="bd-num">180°</div><div class="bd-num">1 : 3</div>
+    </div></div>
+    <div id="bd-name"><span class="bd-ch">H</span><span class="bd-ch">A</span><span class="bd-ch">N</span><span class="bd-ch">D</span><span class="bd-ch">O</span><span class="bd-ch">F</span><span class="bd-ch">F</span></div>
+    <div id="bd-sub">Relay athletics · one ink</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#bd-cam", { x: 960, y: 540, scale: 45, svgOrigin: "0 0" });
+    gsap.set("#bd-name .bd-ch, #bd-sub", { opacity: 0 });
+    // Arcs around A, seen from very close.
+    tl.fromTo("#bd-cross", { scale: 0, svgOrigin: "0 0" }, { scale: 1, svgOrigin: "0 0", duration: 0.3, ease: "back.out(2)" }, 0);
+    tl.to("#bd-r5", { strokeDashoffset: 0, duration: 0.4, ease: "power2.inOut" }, 0.15);
+    tl.to("#bd-r11", { strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut" }, 0.35);
+    tl.fromTo("#bd-read", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 0.3);
+    // Tangents shoot past the frame; the camera backs off to show the arms.
+    tl.to(".bd-tan", { strokeDashoffset: 0, duration: 0.3, ease: "power3.out", stagger: 0.06 }, 0.85);
+    tl.to("#bd-cam", { scale: 26, x: 760, y: 560, duration: 0.9, ease: "power3.inOut" }, 0.85);
+    tl.to("#bd-reel", { y: -200, duration: 0.25, ease: "power3.out" }, 0.95);
+    // 45-degree cuts slash across.
+    tl.to(".bd-cut", { strokeDashoffset: 0, duration: 0.2, ease: "power3.out", stagger: 0.12 }, 1.5);
+    tl.to("#bd-reel", { y: -400, duration: 0.25, ease: "power3.out" }, 1.5);
+    // The outline draws, then fills.
+    tl.to("#bd-pa", { strokeDashoffset: 0, duration: 0.6, ease: "power2.inOut" }, 1.8);
+    tl.to("#bd-pa", { fillOpacity: 1, duration: 0.15 }, 2.4);
+    tl.to("#bd-pa", { attr: { "stroke-width": 0 }, duration: 0.15 }, 2.45);
+    // The copy spins 180 degrees about the midpoint.
+    tl.fromTo("#bd-mid", { scale: 0, svgOrigin: "13 -4" }, { scale: 1, svgOrigin: "13 -4", duration: 0.25, ease: "back.out(2)" }, 2.5);
+    tl.to("#bd-pb", { opacity: 1, duration: 0.05 }, 2.65);
+    tl.to("#bd-copy", { rotation: 180, svgOrigin: "13 -4", duration: 0.7, ease: "power3.inOut" }, 2.7);
+    tl.to("#bd-reel", { y: -600, duration: 0.25, ease: "power3.out" }, 2.75);
+    tl.to("#bd-cam", { scale: 19, x: 960 - 13 * 19, y: 540 + 4 * 19, duration: 0.8, ease: "power3.inOut" }, 2.6);
+    tl.to(".bd-gbd", { strokeDashoffset: 0, duration: 0.3, ease: "power3.out", stagger: 0.03 }, 3.2);
+    tl.to("#bd-crossB", { opacity: 1, duration: 0.15 }, 3.3);
+    // Tilt 1:3, snapped.
+    tl.to("#bd-tilt", { rotation: -18.43495, svgOrigin: "0 0", duration: 0.6, ease: "expo.out" }, 3.8);
+    tl.to("#bd-reel", { y: -800, duration: 0.25, ease: "power3.out" }, 3.8);
+    tl.to("#bd-base, #bd-axis", { strokeDashoffset: 0, duration: 0.3 }, 3.7);
+    tl.to("#bd-arc", { strokeDashoffset: 0, duration: 0.5, ease: "expo.out" }, 3.8);
+    // Drawn circles become solid strokes so their start point leaves no seam.
+    tl.set("#bd-r5, #bd-r11", { opacity: 0 }, 0.85);
+    tl.set("#bd-sa", { opacity: 1 }, 0.85);
+    tl.set("circle.bd-gbd", { opacity: 0 }, 3.6);
+    tl.set("#bd-sb", { opacity: 1 }, 3.6);
+    tl.set("#bd-sa, #bd-sb", { opacity: 0 }, 4.45);
+    tl.set("#bd-r5, #bd-r11, circle.bd-gbd", { opacity: 1 }, 4.45);
+    // Guides retract; the table turns to paper; the name lands.
+    tl.to(".bd-g", { strokeDashoffset: -1, duration: 0.35, ease: "power2.in" }, 4.5);
+    tl.to("#bd-mid, #bd-cross, #bd-crossB, #bd-read", { opacity: 0, duration: 0.2 }, 4.5);
+    tl.to("#bd-pa", { attr: { "stroke-width": 0 }, duration: 0.2 }, 4.5);
+    tl.to("#bd-cam", { scale: 15, x: 560 - 11.07 * 15, y: 540 + 7.9 * 15, duration: 0.8, ease: "power3.inOut" }, 4.6);
+    tl.to("#bd-paper", { opacity: 1, duration: 0.4, ease: "power2.inOut" }, 4.75);
+    tl.fromTo("#bd-name .bd-ch", { opacity: 0, y: 120, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out", stagger: 0.05 }, 5.1);
+    tl.fromTo("#bd-sub", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 5.6);
+    tl.to("#bd-name, #bd-sub", { opacity: 0, x: 200, filter: "blur(12px)", duration: 0.25, ease: "power3.in" }, 7.15);
+    // Flood to black: the mark turns to paper and centres for the next scene.
+    tl.to("#bd-cam", { scale: 18, x: 960 - 11.07 * 18, y: 540 + 7.9 * 18, duration: 0.4, ease: "power3.inOut" }, 7.1);
+    tl.fromTo("#bd-black", { clipPath: "circle(0px at 560px 540px)" }, { clipPath: "circle(2300px at 560px 540px)", duration: 0.45, ease: "power3.in" }, 7.05);
+    tl.to("#bd-pa, #bd-pb", { fill: "#f3f3ef", duration: 0.35, ease: "power2.inOut" }, 7.1);
+    window.__timelines["build"] = tl;
+  </script>
+</template>

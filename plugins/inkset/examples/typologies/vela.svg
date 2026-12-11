@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
+<title id="title">Vela. Wordmark, symbol and combination mark</title>
+<desc id="desc">Compares the word Vela, a symbol of two open pages and the combination of both.</desc>
+<rect width="900" height="310" fill="#F7F4E9"/>
+<text x="30" y="43" fill="#153F3B" font-family="Arial, sans-serif" font-size="27">Vela · Three ways to identify a library</text>
+<path d="M30 65H870 M270 85V262 M515 85V262" fill="none" stroke="#B2BDB1"/>
+<text x="30" y="106" fill="#153F3B" font-family="Arial, sans-serif" font-size="20">Wordmark</text>
+<text x="294" y="106" fill="#153F3B" font-family="Arial, sans-serif" font-size="20">Symbol</text>
+<text x="539" y="106" fill="#153F3B" font-family="Arial, sans-serif" font-size="20">Combination mark</text>
+<g transform="translate(30 141) scale(1.9)"><g transform="translate(0 0) scale(1)"><path fill="#153F3B" fill-rule="evenodd" d="M0 0H7L15 24L23 0H30L18 33H12Z"/></g><g transform="translate(29 0) scale(1)"><path fill="#153F3B" fill-rule="evenodd" d="M24 23H6Q7 28 12 28Q17 28 19 25L24 28Q20 34 12 34Q0 34 0 21Q0 8 12 8Q24 8 24 21Z M6 18H18Q17 13 12 13Q7 13 6 18Z"/></g><g transform="translate(57 0) scale(1)"><path fill="#153F3B" fill-rule="evenodd" d="M0 0H6V33H0Z"/></g><g transform="translate(67 0) scale(1)"><path fill="#153F3B" fill-rule="evenodd" d="M1 12Q6 8 13 8Q23 8 23 18V33H17V30Q13 34 8 34Q0 34 0 26Q0 18 12 18H17Q17 13 12 13Q7 13 4 16Z M17 22H12Q6 22 6 26Q6 29 10 29Q17 29 17 23Z"/></g></g>
+<g transform="translate(302 141) scale(2.1)"><path fill="#153F3B" fill-rule="evenodd" d="M0 1Q9 1 14 7V30Q8 24 0 24Z M18 7Q23 1 32 1V24Q24 24 18 30Z"/></g>
+<g transform="translate(540 142) scale(1.95)"><path fill="#153F3B" fill-rule="evenodd" d="M0 1Q9 1 14 7V30Q8 24 0 24Z M18 7Q23 1 32 1V24Q24 24 18 30Z"/></g>
+<g transform="translate(620 149) scale(1.55)"><g transform="translate(0 0) scale(1)"><path fill="#153F3B" fill-rule="evenodd" d="M0 0H7L15 24L23 0H30L18 33H12Z"/></g><g transform="translate(29 0) scale(1)"><path fill="#153F3B" fill-rule="evenodd" d="M24 23H6Q7 28 12 28Q17 28 19 25L24 28Q20 34 12 34Q0 34 0 21Q0 8 12 8Q24 8 24 21Z M6 18H18Q17 13 12 13Q7 13 6 18Z"/></g><g transform="translate(57 0) scale(1)"><path fill="#153F3B" fill-rule="evenodd" d="M0 0H6V33H0Z"/></g><g transform="translate(67 0) scale(1)"><path fill="#153F3B" fill-rule="evenodd" d="M1 12Q6 8 13 8Q23 8 23 18V33H17V30Q13 34 8 34Q0 34 0 26Q0 18 12 18H17Q17 13 12 13Q7 13 4 16Z M17 22H12Q6 22 6 26Q6 29 10 29Q17 29 17 23Z"/></g></g>
+<text x="30" y="246" fill="#536760" font-family="Arial, sans-serif" font-size="16">The drawn name.</text>
+<text x="294" y="246" fill="#536760" font-family="Arial, sans-serif" font-size="16">The standalone mark.</text>
+<text x="539" y="246" fill="#536760" font-family="Arial, sans-serif" font-size="16">The symbol and the name in one lockup.</text>
+<text x="30" y="291" fill="#536760" font-family="Arial, sans-serif" font-size="14">Inkset teaching example. The name and symbol in the third drawing are the same masters.</text>
+</svg>

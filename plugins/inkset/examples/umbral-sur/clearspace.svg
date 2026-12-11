@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" role="img" aria-labelledby="umbralsur-title"><title id="umbralsur-title">Umbral Sur clear space</title>
+<rect width="720" height="230" fill="#F4F6F3"/>
+<text x="30" y="38" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1F4D3F" font-weight="700">Ideal: 2u</text>
+<rect x="30" y="60" width="120" height="120" fill="none" stroke="#5A3E9B" stroke-dasharray="3 3"/>
+<g transform="translate(40 70) scale(1.2500) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H80V48A32 32 0 0 0 16 48V88ZM24 88V48A24 24 0 0 1 72 48V80H64V48A16 16 0 0 0 32 48V88Z"/></g>
+<rect x="150" y="70" width="4" height="100" fill="#1F4D3F"/>
+<text x="280" y="38" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1F4D3F" font-weight="700">Minimum: 1u</text>
+<rect x="285" y="65" width="110" height="110" fill="none" stroke="#5A3E9B" stroke-dasharray="3 3"/>
+<g transform="translate(290 70) scale(1.2500) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H80V48A32 32 0 0 0 16 48V88ZM24 88V48A24 24 0 0 1 72 48V80H64V48A16 16 0 0 0 32 48V88Z"/></g>
+<rect x="395" y="70" width="4" height="100" fill="#1F4D3F"/>
+<text x="530" y="38" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5A3E9B" font-weight="700">Too tight</text>
+<rect x="535" y="65" width="110" height="110" fill="none" stroke="#5A3E9B" stroke-dasharray="3 3"/>
+<g transform="translate(540 70) scale(1.2500) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H80V48A32 32 0 0 0 16 48V88ZM24 88V48A24 24 0 0 1 72 48V80H64V48A16 16 0 0 0 32 48V88Z"/></g>
+<rect x="641.25" y="70" width="4" height="100" fill="#1F4D3F"/>
+<text x="30" y="216" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">Measured from the ink, never from the SVG edge. The rule stands for any neighbour: text, edge, photo.</text>
+</svg>

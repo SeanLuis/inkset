@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="umbralsur-title umbralsur-desc"><title id="umbralsur-title">Umbral Sur construction sheet</title><desc id="umbralsur-desc">The master outline on its 4-unit grid with radii, band, channel and step dimensions.</desc>
+<rect width="960" height="600" fill="#F4F6F3"/>
+<text x="72" y="64" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#1F4D3F" font-weight="700">Umbral Sur · construction</text>
+<text x="72" y="92" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1F4D3F">Master units; 1u = 4. The delivered SVG is cropped to the ink box.</text>
+<g id="umbralsur-guides"><path d="M72 120v320 M88 120v320 M104 120v320 M120 120v320 M136 120v320 M152 120v320 M168 120v320 M184 120v320 M200 120v320 M216 120v320 M232 120v320 M248 120v320 M264 120v320 M280 120v320 M296 120v320 M312 120v320 M328 120v320 M344 120v320 M360 120v320 M376 120v320 M392 120v320 M72 120h320 M72 136h320 M72 152h320 M72 168h320 M72 184h320 M72 200h320 M72 216h320 M72 232h320 M72 248h320 M72 264h320 M72 280h320 M72 296h320 M72 312h320 M72 328h320 M72 344h320 M72 360h320 M72 376h320 M72 392h320 M72 408h320 M72 424h320 M72 440h320" stroke="#C9D3CC" stroke-width="1" fill="none"/><path d="M72 280h320 M232 120v320" stroke="#5A3E9B" stroke-dasharray="4 5" fill="none"/></g>
+<g id="umbralsur-mark"><g transform="translate(72 120) scale(4.0000) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H80V48A32 32 0 0 0 16 48V88ZM24 88V48A24 24 0 0 1 72 48V80H64V48A16 16 0 0 0 32 48V88Z"/></g></g>
+<g id="umbralsur-annotations">
+<circle cx="232" cy="280" r="4" fill="#5A3E9B"/>
+<path d="M232 280L110.38 158.38" stroke="#5A3E9B" stroke-width="1.5"/>
+<text x="103.55" y="155.55" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5A3E9B" font-weight="600" text-anchor="end">R 10u</text>
+<path d="M72 264H104 M72 259v10 M104 259v10" stroke="#5A3E9B" stroke-width="1.5" fill="none"/><text x="88" y="255" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5A3E9B" font-weight="600" text-anchor="middle">2u</text>
+<path d="M104 310H136 M104 305v10 M136 305v10" stroke="#5A3E9B" stroke-width="1.5" fill="none"/><text x="120" y="301" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5A3E9B" font-weight="600" text-anchor="middle">2u</text>
+<path d="M406 376V440 M401 376h10 M401 440h10" stroke="#5A3E9B" stroke-width="1.5" fill="none"/><text x="416" y="413" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5A3E9B" font-weight="600">4u</text>
+<path d="M342 408V440 M337 408h10 M337 440h10" stroke="#5A3E9B" stroke-width="1.5" fill="none"/><text x="352" y="429" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5A3E9B" font-weight="600">2u</text>
+</g>
+<text x="512" y="160" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5A3E9B" font-weight="700">1</text>
+<text x="536" y="160" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#1F4D3F" font-weight="700">Two arcs, one centre</text>
+<text x="536" y="184" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1F4D3F">Outer radii 10u and 6u, centre (48, 48).</text>
+<text x="512" y="232" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5A3E9B" font-weight="700">2</text>
+<text x="536" y="232" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#1F4D3F" font-weight="700">Band equals channel</text>
+<text x="536" y="256" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1F4D3F">Each band and the channel between them measure 2u.</text>
+<text x="512" y="304" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5A3E9B" font-weight="700">3</text>
+<text x="536" y="304" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#1F4D3F" font-weight="700">A step on the right</text>
+<text x="536" y="328" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1F4D3F">Right feet stop 4u and 2u above the base.</text>
+<text x="512" y="376" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5A3E9B" font-weight="700">4</text>
+<text x="536" y="376" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#1F4D3F" font-weight="700">Tangent joins</text>
+<text x="536" y="400" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1F4D3F">Every arc meets its vertical where the radius is horizontal.</text>
+<text x="512" y="448" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5A3E9B" font-weight="700">5</text>
+<text x="536" y="448" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#1F4D3F" font-weight="700">Clear space</text>
+<text x="536" y="472" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1F4D3F">Ideal 2u (one band), minimum 1u, from the ink.</text>
+<text x="72" y="570" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">Edition 2.0 · fictional case · generated by generate.py</text>
+</svg>

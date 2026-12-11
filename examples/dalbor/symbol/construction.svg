@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title"><title id="title">DALBOR symbol construction</title>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="60" y="74" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#111111">DALBOR</text>
+<text x="60" y="104" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#555555">Stage 4 · symbol F: construction and measurements (from generate.py)</text>
+<text x="1540" y="74" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="end" fill="#555555">SYMBOL F · PROPOSED, AWAITING APPROVAL</text>
+<path d="M60 124H1540" stroke="#111111" stroke-width="1.5"/>
+<path d="M140 230V646M192 230V646M244 230V646M296 230V646M348 230V646M400 230V646M452 230V646M504 230V646M556 230V646M608 230V646M660 230V646M712 230V646M140 230H712M140 282H712M140 334H712M140 386H712M140 438H712M140 490H712M140 542H712M140 594H712M140 646H712" stroke="#2E5BFF" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+<text x="166" y="222" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="middle" fill="#2E5BFF">0</text>
+<text x="218" y="222" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="middle" fill="#2E5BFF">1</text>
+<text x="270" y="222" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="middle" fill="#2E5BFF">2</text>
+<text x="322" y="222" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="middle" fill="#2E5BFF">3</text>
+<text x="374" y="222" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="middle" fill="#2E5BFF">4</text>
+<text x="426" y="222" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="middle" fill="#2E5BFF">5</text>
+<text x="478" y="222" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="middle" fill="#2E5BFF">6</text>
+<text x="530" y="222" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="middle" fill="#2E5BFF">7</text>
+<text x="582" y="222" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="middle" fill="#2E5BFF">8</text>
+<text x="634" y="222" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="middle" fill="#2E5BFF">9</text>
+<text x="686" y="222" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="middle" fill="#2E5BFF">10</text>
+<text x="130" y="260" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="end" fill="#2E5BFF">0</text>
+<text x="130" y="312" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="end" fill="#2E5BFF">1</text>
+<text x="130" y="364" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="end" fill="#2E5BFF">2</text>
+<text x="130" y="416" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="end" fill="#2E5BFF">3</text>
+<text x="130" y="468" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="end" fill="#2E5BFF">4</text>
+<text x="130" y="520" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="end" fill="#2E5BFF">5</text>
+<text x="130" y="572" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="end" fill="#2E5BFF">6</text>
+<text x="130" y="624" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="end" fill="#2E5BFF">7</text>
+<path fill="#000000" fill-opacity="0.9" d="M0 0 H104 V416 H0ZM156 0 H260 V416 H156ZM312 0 H416 V260 A52 52 0 0 0 468 312 H572 V416 H468 A156 156 0 0 1 312 260Z" transform="translate(140 230)"/>
+<circle cx="608" cy="490" r="5" fill="#E0301E"/>
+<circle cx="608" cy="490" r="156" fill="none" stroke="#E0301E" stroke-width="1" stroke-dasharray="5 4"/>
+<circle cx="608" cy="490" r="52" fill="none" stroke="#E0301E" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="618" y="468" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="400" text-anchor="start" fill="#E0301E">C (9, 5)</text>
+<path d="M608 490L735.79 579.48M608 490V438" stroke="#E0301E" stroke-width="1.3"/>
+<text x="743.79" y="593.48" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="400" text-anchor="start" fill="#E0301E">R 3 m</text>
+<text x="616" y="430" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="400" text-anchor="start" fill="#E0301E">r 1 m</text>
+<path d="M140 686L244 686M140 680V692M244 680V692" stroke="#E0301E" stroke-width="1.3" fill="none"/><text x="192" y="706" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="400" text-anchor="middle" fill="#E0301E">2 m</text>
+<path d="M244 686L296 686M244 680V692M296 680V692" stroke="#E0301E" stroke-width="1.3" fill="none"/><text x="270" y="706" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="400" text-anchor="middle" fill="#E0301E">1 m</text>
+<path d="M140 732L712 732M140 726V738M712 726V738" stroke="#E0301E" stroke-width="1.3" fill="none"/><text x="426" y="752" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="400" text-anchor="middle" fill="#E0301E">11 m</text>
+<path d="M90 230L90 646M84 230H96M84 646H96" stroke="#E0301E" stroke-width="1.3" fill="none"/><text x="80" y="442" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="400" text-anchor="end" fill="#E0301E">8 m</text>
+<path d="M608 666L712 666M608 660V672M712 660V672" stroke="#E0301E" stroke-width="1.3" fill="none"/><text x="660" y="688" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="400" text-anchor="middle" fill="#E0301E">tail 2 m</text>
+<text x="830" y="200" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#111111">Measurements</text>
+<text x="830" y="234" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111111">Module m</text>
+<text x="1030" y="234" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">1/8 of the height; at 16 / 24 / 32 px m = 2 / 3 / 4 px</text>
+<text x="830" y="262" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111111">Ink box</text>
+<text x="1030" y="262" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">11 × 8 m</text>
+<text x="830" y="290" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111111">Rows</text>
+<text x="1030" y="290" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">3, each 2 m wide, straight ends</text>
+<text x="830" y="318" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111111">Paths between rows</text>
+<text x="1030" y="318" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">1 m</text>
+<text x="830" y="346" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111111">Turn of the last row</text>
+<text x="1030" y="346" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">C (9, 5); R 3 m and r 1 m, concentric: the row stays 2 m</text>
+<text x="830" y="374" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111111">Tail</text>
+<text x="1030" y="374" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">leaves the turn at x = 9 m, ends flat at x = 11 m (2 m)</text>
+<text x="830" y="402" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111111">Thinnest ink</text>
+<text x="1030" y="402" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">2 m (rows and tail)</text>
+<text x="830" y="430" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111111">Narrowest white</text>
+<text x="1030" y="430" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">1 m (the paths between rows)</text>
+<text x="830" y="458" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111111">Curves</text>
+<text x="1030" y="458" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">two arcs on C; all other edges on the module grid</text>
+<text x="830" y="516" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#111111">Rebuild in an empty file</text>
+<text x="830" y="546" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">1. Draw a grid of 11 × 8 squares (m).</text>
+<text x="830" y="572" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">2. Rows 1 and 2: rectangles x 0–2 and 3–5, full height.</text>
+<text x="830" y="598" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">3. Row 3: x 6–8 from the top down to y = 5.</text>
+<text x="830" y="624" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">4. Turn: quarter rings on C (9, 5), radii 1 and 3, to y = 6 and 8.</text>
+<text x="830" y="650" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">5. Tail: rectangle x 9–11, y 6–8. Union all, one ink.</text>
+<text x="60" y="780" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="700" text-anchor="start" fill="#111111">Master at 120 · 64 · 32 · 16 px</text>
+<path fill="#000000" d="M0 0 H30 V120 H0ZM45 0 H75 V120 H45ZM90 0 H120 V75 A15 15 0 0 0 135 90 H165 V120 H135 A45 45 0 0 1 90 75Z" transform="translate(60 800)"/>
+<path fill="#000000" d="M0 0 H16 V64 H0ZM24 0 H40 V64 H24ZM48 0 H64 V40 A8 8 0 0 0 72 48 H88 V64 H72 A24 24 0 0 1 48 40Z" transform="translate(265.0 856)"/>
+<path fill="#000000" d="M0 0 H8 V32 H0ZM12 0 H20 V32 H12ZM24 0 H32 V20 A4 4 0 0 0 36 24 H44 V32 H36 A12 12 0 0 1 24 20Z" transform="translate(393.0 888)"/>
+<path fill="#000000" d="M0 0 H4 V16 H0ZM6 0 H10 V16 H6ZM12 0 H16 V10 A2 2 0 0 0 18 12 H22 V16 H18 A6 6 0 0 1 12 10Z" transform="translate(477.0 904)"/>
+<text x="60" y="970" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#777777">The grid is for rebuilding and checking only; reproduce from masters/dalbor-symbol.svg.</text>
+</svg>

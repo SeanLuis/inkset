@@ -1,0 +1,21 @@
+{
+  "brand": "HANDOFF",
+  "status": "propuesta",
+  "palette": {
+    "ink": "#000000",
+    "paper": "#FFFFFF"
+  },
+  "files": {
+    "masters/handoff.svg": {
+      "role": "one-color",
+      "min_size": 16,
+      "padding": 0
+    },
+    "symbol-study.svg": {
+      "role": "sheet"
+    },
+    "routes.svg": {
+      "role": "sheet"
+    }
+  }
+}

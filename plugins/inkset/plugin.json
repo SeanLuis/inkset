@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "inkset",
+  "version": "3.0.0",
+  "description": "Design marks, build their SVG masters and document the identity for the people who will apply it."
+}

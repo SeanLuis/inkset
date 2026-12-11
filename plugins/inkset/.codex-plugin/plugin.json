@@ -1,0 +1,21 @@
+{
+  "name": "inkset",
+  "version": "3.0.0",
+  "description": "Design marks, build their SVG masters and document the identity for the people who will apply it.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Inkset",
+    "shortDescription": "Logos, detailed SVG masters and identity manuals, step by step.",
+    "category": "Design",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "brandColor": "#1F4D3F",
+    "defaultPrompt": [
+      "$inkset:method Teach me the visual identity process step by step.",
+      "$inkset:combination Design a combination mark for my brand.",
+      "$inkset:manual Document these masters."
+    ]
+  }
+}

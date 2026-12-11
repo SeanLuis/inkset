@@ -1,0 +1,12 @@
+{
+  "name": "inkset",
+  "owner": { "name": "Inkset" },
+  "plugins": [
+    {
+      "name": "inkset",
+      "source": "./plugins/inkset",
+      "description": "Design marks, build their SVG masters and document the identity for the people who will apply it.",
+      "category": "design"
+    }
+  ]
+}

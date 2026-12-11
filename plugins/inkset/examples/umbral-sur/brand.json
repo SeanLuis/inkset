@@ -1,0 +1,73 @@
+{
+  "brand": "umbralsur",
+  "name": "Umbral Sur",
+  "version": "2.0",
+  "id_prefix": "umbralsur-",
+  "unit": {
+    "u": 4,
+    "unit": "master units"
+  },
+  "palette": {
+    "ink": "#1F4D3F",
+    "paper": "#F4F6F3",
+    "annotation": "#5A3E9B",
+    "rule": "#C9D3CC",
+    "black": "#000000",
+    "misuse-low-contrast-ground": "#7F9A8E"
+  },
+  "type": {
+    "sheets": "Atkinson Hyperlegible (SIL OFL), fallback Segoe UI, Helvetica Neue, Arial"
+  },
+  "clear_space": {
+    "ideal_u": 2.0,
+    "minimum_u": 1.0,
+    "from": "ink"
+  },
+  "files": {
+    "symbol.svg": {
+      "role": "master",
+      "mark": "symbol",
+      "padding": 0,
+      "min_size": 24,
+      "micro": "symbol-micro.svg"
+    },
+    "negative.svg": {
+      "role": "negative",
+      "mark": "symbol",
+      "optical_variant": {
+        "of": "symbol.svg",
+        "max_delta": 0.8,
+        "reason": "inner radii +0.5 so light ink on dark does not spread"
+      }
+    },
+    "one-color.svg": {
+      "role": "one-color",
+      "mark": "symbol"
+    },
+    "symbol-micro.svg": {
+      "role": "positive",
+      "mark": "symbol",
+      "min_size": 12,
+      "optical_variant": {
+        "of": "symbol.svg",
+        "max_delta": 9,
+        "reason": "band and channel 10 instead of 8 below 24 px"
+      }
+    },
+    "construction.svg": {
+      "role": "sheet"
+    },
+    "reductions.svg": {
+      "role": "sheet"
+    },
+    "clearspace.svg": {
+      "role": "sheet"
+    },
+    "misuse.svg": {
+      "role": "sheet"
+    },
+    "applications.svg": {
+      "role": "sheet"
+    }
+  }
+}

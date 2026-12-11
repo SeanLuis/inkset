@@ -1,0 +1,20 @@
+{
+  "name": "inkset",
+  "interface": {
+    "displayName": "Inkset"
+  },
+  "plugins": [
+    {
+      "name": "inkset",
+      "source": {
+        "source": "local",
+        "path": "./plugins/inkset"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}

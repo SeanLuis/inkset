@@ -1,0 +1,82 @@
+<template>
+  <style>
+    @font-face { font-family: "Archivo"; src: url("assets/fonts/Archivo-400.ttf"); font-weight: 400; }
+    @font-face { font-family: "Archivo"; src: url("assets/fonts/Archivo-800.ttf"); font-weight: 800; }
+    #root { position: absolute; inset: 0; font-family: "Archivo", sans-serif; overflow: hidden; background: #0b0c0d; }
+    .st-card { position: absolute; inset: 0; clip-path: inset(0 0 0 100%); }
+    .st-idx { position: absolute; left: 128px; top: 150px; font-size: 44px; font-weight: 800; letter-spacing: 0.04em; opacity: 0.6; }
+    .st-word { position: absolute; left: 110px; top: 330px; font-size: 330px; font-weight: 800; letter-spacing: -0.055em; line-height: 1; white-space: nowrap; }
+    .st-g { position: absolute; left: 1330px; top: 260px; width: 480px; height: 480px; fill: none; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+    .st-l { stroke-dasharray: 1 2; stroke-dashoffset: 1; }
+  </style>
+  <div id="root" data-composition-id="steps" data-width="1920" data-height="1080">
+    <div class="st-card" id="st-c1" style="background:#f3f3ef;color:#0b0c0d">
+      <div class="st-idx">01 / 08</div>
+      <div class="st-word">Brief</div>
+      <svg class="st-g" viewBox="0 0 100 100" aria-hidden="true" stroke="#0b0c0d"><path pathLength="1" class="st-l" d="M10 22H80M10 40H66M10 58H74M10 76H40"/><path pathLength="1" class="st-l" d="M46 70V84" stroke="#2e5bff"/></svg>
+    </div>
+    <div class="st-card" id="st-c2" style="background:#0b0c0d;color:#f3f3ef">
+      <div class="st-idx">02 / 08</div>
+      <div class="st-word">Sketch</div>
+      <svg class="st-g" viewBox="0 0 100 100" aria-hidden="true" stroke="#f3f3ef"><path pathLength="1" class="st-l" d="M8 70L26 34H44L26 70Z"/><path pathLength="1" class="st-l" d="M58 34H50V70H58M78 34H86V70H78"/></svg>
+    </div>
+    <div class="st-card" id="st-c3" style="background:#2e5bff;color:#f3f3ef">
+      <div class="st-idx">03 / 08</div>
+      <div class="st-word">Grid</div>
+      <svg class="st-g" viewBox="0 0 100 100" aria-hidden="true" stroke="#f3f3ef"><path pathLength="1" class="st-l" d="M10 10V90M30 10V90M50 10V90M70 10V90M90 10V90M10 10H90M10 30H90M10 50H90M10 70H90M10 90H90"/><circle pathLength="1" class="st-l" cx="50" cy="50" r="28"/></svg>
+    </div>
+    <div class="st-card" id="st-c4" style="background:#f3f3ef;color:#0b0c0d">
+      <div class="st-idx">04 / 08</div>
+      <div class="st-word">Refine</div>
+      <svg class="st-g" viewBox="0 0 100 100" aria-hidden="true" stroke="#0b0c0d"><path pathLength="1" class="st-l" d="M14 86V70H30V54H46V38H62V22H86"/><path pathLength="1" class="st-l" d="M14 86C30 50 50 30 86 22" stroke="#2e5bff"/></svg>
+    </div>
+    <div class="st-card" id="st-c5" style="background:#0b0c0d;color:#f3f3ef">
+      <div class="st-idx">05 / 08</div>
+      <div class="st-word">SVG</div>
+      <svg class="st-g" viewBox="0 0 100 100" aria-hidden="true" stroke="#f3f3ef"><path pathLength="1" class="st-l" d="M30 28L10 50L30 72M70 28L90 50L70 72M58 20L42 80"/></svg>
+    </div>
+    <div class="st-card" id="st-c6" style="background:#2e5bff;color:#f3f3ef">
+      <div class="st-idx">06 / 08</div>
+      <div class="st-word">Check</div>
+      <svg class="st-g" viewBox="0 0 100 100" aria-hidden="true" stroke="#f3f3ef"><circle pathLength="1" class="st-l" cx="50" cy="50" r="38"/><path pathLength="1" class="st-l" d="M30 52L44 66L72 36"/></svg>
+    </div>
+    <div class="st-card" id="st-c7" style="background:#f3f3ef;color:#0b0c0d">
+      <div class="st-idx">07 / 08</div>
+      <div class="st-word">System</div>
+      <svg class="st-g" viewBox="0 0 100 100" aria-hidden="true" stroke="#0b0c0d"><rect pathLength="1" class="st-l" x="8" y="14" width="44" height="34" rx="2"/><rect pathLength="1" class="st-l" x="62" y="14" width="30" height="30" rx="7"/><rect pathLength="1" class="st-l" x="8" y="62" width="84" height="18" rx="9" stroke="#2e5bff"/></svg>
+    </div>
+    <div class="st-card" id="st-c8" style="background:#0b0c0d;color:#f3f3ef">
+      <div class="st-idx">08 / 08</div>
+      <div class="st-word">Manual</div>
+      <svg class="st-g" viewBox="0 0 100 100" aria-hidden="true" stroke="#f3f3ef"><path pathLength="1" class="st-l" d="M50 22C40 16 24 14 10 16V82C24 80 40 82 50 88C60 82 76 80 90 82V16C76 14 60 16 50 22Z"/><path pathLength="1" class="st-l" d="M50 22V88"/></svg>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#st-c1", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.2, ease: "power3.out" }, 0.0);
+    tl.fromTo("#st-c1 .st-word", { x: 160, filter: "blur(12px)" }, { x: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.0);
+    tl.fromTo("#st-c1 .st-l", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.05 }, 0.1);
+    tl.fromTo("#st-c2", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.2, ease: "power3.out" }, 0.75);
+    tl.fromTo("#st-c2 .st-word", { x: 160, filter: "blur(12px)" }, { x: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.75);
+    tl.fromTo("#st-c2 .st-l", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.05 }, 0.85);
+    tl.fromTo("#st-c3", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.2, ease: "power3.out" }, 1.5);
+    tl.fromTo("#st-c3 .st-word", { x: 160, filter: "blur(12px)" }, { x: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 1.5);
+    tl.fromTo("#st-c3 .st-l", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.05 }, 1.6);
+    tl.fromTo("#st-c4", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.2, ease: "power3.out" }, 2.25);
+    tl.fromTo("#st-c4 .st-word", { x: 160, filter: "blur(12px)" }, { x: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 2.25);
+    tl.fromTo("#st-c4 .st-l", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.05 }, 2.35);
+    tl.fromTo("#st-c5", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.2, ease: "power3.out" }, 3.0);
+    tl.fromTo("#st-c5 .st-word", { x: 160, filter: "blur(12px)" }, { x: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 3.0);
+    tl.fromTo("#st-c5 .st-l", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.05 }, 3.1);
+    tl.fromTo("#st-c6", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.2, ease: "power3.out" }, 3.75);
+    tl.fromTo("#st-c6 .st-word", { x: 160, filter: "blur(12px)" }, { x: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 3.75);
+    tl.fromTo("#st-c6 .st-l", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.05 }, 3.85);
+    tl.fromTo("#st-c7", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.2, ease: "power3.out" }, 4.5);
+    tl.fromTo("#st-c7 .st-word", { x: 160, filter: "blur(12px)" }, { x: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 4.5);
+    tl.fromTo("#st-c7 .st-l", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.05 }, 4.6);
+    tl.fromTo("#st-c8", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.2, ease: "power3.out" }, 5.25);
+    tl.fromTo("#st-c8 .st-word", { x: 160, filter: "blur(12px)" }, { x: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 5.25);
+    tl.fromTo("#st-c8 .st-l", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.05 }, 5.35);
+    window.__timelines["steps"] = tl;
+  </script>
+</template>

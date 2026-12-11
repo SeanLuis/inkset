@@ -1,0 +1,337 @@
+{
+  "brand": "dalbor",
+  "name": "DALBOR",
+  "version": "0.6",
+  "status": "proposal; stage 6 awaiting client approval",
+  "id_prefix": "dalbor-",
+  "spelling": "DALBOR in the wordmark; Dalbor in running text; no ® or ™ until a registration exists",
+  "unit": {
+    "name": "m",
+    "viewbox_units": 12,
+    "defined_by": "1/8 of the symbol's height",
+    "lockup_viewbox_units": 120
+  },
+  "clear_space_X": {
+    "X": "one row of the symbol (2 m)",
+    "ideal": 2,
+    "minimum": 1,
+    "measured_from": "ink, every side"
+  },
+  "palette": {
+    "ink": "#291C15",
+    "paper": "#FFFFFF",
+    "black": "#000000",
+    "signal": "#DA6600"
+  },
+  "palette_spec": [
+    {
+      "role": "ink",
+      "name": "Furrow",
+      "hex": "#291C15",
+      "oklch": [
+        0.24,
+        0.024,
+        49
+      ],
+      "noun": "turned soil of the rows: the symbol's own subject",
+      "cmyk": null,
+      "spot": null,
+      "status": "proposed; print values pending a drawdown on the real stock"
+    },
+    {
+      "role": "paper",
+      "name": "Label white",
+      "hex": "#FFFFFF",
+      "oklch": [
+        1.0,
+        0.0,
+        90
+      ],
+      "noun": "the thermal label stock; plain white, not cream",
+      "cmyk": null,
+      "spot": null,
+      "status": "proposed; print values pending a drawdown on the real stock"
+    },
+    {
+      "role": "signal",
+      "name": "Crate orange",
+      "hex": "#DA6600",
+      "oklch": [
+        0.64,
+        0.169,
+        50
+      ],
+      "noun": "hi-vis workwear and warehouse safety orange; unused in the sector map",
+      "cmyk": null,
+      "spot": null,
+      "status": "proposed; print values pending a drawdown on the real stock"
+    }
+  ],
+  "neutral_ramp": {
+    "neutral-1": "#F7F4F3",
+    "neutral-2": "#E7E4E2",
+    "neutral-3": "#CEC9C7",
+    "neutral-4": "#AFA9A6",
+    "neutral-5": "#918A87",
+    "neutral-6": "#746D6A",
+    "neutral-7": "#57514E",
+    "neutral-8": "#3C3733"
+  },
+  "dark": {
+    "ground": "#1B110C",
+    "text": "#EDE6E3",
+    "signal": "#ED8641"
+  },
+  "status_colours": {
+    "success": "#2E7C35",
+    "warning": "#EABF3A",
+    "error": "#BA2B2E",
+    "info": "#286CAB"
+  },
+  "contrast": [
+    {
+      "fg": "ink",
+      "bg": "paper",
+      "ratio": 16.52,
+      "needs": 4.5,
+      "use": "text"
+    },
+    {
+      "fg": "ink",
+      "bg": "signal",
+      "ratio": 4.63,
+      "needs": 4.5,
+      "use": "text on the signal"
+    },
+    {
+      "fg": "signal",
+      "bg": "paper",
+      "ratio": 3.57,
+      "needs": 3.0,
+      "use": "graphics, large areas (not text)"
+    },
+    {
+      "fg": "neutral-6",
+      "bg": "paper",
+      "ratio": 5.07,
+      "needs": 4.5,
+      "use": "captions"
+    },
+    {
+      "fg": "dark-text",
+      "bg": "dark-ground",
+      "ratio": 15.04,
+      "needs": 4.5,
+      "use": "dark UI text"
+    },
+    {
+      "fg": "dark-signal",
+      "bg": "dark-ground",
+      "ratio": 7.14,
+      "needs": 3.0,
+      "use": "dark UI graphics"
+    },
+    {
+      "fg": "paper",
+      "bg": "ink",
+      "ratio": 16.52,
+      "needs": 4.5,
+      "use": "negative files on ink"
+    }
+  ],
+  "type": [
+    {
+      "role": "wordmark source",
+      "family": "Atkinson Hyperlegible Next",
+      "version": "Version 2.001",
+      "license": "OFL-1.1",
+      "axes": {
+        "wght": 700
+      },
+      "modified": "L redrawn with the symbol's turn; tracking +45 u"
+    },
+    {
+      "role": "reading and UI",
+      "family": "Atkinson Hyperlegible Next",
+      "license": "OFL-1.1",
+      "file": "fonts/AtkinsonHyperlegibleNext[wght].ttf",
+      "fallback": "'Atkinson Hyperlegible Next', Verdana, 'Segoe UI', Arial, sans-serif"
+    },
+    {
+      "role": "data and lot codes",
+      "family": "Atkinson Hyperlegible Mono",
+      "license": "OFL-1.1",
+      "file": "fonts/AtkinsonHyperlegibleMono[wght].ttf",
+      "fallback": "'Atkinson Hyperlegible Mono', Menlo, Consolas, 'Courier New', monospace"
+    }
+  ],
+  "styles": [
+    {
+      "role": "Display",
+      "family": "Atkinson Hyperlegible Next",
+      "weight": 700,
+      "size": "32/36 px · 24/28 pt",
+      "tracking": "−1%",
+      "features": "lnum"
+    },
+    {
+      "role": "Heading",
+      "family": "Atkinson Hyperlegible Next",
+      "weight": 700,
+      "size": "20/26 px · 14/18 pt",
+      "tracking": "0",
+      "features": "lnum"
+    },
+    {
+      "role": "Body",
+      "family": "Atkinson Hyperlegible Next",
+      "weight": 400,
+      "size": "16/24 px · 10/14 pt",
+      "tracking": "0",
+      "features": "—"
+    },
+    {
+      "role": "Label caps",
+      "family": "Atkinson Hyperlegible Next",
+      "weight": 700,
+      "size": "12/16 px · 8/10 pt",
+      "tracking": "+6%",
+      "features": "case"
+    },
+    {
+      "role": "Data, lot codes",
+      "family": "Atkinson Hyperlegible Mono",
+      "weight": 500,
+      "size": "14/20 px · 9/12 pt",
+      "tracking": "0",
+      "features": "fixed width, slashed zero"
+    },
+    {
+      "role": "Thermal label",
+      "family": "Atkinson Hyperlegible Next / Mono",
+      "weight": 700,
+      "size": "cap ≥ 2.5 mm (20 dots: bars ≥ 3 dots)",
+      "tracking": "+2%",
+      "features": "positive only"
+    }
+  ],
+  "minimums": {
+    "symbol": {
+      "screen_px": 16,
+      "thermal_mm": 3.0
+    },
+    "lockup-horizontal": {
+      "screen_px": 24,
+      "thermal_mm": 5.0,
+      "fallback": "symbol"
+    },
+    "lockup-stacked": {
+      "screen_px": 40,
+      "thermal_mm": 10.0,
+      "fallback": "lockup-horizontal or symbol"
+    }
+  },
+  "files": {
+    "masters/dalbor-symbol-negative.svg": {
+      "role": "negative",
+      "mark": "symbol",
+      "min_size": 16,
+      "optical_variant": {
+        "of": "masters/dalbor-symbol.svg",
+        "max_delta": 1.6,
+        "reason": "symbol edges in by 0.0625 m; word from wght 650"
+      }
+    },
+    "masters/dalbor-lockup-horizontal-negative.svg": {
+      "role": "negative",
+      "mark": "lockup-horizontal",
+      "min_size": 24,
+      "optical_variant": {
+        "of": "masters/dalbor-lockup-horizontal.svg",
+        "max_delta": 23.6,
+        "reason": "symbol edges in by 0.0625 m; word from wght 650"
+      }
+    },
+    "masters/dalbor-lockup-stacked-negative.svg": {
+      "role": "negative",
+      "mark": "lockup-stacked",
+      "min_size": 40,
+      "optical_variant": {
+        "of": "masters/dalbor-lockup-stacked.svg",
+        "max_delta": 17.9,
+        "reason": "symbol edges in by 0.0625 m; word from wght 650"
+      }
+    },
+    "masters/dalbor-symbol-furrow.svg": {
+      "role": "master",
+      "mark": "symbol",
+      "min_size": 16
+    },
+    "masters/dalbor-lockup-horizontal-furrow.svg": {
+      "role": "master",
+      "mark": "lockup-horizontal",
+      "min_size": 24
+    },
+    "masters/dalbor-lockup-stacked-furrow.svg": {
+      "role": "master",
+      "mark": "lockup-stacked",
+      "min_size": 40
+    },
+    "masters/dalbor-symbol.svg": {
+      "role": "master",
+      "mark": "symbol",
+      "min_size": 16
+    },
+    "masters/dalbor-wordmark.svg": {
+      "role": "master",
+      "mark": "wordmark"
+    },
+    "masters/dalbor-lockup-horizontal.svg": {
+      "role": "master",
+      "mark": "lockup-horizontal",
+      "min_size": 24
+    },
+    "masters/dalbor-lockup-stacked.svg": {
+      "role": "master",
+      "mark": "lockup-stacked",
+      "min_size": 40
+    },
+    "icons/dalbor-android-foreground.svg": {
+      "role": "icon",
+      "mark": "icon-android",
+      "targets": [
+        "android"
+      ]
+    },
+    "icons/dalbor-android-monochrome.svg": {
+      "role": "icon",
+      "mark": "icon-android",
+      "targets": [
+        "android"
+      ]
+    },
+    "icons/dalbor-maskable-foreground.svg": {
+      "role": "icon",
+      "mark": "icon-maskable",
+      "targets": [
+        "maskable"
+      ]
+    },
+    "icons/favicon-16.svg": {
+      "role": "icon",
+      "mark": "favicon-16",
+      "min_size": 16
+    },
+    "icons/favicon-32.svg": {
+      "role": "icon",
+      "mark": "favicon-32",
+      "min_size": 32
+    }
+  },
+  "variants": {
+    "negative": {
+      "optical_delta": "symbol edges in by 0.0625 m; word from wght 650",
+      "reason": "light on dark spreads (irradiation)"
+    }
+  }
+}

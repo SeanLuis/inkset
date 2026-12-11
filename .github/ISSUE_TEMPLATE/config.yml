@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Licence request
+    url: https://github.com/SeanLuis/inkset/blob/main/LICENSING.md#other-permissions
+    about: Ask for permissions outside the PolyForm Internal Use licence.
+  - name: Security report
+    url: https://github.com/SeanLuis/inkset/security/advisories/new
+    about: Report a vulnerability privately.

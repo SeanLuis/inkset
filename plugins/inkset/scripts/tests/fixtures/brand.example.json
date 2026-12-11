@@ -1,0 +1,18 @@
+{
+  "brand": "umbralsur",
+  "id_prefix": "umbralsur-",
+  "palette": {
+    "ink": "#1F4D3F",
+    "paper": "#F4F6F3",
+    "black": "#000000"
+  },
+  "files": {
+    "symbol.svg": {"role": "master", "mark": "symbol", "padding": 0, "min_size": 16, "micro": "symbol-micro.svg"},
+    "one-color.svg": {"role": "one-color", "mark": "symbol"},
+    "negative.svg": {"role": "negative", "mark": "symbol",
+                     "optical_variant": {"of": "symbol.svg", "max_delta": 0.8,
+                                         "reason": "inner radii +0.5 u so the channel reads open on dark grounds"}},
+    "symbol-micro.svg": {"role": "icon", "mark": "symbol-micro", "targets": ["material", "maskable"]},
+    "construction.svg": {"role": "sheet"}
+  }
+}

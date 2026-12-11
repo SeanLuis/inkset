@@ -1,0 +1,15 @@
+{
+  "name": "inkset",
+  "version": "3.0.0",
+  "description": "Design marks, build their SVG masters and document the identity for the people who will apply it.",
+  "keywords": [
+    "logo",
+    "identity",
+    "brand",
+    "svg",
+    "manual",
+    "typography"
+  ],
+  "license": "PolyForm-Internal-Use-1.0.0",
+  "homepage": "https://github.com/SeanLuis/inkset"
+}

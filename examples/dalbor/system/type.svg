@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1300" role="img" aria-labelledby="title"><title id="title">DALBOR type</title>
+<style>@font-face{font-family:'AHN';src:url('../fonts/AtkinsonHyperlegibleNext%5Bwght%5D.ttf')}@font-face{font-family:'AHM';src:url('../fonts/AtkinsonHyperlegibleMono%5Bwght%5D.ttf')}.n{font-family:'AHN',Verdana,sans-serif}.m{font-family:'AHM',Menlo,monospace}</style>
+<rect width="1600" height="1300" fill="#FFFFFF"/>
+<text x="60" y="74" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#111111">DALBOR</text>
+<text x="60" y="104" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#555555">Stage 6 · typography: one family for reading and data, with a fallback (from generate.py)</text>
+<text x="1540" y="74" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="end" fill="#555555">PROPOSED · AWAITING APPROVAL</text>
+<path d="M60 124H1540" stroke="#111111" stroke-width="1.5"/>
+<text x="60" y="170" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#111111">Job sheet</text>
+<text x="60" y="198" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">· Grower, tablet in sun with gloves: 16–20 px, high contrast, large targets</text>
+<text x="60" y="220" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">· Warehouse: thermal labels 203 dpi, read at 2 m, lot codes that must not be misread (0/O, 1/I/l, 5/S, 8/B)</text>
+<text x="60" y="242" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">· Buyer and auditor: dense dashboards and PDF audits, tabular figures</text>
+<text x="60" y="264" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">· Consumer: 2-second phone read after a QR scan</text>
+<text x="60" y="286" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">· Languages: English, German, French and Spanish names, units and dates</text>
+<text x="60" y="308" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">· Who sets it: the client's staff in Google Docs and Word, so the family must be free and installable</text>
+<text class="n" x="60" y="360" font-size="34" font-weight="700" fill="#291C15" text-anchor="start">Lot 24-0711-B · Tomates de rama · Grower: Finca Los Álamos</text>
+<text class="n" x="60" y="400" font-size="20" font-weight="400" fill="#291C15" text-anchor="start">Harvested 11.07.2026 05:40 · Cold chain 2.1–4.0 °C · 3 handovers, 0 breaks</text>
+<text class="n" x="60" y="436" font-size="16" font-weight="400" fill="#291C15" text-anchor="start">Each lot is followed from the plot to the shop: grower, harvest date, treatments, warehouses, trucks and temperature, recorded once and never edited.</text>
+<text class="n" x="60" y="464" font-size="16" font-weight="400" fill="#291C15" text-anchor="start">Ernte · Lieferkette · Kühlkette  ·  Récolte · Entrepôt · Traçabilité  ·  Cosecha · Almacén · Año</text>
+<text class="m" x="60" y="530" font-size="40" font-weight="500" fill="#291C15" text-anchor="start">LOT 0O 1Il 5S 8B 2Z</text>
+<text class="m" x="60" y="570" font-size="20" font-weight="500" fill="#291C15" text-anchor="start">(01)08412345678905(10)24-0711-B(13)260711</text>
+<text x="60" y="596" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#555555">Atkinson Hyperlegible Mono: slashed zero, I with serifs, l with a tail; the lot code cannot be misread.</text>
+<text class="n" x="900" y="530" font-size="30" font-weight="700" fill="#291C15" text-anchor="start">0123456789  0123456789</text>
+<text x="900" y="556" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#555555">Next 700 figures (proportional) beside Mono (fixed width) for tables</text>
+<text x="60" y="700" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#111111">Styles</text>
+<text x="60" y="728" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#555555">Role</text>
+<text x="250" y="728" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#555555">Family</text>
+<text x="560" y="728" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#555555">Weight</text>
+<text x="640" y="728" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#555555">Size / leading (screen · print)</text>
+<text x="900" y="728" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#555555">Tracking</text>
+<text x="1000" y="728" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#555555">Features</text>
+<text x="60" y="754" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Display</text>
+<text x="250" y="754" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Atkinson Hyperlegible Next</text>
+<text x="560" y="754" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">700</text>
+<text x="640" y="754" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">32/36 px · 24/28 pt</text>
+<text x="900" y="754" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">−1%</text>
+<text x="1000" y="754" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">lnum</text>
+<text x="60" y="780" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Heading</text>
+<text x="250" y="780" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Atkinson Hyperlegible Next</text>
+<text x="560" y="780" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">700</text>
+<text x="640" y="780" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">20/26 px · 14/18 pt</text>
+<text x="900" y="780" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">0</text>
+<text x="1000" y="780" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">lnum</text>
+<text x="60" y="806" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Body</text>
+<text x="250" y="806" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Atkinson Hyperlegible Next</text>
+<text x="560" y="806" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">400</text>
+<text x="640" y="806" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">16/24 px · 10/14 pt</text>
+<text x="900" y="806" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">0</text>
+<text x="1000" y="806" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">—</text>
+<text x="60" y="832" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Label caps</text>
+<text x="250" y="832" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Atkinson Hyperlegible Next</text>
+<text x="560" y="832" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">700</text>
+<text x="640" y="832" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">12/16 px · 8/10 pt</text>
+<text x="900" y="832" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">+6%</text>
+<text x="1000" y="832" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">case</text>
+<text x="60" y="858" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Data, lot codes</text>
+<text x="250" y="858" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Atkinson Hyperlegible Mono</text>
+<text x="560" y="858" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">500</text>
+<text x="640" y="858" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">14/20 px · 9/12 pt</text>
+<text x="900" y="858" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">0</text>
+<text x="1000" y="858" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">fixed width, slashed zero</text>
+<text x="60" y="884" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Thermal label</text>
+<text x="250" y="884" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Atkinson Hyperlegible Next / Mono</text>
+<text x="560" y="884" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">700</text>
+<text x="640" y="884" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">cap ≥ 2.5 mm (20 dots: bars ≥ 3 dots)</text>
+<text x="900" y="884" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">+2%</text>
+<text x="1000" y="884" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">positive only</text>
+<text class="n" x="1180" y="750" font-size="32" font-weight="700" fill="#291C15" text-anchor="start">Display 32</text>
+<text class="n" x="1180" y="784" font-size="20" font-weight="700" fill="#291C15" text-anchor="start">Heading 20</text>
+<text class="n" x="1180" y="810" font-size="16" font-weight="400" fill="#291C15" text-anchor="start">Body 16 for reading</text>
+<text class="n" x="1180" y="834" font-size="12" font-weight="700" fill="#291C15" text-anchor="start" letter-spacing="0.72">LABEL CAPS 12</text>
+<text class="m" x="1180" y="860" font-size="14" font-weight="500" fill="#291C15" text-anchor="start">24-0711-B · 14</text>
+<text x="60" y="1000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#111111">Licence and files</text>
+<text x="60" y="1028" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">Atkinson Hyperlegible Next 2.001 and Atkinson Hyperlegible Mono, Braille Institute, SIL OFL 1.1: free to use, embed, print, and redistribute; no Reserved Font Name to rename.</text>
+<text x="60" y="1050" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">Files and licence texts: fonts/. Also on Google Fonts, so staff can install it or pick it in Google Docs.</text>
+<text x="60" y="1072" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">Fallback (no font installed): 'Atkinson Hyperlegible Next', Verdana, 'Segoe UI', Arial, sans-serif. Data: 'Atkinson Hyperlegible Mono', Menlo, Consolas, 'Courier New', monospace.</text>
+<text x="60" y="1094" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">Wordmark is artwork from outlines (masters/); never retype DALBOR in the reading face.</text>
+<text x="60" y="1270" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#777777">Live text on this sheet uses the font files in fonts/; if they fail to load, the fallback shows in Verdana.</text>
+</svg>

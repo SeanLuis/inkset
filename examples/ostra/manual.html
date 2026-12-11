@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ostra · Identity manual · v1.0</title>
+<meta name="generator" content="Inkset build_manual.py">
+<style>
+@page {
+  size: A4;
+  margin: 23mm 18mm 21mm 18mm;
+  @top-left { content: "Ostra"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; font-weight: 700; color: #1D2B31; }
+  @top-right { content: "Identity manual"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; }
+  @bottom-left { content: "Identity manual · 1.0"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: top; padding-top: 5mm; }
+  @bottom-right { content: counter(page) " / " counter(pages); font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: top; padding-top: 5mm; font-variant-numeric: tabular-nums; }
+}
+@page cover {
+  margin: 0;
+  @top-left { content: none; } @top-right { content: none; }
+  @bottom-left { content: none; } @bottom-right { content: none; }
+}
+@page contents { @top-right { content: "Contents"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch01 { @top-right { content: "01  Choose a file"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch02 { @top-right { content: "02  Recognize the mark"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch03 { @top-right { content: "03  Mark type and independence of its parts"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch04 { @top-right { content: "04  Construction and optics"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch05 { @top-right { content: "05  Clear space"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch06 { @top-right { content: "06  Minimum sizes and responsive set"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch07 { @top-right { content: "07  Colour"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch08 { @top-right { content: "08  Typography"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch09 { @top-right { content: "09  Applications"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch10 { @top-right { content: "10  Misuse"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch11 { @top-right { content: "11  Exceptions"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch12 { @top-right { content: "12  Production, files and changes"; font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+:root {
+  --ink: #1D2B31; --paper: #E3E9E8; --accent: #E8582A; --text: color-mix(in oklab, #1D2B31 28%, #141414); --head: #1D2B31;
+  --muted: color-mix(in oklab, color-mix(in oklab, #1D2B31 28%, #141414) 62%, white);
+  --rule: color-mix(in oklab, #1D2B31 24%, white);
+  --hair: color-mix(in oklab, #1D2B31 12%, white);
+  --tint: color-mix(in oklab, #E3E9E8 55%, white);
+}
+html {
+  font-family: "Archivo", "Arial Narrow", "Arial", sans-serif; font-size: 9.5pt; line-height: 1.45; color: var(--text);
+  font-kerning: normal; font-variant-numeric: lining-nums; hyphens: auto;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; text-rendering: geometricPrecision;
+}
+body { margin: 0; counter-reset: figure; }
+h1, h2, h3, h4 { font-family: "Zilla Slab", "Rockwell", "Georgia", serif; color: var(--head); break-after: avoid; }
+h3 { font-size: 11.5pt; line-height: 1.25; margin: 7mm 0 2mm; }
+h4 { font-size: 9.5pt; margin: 5mm 0 1.5mm; }
+p, ul, ol, blockquote, pre { max-width: 122mm; }
+p { margin: 0 0 3mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin: 0 0 1.2mm; }
+li::marker { color: var(--ink); }
+strong { font-weight: 700; color: var(--head); }
+a { color: inherit; text-decoration: underline; text-decoration-thickness: 0.4pt; text-underline-offset: 1.6pt; text-decoration-color: var(--rule); }
+code, .file-ref, pre {
+  font-family: "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 0.86em;
+}
+code { background: var(--tint); padding: 0.1em 0.3em; border-radius: 1.5pt; }
+.file-ref { font-weight: 600; color: var(--head); white-space: nowrap; }
+code { hyphens: none; }
+td code, th code { white-space: nowrap; }
+pre { background: var(--tint); padding: 3mm 4mm; white-space: pre-wrap; break-inside: avoid; }
+pre code { background: none; padding: 0; }
+blockquote { margin: 4mm 0 5mm; padding: 2.5mm 4mm; border-left: 2pt solid var(--ink); background: var(--tint); break-inside: avoid; }
+blockquote p:last-child { margin-bottom: 0; }
+hr { border: 0; border-top: 0.5pt solid var(--rule); margin: 6mm 0; }
+table {
+  width: 100%; border-collapse: collapse; margin: 3mm 0 7mm; font-size: 8.2pt; line-height: 1.35;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th { text-align: left; font-weight: 700; color: var(--head); border-bottom: 0.9pt solid var(--ink); padding: 0 3mm 1.6mm 0; vertical-align: bottom; }
+td { border-bottom: 0.4pt solid var(--hair); padding: 1.7mm 3mm 1.7mm 0; vertical-align: top; }
+th:last-child, td:last-child { padding-right: 0; }
+figure { margin: 4mm 0 7mm; break-inside: avoid; counter-increment: figure; }
+figure img { display: block; width: 100%; max-width: 100%; max-height: 170mm; height: auto; object-fit: contain; object-position: left top; }
+figcaption { font-size: 7.8pt; line-height: 1.4; color: var(--muted); margin-top: 2.2mm; max-width: 122mm; }
+figcaption::before { content: "Figure " counter(figure) "\2003"; font-weight: 700; color: var(--head); }
+img { max-width: 100%; }
+
+/* Cover */
+.cover {
+  page: cover; box-sizing: border-box; width: 210mm; height: 297mm; overflow: hidden;
+  padding: 22mm 20mm 20mm; display: flex; flex-direction: column;
+  background: #1D2B31; color: #E3E9E8; break-after: page;
+}
+.cover .mark { width: 44mm; height: auto; display: block; }
+.cover .titles { margin-top: auto; }
+.cover .brand { font-family: "Zilla Slab", "Rockwell", "Georgia", serif; font-size: 40pt; line-height: 1.02; font-weight: 700; letter-spacing: -0.015em; margin: 0; color: #E3E9E8; }
+.cover .doc-title { font-family: "Zilla Slab", "Rockwell", "Georgia", serif; font-size: 17pt; line-height: 1.2; margin: 3mm 0 0; font-weight: 400; color: #E3E9E8; }
+.cover .meta { display: flex; gap: 10mm; font-size: 8.5pt; margin-top: 9mm; padding-top: 3mm; border-top: 0.8pt solid #E3E9E8; font-variant-numeric: tabular-nums; }
+.cover .meta b { display: block; font-weight: 700; }
+.cover .use { font-size: 8.5pt; line-height: 1.45; max-width: 118mm; margin-top: 7mm; }
+.cover .use strong { color: inherit; }
+
+/* Contents and chapters */
+.contents { page: contents; break-after: page; }
+.chapter { break-before: page; }
+.chapter.flow { break-before: auto; margin-top: 12mm; }
+.chapter-head { border-top: 1.4pt solid var(--ink); padding-top: 2.6mm; margin: 0 0 9mm; break-inside: avoid; break-after: avoid; }
+.flow .chapter-head { margin-bottom: 6mm; }
+.flow .chapter-no { margin-bottom: 3mm; }
+.chapter-no { display: block; font-size: 8.5pt; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); font-variant-numeric: tabular-nums; margin-bottom: 7mm; }
+.chapter-head h2 { font-size: 24pt; line-height: 1.08; letter-spacing: -0.012em; margin: 0; max-width: 150mm; }
+.about { max-width: 122mm; margin: 0 0 10mm; font-size: 10.5pt; line-height: 1.45; }
+.toc { list-style: none; padding: 0; margin: 0; max-width: none; }
+.toc li { margin: 0; }
+.toc a { display: flex; align-items: baseline; gap: 4mm; text-decoration: none; padding: 2.2mm 0; border-bottom: 0.4pt solid var(--hair); font-size: 11pt; }
+.toc .n { width: 9mm; font-size: 8.5pt; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+.toc .t { flex: 1; color: var(--head); }
+.toc .p { font-variant-numeric: tabular-nums; color: var(--muted); }
+@font-face { font-family: "Archivo"; src: local("Archivo"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "Archivo"; src: local("Archivo"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "Archivo"; src: local("Archivo"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Zilla Slab"; src: local("Zilla Slab"); font-weight: 700; font-style: normal; }
+
+</style>
+</head>
+<body>
+<section class="cover"><img class="mark" src="masters/ostra_emblem_full_reversed-pearl.svg" alt="Ostra mark"><div class="titles"><h1 class="brand">Ostra</h1><p class="doc-title">Identity manual</p><div class="meta"><div><b>Edition</b>1.0</div><div><b>Contents</b>12 chapters</div><div><b>Built</b>2026-12-10</div></div><div class="use"><p><strong>Intended use.</strong> This manual is for the cooperative's packers, the brand-iron and label printers, market staff and anyone who designs a menu, a sticker or a van door for Ostra, an oyster growers' cooperative on the Ría de Vadal. Ostra and the ría are fictional; Inkset generated the brand as its detailed-SVG example. Every rule below gives a value, a unit, the edge it is measured from and the file it applies to. Edition 1.0, December 2026. The cooperative's communications lead keeps this manual up to date.</p></div></div></section>
+<section class="contents" id="contents"><div class="chapter-head"><span class="chapter-no">Identity manual</span><h2>Contents</h2></div><ol class="toc"><li><a href="#choose-a-file"><span class="n">01</span><span class="t">Choose a file</span><span class="p">3</span></a></li>
+<li><a href="#recognize-the-mark"><span class="n">02</span><span class="t">Recognize the mark</span><span class="p">4</span></a></li>
+<li><a href="#mark-type-and-independence-of-its-parts"><span class="n">03</span><span class="t">Mark type and independence of its parts</span><span class="p">5</span></a></li>
+<li><a href="#construction-and-optics"><span class="n">04</span><span class="t">Construction and optics</span><span class="p">6</span></a></li>
+<li><a href="#clear-space"><span class="n">05</span><span class="t">Clear space</span><span class="p">8</span></a></li>
+<li><a href="#minimum-sizes-and-responsive-set"><span class="n">06</span><span class="t">Minimum sizes and responsive set</span><span class="p">9</span></a></li>
+<li><a href="#colour"><span class="n">07</span><span class="t">Colour</span><span class="p">10</span></a></li>
+<li><a href="#typography"><span class="n">08</span><span class="t">Typography</span><span class="p">12</span></a></li>
+<li><a href="#applications"><span class="n">09</span><span class="t">Applications</span><span class="p">13</span></a></li>
+<li><a href="#misuse"><span class="n">10</span><span class="t">Misuse</span><span class="p">14</span></a></li>
+<li><a href="#exceptions"><span class="n">11</span><span class="t">Exceptions</span><span class="p">15</span></a></li>
+<li><a href="#production-files-and-changes"><span class="n">12</span><span class="t">Production, files and changes</span><span class="p">16</span></a></li></ol></section>
+<section class="chapter" style="page: ch01"><header class="chapter-head"><span class="chapter-no">01</span><h2 id="choose-a-file">Choose a file</h2></header>
+<table>
+<thead><tr><th>I need</th><th>File</th><th>Medium</th><th>Colour mode</th><th>Minimum size (ink width)</th><th>Grounds</th><th>Version</th></tr></thead>
+<tbody>
+<tr><td>Sticker, menu, web header</td><td><span class="file-ref"><code>ostra_emblem_full_colour.svg</code></span></td><td>screen, offset, digital print</td><td>sRGB (print values pending)</td><td>160 px · 40 mm proposed</td><td>white, pearl, photo</td><td>1.0</td></tr>
+<tr><td>Crate brand, rubber stamp</td><td><span class="file-ref"><code>ostra_emblem_full_one-black.svg</code></span></td><td>hot brand, stamp, screen print</td><td>single paint</td><td>40 mm proposed, pending proof</td><td>pine, kraft, white</td><td>1.0</td></tr>
+<tr><td>Van door, dark packaging</td><td><span class="file-ref"><code>ostra_emblem_full_reversed-pearl.svg</code></span></td><td>vinyl, print</td><td>sRGB</td><td>160 px · 40 mm proposed</td><td>slate, kelp</td><td>1.0</td></tr>
+<tr><td>Small web use, invoices</td><td><span class="file-ref"><code>ostra_emblem_simplified_colour.svg</code></span></td><td>screen, print</td><td>sRGB</td><td>64 px · 18 mm proposed</td><td>white, pearl</td><td>1.0</td></tr>
+<tr><td>Neck tag, thermal labels</td><td><span class="file-ref"><code>ostra_emblem_simplified_one-black.svg</code></span></td><td>thermal, laser</td><td>single paint</td><td>64 px · 18 mm proposed</td><td>white</td><td>1.0</td></tr>
+<tr><td>Avatar, small icon</td><td><span class="file-ref"><code>ostra_emblem_micro_colour.svg</code></span></td><td>screen</td><td>sRGB</td><td>24 px</td><td>white, pearl</td><td>1.0</td></tr>
+<tr><td>Favicon</td><td><span class="file-ref"><code>ostra_emblem_favicon_one-black.svg</code></span></td><td>screen</td><td>single paint</td><td>16 px</td><td>any light ground</td><td>1.0</td></tr>
+<tr><td>App icon</td><td><span class="file-ref"><code>ostra_icon_app-foreground.svg</code></span> + <span class="file-ref"><code>ostra_icon_app-background.svg</code></span>; square: <span class="file-ref"><code>ostra_icon_app_1024.svg</code></span></td><td>iOS, Android, PWA</td><td>sRGB</td><td>48 px launcher</td><td>own slate layer</td><td>1.0</td></tr>
+</tbody>
+</table>
+<p>Machine-readable twin: <span class="file-ref"><code>brand.json</code></span>. Everyone reproduces from these files. Nobody redraws the seal, separates its parts or builds a new lockup.</p>
+</section>
+<section class="chapter" style="page: ch02"><header class="chapter-head"><span class="chapter-no">02</span><h2 id="recognize-the-mark">Recognize the mark</h2></header>
+<figure><img src="sheets/01-routes.svg" alt="Three routes: the obvious answer, the chosen seal, a stencil wordmark and the rejected scallop" style="width: 1200px"><figcaption>Three routes: the obvious answer, the chosen seal, a stencil wordmark and the rejected scallop</figcaption></figure>
+<p>The name is <strong>Ostra</strong>, with a capital O. The full line reads <em>Ostra · Ría de Vadal</em>, with the acute on the Í in every medium. The seal carries a closed, layered oyster lying over the tide lines of the ría. Its stacked, frilled lamellae are what make it an oyster rather than a clam or a scallop. A two-strand laid rope holds it all together: its turns touch, so it reads as one cord, never as a laurel wreath of separate leaves.</p>
+<p>Alt text: "Ostra, Ría de Vadal" for the full and simplified seals. Use "Ostra" for the micro, favicon and app icon.</p>
+</section>
+<section class="chapter" style="page: ch03"><header class="chapter-head"><span class="chapter-no">03</span><h2 id="mark-type-and-independence-of-its-parts">Mark type and independence of its parts</h2></header>
+<p>Ostra is an <strong>integrated emblem</strong>: the rope, the rings, the shell and the two text arcs always reproduce as one unit. Never use the shell alone or the name alone in place of the seal. Below 64 px the seal is replaced by a whole tier that was drawn for that size. Those tiers are new drawings, not cut-outs of the seal.</p>
+<p>For a straight name, for example on a crate stencil, set <em>OSTRA</em> in Zilla Slab Bold from the outlined file on sheet 07. It never stands next to the seal as a second logo.</p>
+</section>
+<section class="chapter" style="page: ch04"><header class="chapter-head"><span class="chapter-no">04</span><h2 id="construction-and-optics">Construction and optics</h2></header>
+<figure><img src="sheets/02-construction.svg" alt="Construction: guides over the colour master and an 8× view of three rope crossings" style="width: 1200px"><figcaption>Construction: guides over the colour master and an 8× view of three rope crossings</figcaption></figure>
+<p>All measurements are in modules: 1u = 2 master units, and the seal is 120u across.</p>
+<table>
+<thead><tr><th>Element</th><th>Value</th><th>Measured from</th></tr></thead>
+<tbody>
+<tr><td>Rope</td><td>centreline radius 54u, band 6u, lay 40° to the axis, 68 turns (strands A and B alternate)</td><td>seal centre</td></tr>
+<tr><td>Rope grooves</td><td>each turn is the front half of a strand; it passes behind its neighbour at a constant 0.6u groove; strand width follows the lay so the groove never widens</td><td>neighbouring turn</td></tr>
+<tr><td>Frame and inner ring</td><td>radius 50u and 37u, each 0.75u wide</td><td>seal centre</td></tr>
+<tr><td>Name</td><td>OSTRA, cap 8u, baseline radius 39.5u, tracking 140/1000 on the mid-cap radius</td><td>seal centre</td></tr>
+<tr><td>Origin line</td><td>RÍA DE VADAL, cap 5u, baseline radius 47u, tracking 200/1000</td><td>seal centre</td></tr>
+<tr><td>Shell</td><td>20 designed points, tilted −12°, lip frill of 17 waves</td><td>hinge (umbo)</td></tr>
+<tr><td>Lamellae</td><td>the outline scaled about a pole 13u above the hinge, at 0.91, 0.82, 0.72, 0.60 and 0.46</td><td>pole</td></tr>
+<tr><td>Plate shadows</td><td>contour lines 1.1u and 2.2u outside each lamella, on the side away from the light</td><td>lamella edge</td></tr>
+</tbody>
+</table>
+<p>The light comes from the upper left. Shadows begin 20° to the right of the shell axis. Every engraving line ends on an edge (the outline or a lamella) or tapers to a point.</p>
+<blockquote>
+<p>The construction sheet is for large-format rebuilds and audits. For everything else, use the files in "Choose a file".</p>
+</blockquote>
+<figure><img src="sheets/03-inventory.svg" alt="Shape inventory, tone tokens with their one-ink collapse, and the seal in colour, as a stamp and desaturated" style="width: 1200px"><figcaption>Shape inventory, tone tokens with their one-ink collapse, and the seal in colour, as a stamp and desaturated</figcaption></figure>
+</section>
+<section class="chapter" style="page: ch05"><header class="chapter-head"><span class="chapter-no">05</span><h2 id="clear-space">Clear space</h2></header>
+<figure><img src="sheets/05-clearspace.svg" alt="Clear space measured in rope bands, ideal and minimum" style="width: 1200px"><figcaption>Clear space measured in rope bands, ideal and minimum</figcaption></figure>
+<table>
+<thead><tr><th>Value</th><th>Multiple of X</th><th>X is</th><th>Measured from</th></tr></thead>
+<tbody>
+<tr><td>Ideal</td><td>2X (12u, 10 % of the seal's width)</td><td>the rope band, 6u</td><td>the rope's outer edge, on every side</td></tr>
+<tr><td>Minimum</td><td>1X (6u, 5 %)</td><td>the rope band</td><td>the same edge; use only where the ideal cannot fit, for example on the neck tag</td></tr>
+</tbody>
+</table>
+<p>The master files are cropped tight to the ink. The clear space is not built into the files: add it when you place the seal.</p>
+</section>
+<section class="chapter" style="page: ch06"><header class="chapter-head"><span class="chapter-no">06</span><h2 id="minimum-sizes-and-responsive-set">Minimum sizes and responsive set</h2></header>
+<figure><img src="sheets/04-tiers.svg" alt="Four tiers and the reduction ladder with the right tier for each size, compared with the full tier forced at small sizes" style="width: 1200px"><figcaption>Four tiers and the reduction ladder with the right tier for each size, compared with the full tier forced at small sizes</figcaption></figure>
+<table>
+<thead><tr><th>File</th><th>Screen minimum (ink width)</th><th>Print minimum</th><th>Below that, use</th><th>Evidence</th></tr></thead>
+<tbody>
+<tr><td>Full seal</td><td>160 px</td><td>40 mm, proposed</td><td>simplified</td><td>ladder: every line ≥ 1 px at 160 px</td></tr>
+<tr><td>Simplified</td><td>64 px</td><td>18 mm, proposed</td><td>micro</td><td>ladder: 2u lines = 1 px at 64 px</td></tr>
+<tr><td>Micro</td><td>24 px</td><td>embroidery: ask the maker</td><td>favicon</td><td><code>check_svg</code> render: lamella cut 1.26 px at 24 px</td></tr>
+<tr><td>Favicon</td><td>16 px</td><td>screen only</td><td>–</td><td>ring and silhouette only</td></tr>
+</tbody>
+</table>
+<p>Print minimums are proposals until the brand-iron maker and the label printer return physical proofs.</p>
+</section>
+<section class="chapter" style="page: ch07"><header class="chapter-head"><span class="chapter-no">07</span><h2 id="colour">Colour</h2></header>
+<figure><img src="sheets/06-colour.svg" alt="Palette with contrast ratios and the value matrix" style="width: 1200px"><figcaption>Palette with contrast ratios and the value matrix</figcaption></figure>
+<p><strong>Value matrix.</strong></p>
+<table>
+<thead><tr><th>Ground</th><th>File</th><th>Colour</th><th>Not allowed</th></tr></thead>
+<tbody>
+<tr><td>White</td><td>full colour</td><td>slate, tidal slate, pearl field, orange separators</td><td>one-ink file without its field next to colour photos</td></tr>
+<tr><td>Light (cool pearl)</td><td>full colour</td><td>as on white; the field merges with the ground</td><td>tinting the field</td></tr>
+<tr><td>Medium (kelp)</td><td>full reversed</td><td>pearl lines, tidal-slate shell body</td><td>the colour file: slate on kelp is 1.89:1</td></tr>
+<tr><td>Dark (estuary slate)</td><td>full reversed</td><td>pearl lines, tidal-slate shell body</td><td>inverting the colour file (misuse 05)</td></tr>
+<tr><td>Brand colour (buoy orange)</td><td>simplified one-ink</td><td>estuary slate only, no accent</td><td>the full seal: the rope fills in</td></tr>
+<tr><td>Pine crate</td><td>full one-ink</td><td>burn (<code>#3A2518</code>) or black</td><td>any second colour</td></tr>
+<tr><td>Photo</td><td>full colour, with its pearl field</td><td>as on white</td><td>the one-ink file directly on the image</td></tr>
+</tbody>
+</table>
+<p>Logo-on-colour contrast: on solid grounds, the seal's ink must reach at least 3:1 against the ground. Ratios on sheet 06 are computed by <code>generate.py</code> with the WCAG 2.2 formula.</p>
+<p><strong>Colour spec.</strong></p>
+<table>
+<thead><tr><th>Role</th><th>sRGB hex</th><th>CMYK (profile)</th><th>Spot</th><th>Reference artefact per medium</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>lo · Estuary Slate</td><td>#1D2B31</td><td>pending</td><td>pending</td><td>approved print, to be made</td><td>proposed</td></tr>
+<tr><td>mid · Tidal Slate</td><td>#5B7480</td><td>pending</td><td>pending</td><td>approved print, to be made</td><td>proposed</td></tr>
+<tr><td>hi · Cool Pearl</td><td>#E3E9E8</td><td>pending</td><td>pending</td><td>approved print, to be made</td><td>proposed</td></tr>
+<tr><td>accent · Buoy Orange</td><td>#E8582A</td><td>pending</td><td>pending</td><td>approved print, to be made</td><td>proposed</td></tr>
+<tr><td>support · Kelp</td><td>#3E5A3C</td><td>pending</td><td>pending</td><td>approved print, to be made</td><td>proposed</td></tr>
+<tr><td>burn</td><td>#3A2518</td><td>–</td><td>–</td><td>stamp proof on pine</td><td>proposed</td></tr>
+</tbody>
+</table>
+<p><strong>One-ink collapse.</strong> The lo and accent tones become the ink. The mid tone (shell body) and the hi tone (pearl field) are removed, so the ground shows through. The stamp therefore keeps every line and loses only the fills.</p>
+</section>
+<section class="chapter" style="page: ch08"><header class="chapter-head"><span class="chapter-no">08</span><h2 id="typography">Typography</h2></header>
+<figure><img src="sheets/07-type.svg" alt="The outlined name and origin line with sources, and the reading-type specimen" style="width: 1200px"><figcaption>The outlined name and origin line with sources, and the reading-type specimen</figcaption></figure>
+<table>
+<thead><tr><th>Text role</th><th>Family, style and weight</th><th>Size / leading / unit</th><th>Spacing and width</th><th>Verified fallback</th></tr></thead>
+<tbody>
+<tr><td>Seal name</td><td>Zilla Slab Bold 1.1, SIL OFL; outlined</td><td>cap 8u on the arc</td><td>140/1000; TR −20, RA −10</td><td>not needed: outlines</td></tr>
+<tr><td>Origin line</td><td>Archivo 2.001, wght 640, wdth 100, SIL OFL; outlined</td><td>cap 5u on the arc</td><td>200/1000</td><td>not needed: outlines</td></tr>
+<tr><td>Crate label</td><td>Archivo Bold</td><td>26 pt / 1.2</td><td>0</td><td>Arial Narrow Bold: fits the same line</td></tr>
+<tr><td>Tag and invoice text</td><td>Archivo Regular</td><td>9–17 pt / 1.35</td><td>0</td><td>Arial: accents and °C checked</td></tr>
+<tr><td>Menu</td><td>Archivo Medium</td><td>22 pt / 1.3</td><td>0</td><td>Arial</td></tr>
+</tbody>
+</table>
+<p>Both families are SIL OFL and can be redistributed with their licence. The seal ships as outlines, so it never depends on an installed font.</p>
+</section>
+<section class="chapter" style="page: ch09"><header class="chapter-head"><span class="chapter-no">09</span><h2 id="applications">Applications</h2></header>
+<figure><img src="sheets/09-applications.svg" alt="A pine crate with the hot brand, a thermal neck tag, a market sticker, a van door and avatars" style="width: 1200px"><figcaption>A pine crate with the hot brand, a thermal neck tag, a market sticker, a van door and avatars</figcaption></figure>
+<ul>
+<li><strong>Crate side, pine.</strong> Full seal in one ink, 40 mm (proposed). The lot number sits at least 2X from the rope.</li>
+<li><strong>Neck tag, thermal.</strong> Simplified one-ink seal at 25 mm, minimum clear space, legal text in Archivo Regular.</li>
+<li><strong>Market sticker, 60 mm.</strong> Full colour seal with its pearl field. Die-cut 2X outside the rope.</li>
+<li><strong>Van door.</strong> Full reversed seal on estuary slate. The kelp band is not part of the seal.</li>
+<li><strong>Avatar.</strong> At 120 px the simplified tier fills the circular crop, so the crop edge is the ring and there is one ring, not two. At 32 px the micro tier takes over; the favicon tier applies below 24 px.</li>
+</ul>
+</section>
+<section class="chapter" style="page: ch10"><header class="chapter-head"><span class="chapter-no">10</span><h2 id="misuse">Misuse</h2></header>
+<figure><img src="sheets/08-misuse.svg" alt="Ten plausible errors, each with its correction" style="width: 1200px"><figcaption>Ten plausible errors, each with its correction</figcaption></figure>
+<table>
+<thead><tr><th>Error (figure)</th><th>Why it fails</th><th>Correction</th><th>File to use</th></tr></thead>
+<tbody>
+<tr><td>01 Stretched</td><td>distorts shell and rope</td><td>scale uniformly</td><td>any master</td></tr>
+<tr><td>02 Rotated</td><td>the name must read level</td><td>keep the seal upright</td><td>any master</td></tr>
+<tr><td>03 Recoloured rope</td><td>accent is reserved for the separators</td><td>slate rope</td><td><code>ostra_emblem_full_colour.svg</code></td></tr>
+<tr><td>04 Drop shadow</td><td>fills the rope gaps</td><td>flat on its ground</td><td>the file for the ground</td></tr>
+<tr><td>05 Inverted</td><td>lines bloat, body turns light</td><td>use the reversed file</td><td><code>ostra_emblem_full_reversed-pearl.svg</code></td></tr>
+<tr><td>06 Full tier at 32 px</td><td>rope and text turn grey</td><td>use micro below 64 px</td><td><code>ostra_emblem_micro_colour.svg</code></td></tr>
+<tr><td>07 Shell cut out</td><td>the seal is one unit</td><td>use the micro tier</td><td><code>ostra_emblem_micro_colour.svg</code></td></tr>
+<tr><td>08 One-ink on photo</td><td>lines vanish in the image</td><td>colour seal, with field</td><td><code>ostra_emblem_full_colour.svg</code></td></tr>
+<tr><td>09 Added "EST." badge</td><td>nothing joins the seal</td><td>remove it</td><td>any master</td></tr>
+<tr><td>10 Font swapped</td><td>the name is drawn art, not live text</td><td>use the outlined master</td><td>any master</td></tr>
+</tbody>
+</table>
+</section>
+<section class="chapter" style="page: ch11"><header class="chapter-head"><span class="chapter-no">11</span><h2 id="exceptions">Exceptions</h2></header>
+<p>The communications lead approves deviations. A request names the piece, the rule it breaks, why no standard file works, and includes a mock-up at real size. Approved exceptions are listed in this manual's change log with date and approver. Each one is reviewed at the next edition: it becomes a rule or it is withdrawn.</p>
+</section>
+<section class="chapter" style="page: ch12"><header class="chapter-head"><span class="chapter-no">12</span><h2 id="production-files-and-changes">Production, files and changes</h2></header>
+<ul>
+<li><strong>Source.</strong> <code>emblem.py</code> holds the model (every measurement). <code>generate.py</code> writes all masters, sheets and <code>brand.json</code>. Run <code>python3 generate.py</code>. The <code>outlines/*.json</code> files were written once from the OFL fonts with <code>examples/_tools/outline_text.py</code>.</li>
+<li><strong>Checks.</strong> Run <code>python3 plugins/inkset/scripts/check_svg.py examples/ostra/masters/*.svg examples/ostra/sheets/*.svg --manifest examples/ostra/brand.json --render</code>.
+<ul>
+<li>The result is <strong>0 errors</strong>. All warnings were reviewed.</li>
+<li>Most warnings are C-6: kinks under 2° caused by rounding coordinates to two decimals, and curvature heuristics on the frilled lip and the glyphs.</li>
+<li>C-12 warns that the full tier fails below 160 px. That is expected, and it is why the tiers exist.</li>
+<li>C-11 lists the declared variants (one-ink collapse, reversed optical file).</li>
+<li>C-1 and C-3 warnings come from sheet 02's clipped 8× window and the deliberate stretch in misuse 01.</li>
+</ul></li>
+<li><strong>Pending physical tests.</strong>
+<ul>
+<li>Stamp proof on pine at 30, 40 and 60 mm.</li>
+<li>CMYK and spot values from an approved print.</li>
+<li>Thermal printer test of the simplified tier at 25 mm.</li>
+</ul></li>
+<li><strong>Changes.</strong> v1.0, December 2026: first edition. If the outline changes, regenerate and recheck every tier, the reduction ladder and sheets 02–09.</li>
+</ul>
+</section>
+</body>
+</html>

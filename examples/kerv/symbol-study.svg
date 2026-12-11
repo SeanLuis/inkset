@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="kerv-symbol-study-title"><title id="kerv-symbol-study-title">KERV · symbol and construction</title>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="80" y="92" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="800" text-anchor="start" fill="#111111" letter-spacing="-1.5">KERV</text>
+<text x="80" y="126" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#555555">Symbol in one ink, with its construction</text>
+<text x="1520" y="92" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="16" font-weight="400" text-anchor="end" fill="#555555">TRACK &amp; FIELD · PROPOSAL</text>
+<path d="M80 150H1520" stroke="#111111" stroke-width="1.5"/>
+<path d="M800 180V770" stroke="#DDDDDD" stroke-width="1"/>
+<text x="80" y="200" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" text-anchor="start" fill="#111111">Symbol</text>
+<text x="840" y="200" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" text-anchor="start" fill="#111111">Construction</text>
+<path d="M0 -9A9 9 0 0 0 0 9H9V5H0A5 5 0 0 1 0 -5Z M-14.89 -1.81A15 15 0 0 0 0 15H9V11H0A11 11 0 0 1 -10.92 -1.33Z M-19.23 8.44A21 21 0 0 0 0 21H9V17H0A17 17 0 0 1 -15.57 6.83Z" fill="#000000" transform="translate(506.97 368) scale(17)"/>
+<defs><clipPath id="kerv-panel"><rect x="820" y="215" width="720" height="545"/></clipPath></defs>
+<g clip-path="url(#kerv-panel)"><g transform="translate(1266.97 368) scale(17)">
+<path d="M-32 -17V29M-31 -17V29M-30 -17V29M-29 -17V29M-28 -17V29M-27 -17V29M-26 -17V29M-25 -17V29M-24 -17V29M-23 -17V29M-22 -17V29M-21 -17V29M-20 -17V29M-19 -17V29M-18 -17V29M-17 -17V29M-16 -17V29M-15 -17V29M-14 -17V29M-13 -17V29M-12 -17V29M-11 -17V29M-10 -17V29M-9 -17V29M-8 -17V29M-7 -17V29M-6 -17V29M-5 -17V29M-4 -17V29M-3 -17V29M-2 -17V29M-1 -17V29M0 -17V29M1 -17V29M2 -17V29M3 -17V29M4 -17V29M5 -17V29M6 -17V29M7 -17V29M8 -17V29M9 -17V29M10 -17V29M11 -17V29M12 -17V29M13 -17V29M14 -17V29M15 -17V29M16 -17V29M17 -17V29M18 -17V29M19 -17V29M20 -17V29M21 -17V29M-32 -17H21M-32 -16H21M-32 -15H21M-32 -14H21M-32 -13H21M-32 -12H21M-32 -11H21M-32 -10H21M-32 -9H21M-32 -8H21M-32 -7H21M-32 -6H21M-32 -5H21M-32 -4H21M-32 -3H21M-32 -2H21M-32 -1H21M-32 0H21M-32 1H21M-32 2H21M-32 3H21M-32 4H21M-32 5H21M-32 6H21M-32 7H21M-32 8H21M-32 9H21M-32 10H21M-32 11H21M-32 12H21M-32 13H21M-32 14H21M-32 15H21M-32 16H21M-32 17H21M-32 18H21M-32 19H21M-32 20H21M-32 21H21M-32 22H21M-32 23H21M-32 24H21M-32 25H21M-32 26H21M-32 27H21M-32 28H21M-32 29H21" stroke="#000000" stroke-opacity="0.06" stroke-width="0.06" fill="none"/>
+<path d="M0 -9A9 9 0 0 0 0 9H9V5H0A5 5 0 0 1 0 -5Z M-14.89 -1.81A15 15 0 0 0 0 15H9V11H0A11 11 0 0 1 -10.92 -1.33Z M-19.23 8.44A21 21 0 0 0 0 21H9V17H0A17 17 0 0 1 -15.57 6.83Z" fill="#000000" fill-opacity="0.08" stroke="#000000" stroke-width="0.08"/>
+<circle cx="0" cy="0" r="5" fill="none" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<circle cx="0" cy="0" r="9" fill="none" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<circle cx="0" cy="0" r="11" fill="none" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<circle cx="0" cy="0" r="15" fill="none" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<circle cx="0" cy="0" r="17" fill="none" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<circle cx="0" cy="0" r="21" fill="none" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<path d="M0 5H13" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<path d="M0 9H13" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<path d="M0 11H13" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<path d="M0 15H13" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<path d="M0 17H13" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<path d="M0 21H13" stroke="#2E5BFF" stroke-opacity="0.55" stroke-width="0.06"/>
+<path d="M0 -5V22.2" stroke="#2E5BFF" stroke-width="0.06" stroke-dasharray="0.24 0.24"/>
+<path d="M9 -6V24" stroke="#000000" stroke-width="0.08"/>
+<path d="M0 0L0 -10.3" stroke="#2E5BFF" stroke-width="0.08"/>
+<path d="M0 0L-16.18 -1.96" stroke="#2E5BFF" stroke-width="0.08"/>
+<path d="M0 0L-20.42 8.96" stroke="#2E5BFF" stroke-width="0.08"/>
+<path d="M-0.8 0H0.8M0 -0.8V0.8" stroke="#000000" stroke-width="0.08"/>
+</g></g>
+<text x="1280.57" y="254" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" text-anchor="start" fill="#2E5BFF" paint-order="stroke" stroke="#FFFFFF" stroke-width="5">180.0°</text>
+<text x="969.95" y="336.94" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" text-anchor="middle" fill="#2E5BFF" paint-order="stroke" stroke="#FFFFFF" stroke-width="5">96.9°</text>
+<text x="899.56" y="534.16" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" text-anchor="middle" fill="#2E5BFF" paint-order="stroke" stroke="#FFFFFF" stroke-width="5">66.3°</text>
+<text x="1419.97" y="255.8" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" font-weight="400" text-anchor="middle" fill="#111111">finish</text>
+<text x="1266.97" y="765.8" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" font-weight="400" text-anchor="middle" fill="#2E5BFF" paint-order="stroke" stroke="#FFFFFF" stroke-width="5">end of bend</text>
+<text x="1289.07" y="347.6" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" text-anchor="start" fill="#111111">C</text>
+<path d="M80 800H1520" stroke="#111111" stroke-width="1.5"/>
+<text x="80" y="840" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" text-anchor="start" fill="#111111">At real size</text>
+<path d="M0 -9A9 9 0 0 0 0 9H9V5H0A5 5 0 0 1 0 -5Z M-14.89 -1.81A15 15 0 0 0 0 15H9V11H0A11 11 0 0 1 -10.92 -1.33Z M-19.23 8.44A21 21 0 0 0 0 21H9V17H0A17 17 0 0 1 -15.57 6.83Z" fill="#000000" transform="translate(90.26 893.8) scale(0.53)"/>
+<text x="80" y="935" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#555555">16 px</text>
+<path d="M0 -9A9 9 0 0 0 0 9H9V5H0A5 5 0 0 1 0 -5Z M-14.89 -1.81A15 15 0 0 0 0 15H9V11H0A11 11 0 0 1 -10.92 -1.33Z M-19.23 8.44A21 21 0 0 0 0 21H9V17H0A17 17 0 0 1 -15.57 6.83Z" fill="#000000" transform="translate(181.38 888.2) scale(0.8)"/>
+<text x="166" y="935" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#555555">24 px</text>
+<path d="M0 -9A9 9 0 0 0 0 9H9V5H0A5 5 0 0 1 0 -5Z M-14.89 -1.81A15 15 0 0 0 0 15H9V11H0A11 11 0 0 1 -10.92 -1.33Z M-19.23 8.44A21 21 0 0 0 0 21H9V17H0A17 17 0 0 1 -15.57 6.83Z" fill="#000000" transform="translate(272.51 882.6) scale(1.07)"/>
+<text x="252" y="935" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#555555">32 px</text>
+<path d="M0 -9A9 9 0 0 0 0 9H9V5H0A5 5 0 0 1 0 -5Z M-14.89 -1.81A15 15 0 0 0 0 15H9V11H0A11 11 0 0 1 -10.92 -1.33Z M-19.23 8.44A21 21 0 0 0 0 21H9V17H0A17 17 0 0 1 -15.57 6.83Z" fill="#000000" transform="translate(368.77 871.4) scale(1.6)"/>
+<text x="338" y="935" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#555555">48 px</text>
+<text x="840" y="838" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#333333">Lane / lane line</text>
+<text x="1520" y="838" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="16" font-weight="400" text-anchor="end" fill="#111111">4 u / 2 u</text>
+<text x="840" y="866" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#333333">Inner radius</text>
+<text x="1520" y="866" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="16" font-weight="400" text-anchor="end" fill="#111111">5 u</text>
+<text x="840" y="894" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#333333">Start sweeps</text>
+<text x="1520" y="894" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="16" font-weight="400" text-anchor="end" fill="#111111">180.0° · 96.9° · 66.3°</text>
+<text x="840" y="922" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#333333">Rule</text>
+<text x="1520" y="922" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="16" font-weight="400" text-anchor="end" fill="#111111">sweep × centre radius = 1260</text>
+<text x="840" y="950" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#333333">Straight to finish</text>
+<text x="1520" y="950" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="16" font-weight="400" text-anchor="end" fill="#111111">9 u</text>
+</svg>

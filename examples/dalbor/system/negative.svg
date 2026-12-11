@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" role="img" aria-labelledby="title"><title id="title">DALBOR negative</title>
+<rect width="1600" height="760" fill="#FFFFFF"/>
+<text x="60" y="74" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#111111">DALBOR</text>
+<text x="60" y="104" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#555555">Stage 6 · negative files: an optical variant, not an inverted copy</text>
+<text x="1540" y="74" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="end" fill="#555555">PROPOSED · AWAITING APPROVAL</text>
+<path d="M60 124H1540" stroke="#111111" stroke-width="1.5"/>
+<rect x="60" y="170" width="460" height="320" fill="#291C15" stroke="#CCCCCC"/>
+<path fill="#FFFFFF" d="M130 210L190 210L190 450L130 450ZM220 210L280 210L280 450L220 450ZM310 210L370 210L370 360A30 30 0 0 0 400 390L460 390L460 450L400 450A90 90 0 0 1 310 360Z"/>
+<text x="60" y="515" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">Positive recoloured white (not to use)</text>
+<rect x="560" y="170" width="460" height="320" fill="#291C15" stroke="#CCCCCC"/>
+<path fill="#FFFFFF" d="M631.88 211.88L688.12 211.88L688.12 448.12L631.88 448.12ZM721.88 211.88L778.12 211.88L778.12 448.12L721.88 448.12ZM811.88 211.88L868.12 211.88L868.12 360A31.88 31.88 0 0 0 900 391.88L958.12 391.88L958.12 448.12L900 448.12A88.12 88.12 0 0 1 811.88 360Z"/>
+<text x="560" y="515" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" fill="#111111">Negative file: edges in by 0.0625 m (1/16 m)</text>
+<rect x="1060" y="170" width="460" height="320" fill="#FFFFFF" stroke="#CCCCCC"/>
+<path fill="#291C15" d="M1130 210L1190 210L1190 450L1130 450ZM1220 210L1280 210L1280 450L1220 450ZM1310 210L1370 210L1370 360A30 30 0 0 0 1400 390L1460 390L1460 450L1400 450A90 90 0 0 1 1310 360Z"/>
+<text x="1060" y="515" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#111111">Positive on white, for reference</text>
+<text x="60" y="580" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111111">At 32 · 24 · 16 px on Furrow: positive recoloured (left of each pair) and negative file (right)</text>
+<rect x="60" y="600" width="900" height="100" fill="#291C15"/>
+<path fill="#FFFFFF" d="M100 624L108 624L108 656L100 656ZM112 624L120 624L120 656L112 656ZM124 624L132 624L132 644A4 4 0 0 0 136 648L144 648L144 656L136 656A12 12 0 0 1 124 644Z"/>
+<text x="100" y="684" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="start" fill="#CEC9C7">pos. 32</text>
+<path fill="#FFFFFF" d="M180.25 624.25L187.75 624.25L187.75 655.75L180.25 655.75ZM192.25 624.25L199.75 624.25L199.75 655.75L192.25 655.75ZM204.25 624.25L211.75 624.25L211.75 644A4.25 4.25 0 0 0 216 648.25L223.75 648.25L223.75 655.75L216 655.75A11.75 11.75 0 0 1 204.25 644Z"/>
+<text x="180" y="684" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="start" fill="#CEC9C7">neg. 32</text>
+<path fill="#FFFFFF" d="M320 632L326 632L326 656L320 656ZM329 632L335 632L335 656L329 656ZM338 632L344 632L344 647A3 3 0 0 0 347 650L353 650L353 656L347 656A9 9 0 0 1 338 647Z"/>
+<text x="320" y="684" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="start" fill="#CEC9C7">pos. 24</text>
+<path fill="#FFFFFF" d="M400.19 632.19L405.81 632.19L405.81 655.81L400.19 655.81ZM409.19 632.19L414.81 632.19L414.81 655.81L409.19 655.81ZM418.19 632.19L423.81 632.19L423.81 647A3.19 3.19 0 0 0 427 650.19L432.81 650.19L432.81 655.81L427 655.81A8.81 8.81 0 0 1 418.19 647Z"/>
+<text x="400" y="684" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="start" fill="#CEC9C7">neg. 24</text>
+<path fill="#FFFFFF" d="M540 640L544 640L544 656L540 656ZM546 640L550 640L550 656L546 656ZM552 640L556 640L556 650A2 2 0 0 0 558 652L562 652L562 656L558 656A6 6 0 0 1 552 650Z"/>
+<text x="540" y="684" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="start" fill="#CEC9C7">pos. 16</text>
+<path fill="#FFFFFF" d="M620.12 640.12L623.88 640.12L623.88 655.88L620.12 655.88ZM626.12 640.12L629.88 640.12L629.88 655.88L626.12 655.88ZM632.12 640.12L635.88 640.12L635.88 650A2.12 2.12 0 0 0 638 652.12L641.88 652.12L641.88 655.88L638 655.88A5.88 5.88 0 0 1 632.12 650Z"/>
+<text x="620" y="684" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="400" text-anchor="start" fill="#CEC9C7">neg. 16</text>
+<text x="1000" y="620" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">The word in negative files is outlined from wght 650 instead of 700, same tracking (+45 u).</text>
+<text x="1000" y="642" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#555555">Judged on screen. On dark fabric and banners the delta is to confirm on a printed sample.</text>
+</svg>

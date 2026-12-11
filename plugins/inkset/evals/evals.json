@@ -1,0 +1,35 @@
+{
+  "skill_name": "inkset",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I need a wordmark (just the name) for the bakery cooperative \"Panadería Íñiguez & Peña\". It goes on the shop sign, on kraft-paper bags and on the Instagram avatar. Give me the SVGs and a proof sheet.",
+      "expected_output": "A wordmark that preserves the literal spelling exactly, including Í, ñ, the ampersand and capitalisation, with no transliteration. The project sheet records the starting typeface (family, version, source, license that allows outlining and modification) and lists each modification as a measured delta on a named glyph; the letters were not drawn from a homemade alphabet. The obvious answer for a bakery is written down and the result is not a default geometric sans in wide tracking, nor the cream + serif + terracotta palette, unless the sheet justifies it from the brief. Distribution SVGs contain outlines only (no live <text>, no font dependency), one paint per colour role, and are named brand_role_variant_colour_size_version.svg. A reading proof shows the full name at the narrowest committed size (the avatar) on light, kraft and dark grounds, states where the first counter closes or accents merge, and either sets the minimum size or switches the avatar to a short form. The spelling rule (capitalisation, accents, ampersand) appears as a manual rule. check_svg.py ran with --role and --render and reports zero errors; its contact sheet PNG was opened and critiqued before the text report was read.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Design a detailed crest for the Villanueva Rowing Club (founded 1921): crossed oars, the river, an oak from the town square and a ribbon with the year. It goes on embroidered jackets, the website header and a 32 px favicon. SVG masters please.",
+      "expected_output": "The tier is named (detailed mark or illustrated emblem) before drawing, with an estimate; if illustrated emblem, a simpler fallback is offered. A shape inventory table exists before geometry, each row with job, level, z-order, tone and the tier it survives to; shapes without a job are cut. The generator has one model block (unit, named constants, derived values, precision) and every number on the construction sheet is formatted from it. Crossings of oars and ribbon use a z-list and real gaps cut into the under-strand, with no white or paper-coloured strokes and no paper-filled fake counters in one-color or negative files. Tones are 3–4 tokens plus one accent, each with a one-ink collapse rule; the one-color file is a single paint with holes or hatches, suitable for embroidery outlines. A responsive set ships as three tiers (full, simplified, monogram/favicon) with switch sizes taken from a rendered reduction ladder; the 32 px tier is pixel-snapped. check_svg.py was run with --render --sheet --zoom auto on every file and ends at zero errors; the contact sheet and 8x crops were opened and a written critique (specificity verdict, 2-second read, P0–P3 issues) precedes the checker synthesis. Fixes were done in one batch with at most one confirmation round.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Here is our current logo as a PNG (logo_2019.png, 600x240). We don't have the vector. Can you write a brand manual for it so our agency stops misusing it?",
+      "expected_output": "The manual documents the existing mark without redesigning it. Every measurement taken from the bitmap is labelled as an estimate, with the pixel size it was measured at, and any vector is labelled a reconstruction, not the original. No colour, minimum size or rule is marked as approved unless the user supplied that approval; new rules are labelled proposals with status fields (proposed / measured / approved by). Clear space is one unit taken from a visible part of the mark, with ideal and minimum values measured from the ink. Colour is given as a value matrix (white, light, medium, dark, brand colour, photo). The misuse page shows 8–12 plausible errors rendered from the reconstruction, each beside its correction and the file to use. The manual states that the construction grid is for rebuilds and audits only, includes an exception procedure, a delivery matrix with file naming, and a list of outstanding items (vector original, print swatch, physical tests).",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "We have the symbol SVG for our note-taking app 'Margen'. Make the full icon set: iOS/macOS app icon, Android adaptive icon, a maskable web manifest icon and the favicon. It has to look sharp at 16 px.",
+      "expected_output": "Apple deliverable is an unmasked 1024x1024 square (layers where applicable) with no pre-applied corner mask and the core centred; default, dark and tinted appearances were checked. Android delivers 108x108 dp foreground and background layers with the logo inside the central 66 dp (and at least 48 dp), plus a monochrome layer. The maskable icon keeps all ink inside the centred circle of radius 40% of the shorter side, at 192 and 512 px, marked purpose maskable. The favicon ships as an SVG plus a hand-hinted 16 px (and 32 px) file whose axis-aligned edges land on whole pixels and whose strokes and gaps are whole pixels; if the master's detail fails at 16 px, a micro variant changes only what failed and its switch size is documented. Ink is placed on a keyline grid. check_svg.py --role icon --sizes 16,24,32,48 --grid 1 --render reports zero errors and the contact sheet at those sizes on light and dark grounds was opened and read.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Write the logo section of the manual for 'Festival Umbral 2027', co-presented by the city council and a beer sponsor. Partners' logos will sit next to ours on posters, the website and the stage screen.",
+      "expected_output": "The co-branding rule states equal visual weight, not equal size, judged at size of use, with alignment to the partner logotype's cap height or optical centre, a defined order and side, a separation of at least the larger clear-space value, and the relationship stated in text (for example 'co-presented by'). It includes an example with the longest partner name. Clear space is one unit X taken from a measured part of the festival mark, with ideal and minimum values measured from the ink. Minimum sizes are given per file and per lockup, in px and mm, with what is measured. A misuse page shows 8–12 plausible errors (such as stretching, recolouring outside the value matrix, partner logo larger than ours, rebuilt lockup gap, placing on busy photography), each paired with its correction and the file to use. The file selector table appears at the start with names following brand_role_variant_colour_size_version.ext. No approvals are attributed to the council or sponsor without evidence, and an exception procedure names who approves deviations.",
+      "files": []
+    }
+  ]
+}

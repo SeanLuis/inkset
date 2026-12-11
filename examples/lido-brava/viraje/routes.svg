@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 265" role="img" aria-labelledby="viraje-routes-title"><title id="viraje-routes-title">Tres lecturas para la piscina de mar</title>
+<rect x="0" y="0" width="900" height="265" fill="#F4F5E8"/>
+<g transform="translate(54 68) scale(5)"><path d="M6 16Q10 11 14 16T22 16T30 16V21Q26 25 22 21T14 21T6 21ZM10 12L17 5L23 8L22 11L18 9L14 14ZM25 4A3 3 0 1 0 25.01 4Z" fill="#123C95"/></g>
+<path d="M362 98H486V115H436V191H412V115H362Z" fill="#123C95"/>
+<path d="M703.45 94L761.64 94C790.55 94 814 117.45 814 146.36C814 175.28 790.55 198.73 761.64 198.73L654 198.73L659.82 184.18L761.64 184.18C782.52 184.18 799.45 167.25 799.45 146.36C799.45 125.48 782.52 108.55 761.64 108.55L697.64 108.55ZM744.18 120.18L761.64 120.18C776.09 120.18 787.82 131.91 787.82 146.36C787.82 160.82 776.09 172.55 761.64 172.55L681.64 172.55L687.45 158L761.64 158C768.07 158 773.27 152.79 773.27 146.36C773.27 139.93 768.07 134.73 761.64 134.73L738.36 134.73Z" fill="#123C95"/>
+<text x="75" y="236" fill="#123C95" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Nadador</text>
+<text x="348" y="236" fill="#123C95" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Fin de calle</text>
+<text x="682" y="236" fill="#123C95" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0">Viraje</text>
+</svg>

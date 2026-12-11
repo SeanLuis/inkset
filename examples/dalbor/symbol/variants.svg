@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 820" role="img" aria-labelledby="title"><title id="title">DALBOR route 1 variant study</title>
+<rect width="1600" height="820" fill="#FFFFFF"/>
+<text x="60" y="74" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#111111">DALBOR</text>
+<text x="60" y="104" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#555555">Stage 4 · route 1 (Furrow): which drawing reads as a field, not as letters</text>
+<text x="1540" y="74" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="end" fill="#555555">STUDY · PROPOSAL</text>
+<path d="M60 124H1540" stroke="#111111" stroke-width="1.5"/>
+<defs><filter id="blur"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<path fill="#000000" d="M0 8 A8 8 0 0 1 16 8 V64 A8 8 0 0 1 0 64ZM28 8 A8 8 0 0 1 44 8 V64 A8 8 0 0 1 28 64ZM56 8 A8 8 0 0 1 72 8 V72 A8 8 0 0 0 80 80 H96 A8 8 0 0 1 96 96 H80 A24 24 0 0 1 56 72Z" transform="translate(60 170) scale(1.6667)"/>
+<path fill="#000000" d="M0 8 A8 8 0 0 1 16 8 V64 A8 8 0 0 1 0 64ZM28 8 A8 8 0 0 1 44 8 V64 A8 8 0 0 1 28 64ZM56 8 A8 8 0 0 1 72 8 V72 A8 8 0 0 0 80 80 H96 A8 8 0 0 1 96 96 H80 A24 24 0 0 1 56 72Z" transform="translate(60 420) scale(1.25)" filter="url(#blur)"/>
+<path fill="#000000" d="M0 8 A8 8 0 0 1 16 8 V64 A8 8 0 0 1 0 64ZM28 8 A8 8 0 0 1 44 8 V64 A8 8 0 0 1 28 64ZM56 8 A8 8 0 0 1 72 8 V72 A8 8 0 0 0 80 80 H96 A8 8 0 0 1 96 96 H80 A24 24 0 0 1 56 72Z" transform="translate(60 608) scale(0.3333)"/>
+<path fill="#000000" d="M0 8 A8 8 0 0 1 16 8 V64 A8 8 0 0 1 0 64ZM28 8 A8 8 0 0 1 44 8 V64 A8 8 0 0 1 28 64ZM56 8 A8 8 0 0 1 72 8 V72 A8 8 0 0 0 80 80 H96 A8 8 0 0 1 96 96 H80 A24 24 0 0 1 56 72Z" transform="translate(112.66666666666666 616) scale(0.25)"/>
+<path fill="#000000" d="M0 8 A8 8 0 0 1 16 8 V64 A8 8 0 0 1 0 64ZM28 8 A8 8 0 0 1 44 8 V64 A8 8 0 0 1 28 64ZM56 8 A8 8 0 0 1 72 8 V72 A8 8 0 0 0 80 80 H96 A8 8 0 0 1 96 96 H80 A24 24 0 0 1 56 72Z" transform="translate(156.66666666666666 624) scale(0.1667)"/>
+<text x="60" y="365" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Sketch: 3 round rows, 2 : 1.5 : 9</text>
+<path fill="#000000" d="M0 0 H12 V96 H0ZM24 0 H36 V96 H24ZM48 0 H60 V96 H48ZM72 0 H84 V72 A12 12 0 0 0 96 84 H120 V96 H96 A24 24 0 0 1 72 72Z" transform="translate(360 170) scale(1.6667)"/>
+<path fill="#000000" d="M0 0 H12 V96 H0ZM24 0 H36 V96 H24ZM48 0 H60 V96 H48ZM72 0 H84 V72 A12 12 0 0 0 96 84 H120 V96 H96 A24 24 0 0 1 72 72Z" transform="translate(360 420) scale(1.25)" filter="url(#blur)"/>
+<path fill="#000000" d="M0 0 H12 V96 H0ZM24 0 H36 V96 H24ZM48 0 H60 V96 H48ZM72 0 H84 V72 A12 12 0 0 0 96 84 H120 V96 H96 A24 24 0 0 1 72 72Z" transform="translate(360 608) scale(0.3333)"/>
+<path fill="#000000" d="M0 0 H12 V96 H0ZM24 0 H36 V96 H24ZM48 0 H60 V96 H48ZM72 0 H84 V72 A12 12 0 0 0 96 84 H120 V96 H96 A24 24 0 0 1 72 72Z" transform="translate(418.0 616) scale(0.25)"/>
+<path fill="#000000" d="M0 0 H12 V96 H0ZM24 0 H36 V96 H24ZM48 0 H60 V96 H48ZM72 0 H84 V72 A12 12 0 0 0 96 84 H120 V96 H96 A24 24 0 0 1 72 72Z" transform="translate(466.0 624) scale(0.1667)"/>
+<text x="360" y="365" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111111">B: 4 rows, 1 m, gap 1 m, flat ends</text>
+<path fill="#000000" d="M0 0 H24 V96 H0ZM36 0 H60 V96 H36ZM72 0 H96 V60 A12 12 0 0 0 108 72 H132 V96 H108 A36 36 0 0 1 72 60Z" transform="translate(660 170) scale(1.6667)"/>
+<path fill="#000000" d="M0 0 H24 V96 H0ZM36 0 H60 V96 H36ZM72 0 H96 V60 A12 12 0 0 0 108 72 H132 V96 H108 A36 36 0 0 1 72 60Z" transform="translate(660 420) scale(1.25)" filter="url(#blur)"/>
+<path fill="#000000" d="M0 0 H24 V96 H0ZM36 0 H60 V96 H36ZM72 0 H96 V60 A12 12 0 0 0 108 72 H132 V96 H108 A36 36 0 0 1 72 60Z" transform="translate(660 608) scale(0.3333)"/>
+<path fill="#000000" d="M0 0 H24 V96 H0ZM36 0 H60 V96 H36ZM72 0 H96 V60 A12 12 0 0 0 108 72 H132 V96 H108 A36 36 0 0 1 72 60Z" transform="translate(722.0 616) scale(0.25)"/>
+<path fill="#000000" d="M0 0 H24 V96 H0ZM36 0 H60 V96 H36ZM72 0 H96 V60 A12 12 0 0 0 108 72 H132 V96 H108 A36 36 0 0 1 72 60Z" transform="translate(773.0 624) scale(0.1667)"/>
+<text x="660" y="365" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111111">F: 3 rows, 2 m, gap 1 m, flat ends</text>
+<path fill="#000000" d="M48 0 H120 L120 24 H36ZM30 36 H120 L120 60 H18ZM12 72 H168 L168 96 H0Z" transform="translate(960 170) scale(1.6667)"/>
+<path fill="#000000" d="M48 0 H120 L120 24 H36ZM30 36 H120 L120 60 H18ZM12 72 H168 L168 96 H0Z" transform="translate(960 420) scale(1.25)" filter="url(#blur)"/>
+<path fill="#000000" d="M48 0 H120 L120 24 H36ZM30 36 H120 L120 60 H18ZM12 72 H168 L168 96 H0Z" transform="translate(960 608) scale(0.3333)"/>
+<path fill="#000000" d="M48 0 H120 L120 24 H36ZM30 36 H120 L120 60 H18ZM12 72 H168 L168 96 H0Z" transform="translate(1034.0 616) scale(0.25)"/>
+<path fill="#000000" d="M48 0 H120 L120 24 H36ZM30 36 H120 L120 60 H18ZM12 72 H168 L168 96 H0Z" transform="translate(1094.0 624) scale(0.1667)"/>
+<text x="960" y="365" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111111">H: 3 rows across a slanted plot edge</text>
+<path fill="#000000" d="M48 0 H96 L108 24 H36ZM30 36 H114 L126 60 H18ZM12 72 H192 L192 96 H0Z" transform="translate(1260 170) scale(1.6667)"/>
+<path fill="#000000" d="M48 0 H96 L108 24 H36ZM30 36 H114 L126 60 H18ZM12 72 H192 L192 96 H0Z" transform="translate(1260 420) scale(1.25)" filter="url(#blur)"/>
+<path fill="#000000" d="M48 0 H96 L108 24 H36ZM30 36 H114 L126 60 H18ZM12 72 H192 L192 96 H0Z" transform="translate(1260 608) scale(0.3333)"/>
+<path fill="#000000" d="M48 0 H96 L108 24 H36ZM30 36 H114 L126 60 H18ZM12 72 H192 L192 96 H0Z" transform="translate(1342.0 616) scale(0.25)"/>
+<path fill="#000000" d="M48 0 H96 L108 24 H36ZM30 36 H114 L126 60 H18ZM12 72 H192 L192 96 H0Z" transform="translate(1408.0 624) scale(0.1667)"/>
+<text x="1260" y="365" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111111">I: plot as a parallelogram</text>
+<text x="60" y="700" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#555555">Row 1: 160 px · row 2: blur 4 px at 120 px (read from 2 m) · row 3: 32, 24 and 16 px</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1180" role="img" aria-labelledby="title"><title id="title">DALBOR icons</title>
+<rect width="1600" height="1180" fill="#FFFFFF"/>
+<text x="60" y="74" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#111111">DALBOR</text>
+<text x="60" y="104" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#555555">Stage 7 · app icon, adaptive and maskable layers, favicon</text>
+<text x="1540" y="74" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="end" fill="#555555">PROPOSED · AWAITING APPROVAL</text>
+<path d="M60 124H1540" stroke="#111111" stroke-width="1.5"/>
+<text x="60" y="160" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">App icon: Crate orange tile, Furrow symbol (ink on signal 4.63:1). Unmasked 1024 square for Apple; the system masks it.</text>
+<defs><clipPath id="cl15995585"><rect x="60" y="190" width="220" height="220"/></clipPath></defs><g clip-path="url(#cl15995585)"><rect x="60" y="190" width="220" height="220" fill="#DA6600"/><path fill="#291C15" d="M103.83 251.88L127.89 251.88L127.89 348.12L103.83 348.12ZM139.92 251.88L163.98 251.88L163.98 348.12L139.92 348.12ZM176.02 251.88L200.08 251.88L200.08 312.03A12.03 12.03 0 0 0 212.11 324.06L236.17 324.06L236.17 348.12L212.11 348.12A36.09 36.09 0 0 1 176.02 312.03Z"/></g>
+<text x="60" y="434" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#111111">unmasked 1024 (as delivered)</text>
+<defs><clipPath id="cl12949830"><rect x="320" y="190" width="220" height="220" rx="49.5"/></clipPath></defs><g clip-path="url(#cl12949830)"><rect x="320" y="190" width="220" height="220" fill="#DA6600"/><path fill="#291C15" d="M363.83 251.88L387.89 251.88L387.89 348.12L363.83 348.12ZM399.92 251.88L423.98 251.88L423.98 348.12L399.92 348.12ZM436.02 251.88L460.08 251.88L460.08 312.03A12.03 12.03 0 0 0 472.11 324.06L496.17 324.06L496.17 348.12L472.11 348.12A36.09 36.09 0 0 1 436.02 312.03Z"/></g>
+<text x="320" y="434" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#111111">iOS / macOS mask</text>
+<defs><clipPath id="cl21934385"><circle cx="690.0" cy="300.0" r="110.0"/></clipPath></defs><g clip-path="url(#cl21934385)"><rect x="580" y="190" width="220" height="220" fill="#DA6600"/><path fill="#291C15" d="M623.83 251.88L647.89 251.88L647.89 348.12L623.83 348.12ZM659.92 251.88L683.98 251.88L683.98 348.12L659.92 348.12ZM696.02 251.88L720.08 251.88L720.08 312.03A12.03 12.03 0 0 0 732.11 324.06L756.17 324.06L756.17 348.12L732.11 348.12A36.09 36.09 0 0 1 696.02 312.03Z"/></g>
+<text x="580" y="434" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#111111">Android circle mask</text>
+<rect x="900" y="190" width="220" height="220" fill="#DA6600"/>
+<path fill="#291C15" d="M959.58 263.33L977.92 263.33L977.92 336.67L959.58 336.67ZM987.08 263.33L1005.42 263.33L1005.42 336.67L987.08 336.67ZM1014.58 263.33L1032.92 263.33L1032.92 309.17A9.17 9.17 0 0 0 1042.08 318.33L1060.42 318.33L1060.42 336.67L1042.08 336.67A27.5 27.5 0 0 1 1014.58 309.17Z"/>
+<circle cx="1010" cy="300" r="67.22222222222223" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="900" y="434" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#111111">Android 108 dp: logo 49.5 dp</text>
+<text x="900" y="452" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#111111">wide, inside the 66 dp circle</text>
+<rect x="1200" y="190" width="220" height="220" fill="#DA6600"/>
+<path fill="#291C15" d="M1243.83 251.88L1267.89 251.88L1267.89 348.12L1243.83 348.12ZM1279.92 251.88L1303.98 251.88L1303.98 348.12L1279.92 348.12ZM1316.02 251.88L1340.08 251.88L1340.08 312.03A12.03 12.03 0 0 0 1352.11 324.06L1376.17 324.06L1376.17 348.12L1352.11 348.12A36.09 36.09 0 0 1 1316.02 312.03Z"/>
+<circle cx="1310" cy="300" r="88.0" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="1200" y="434" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#111111">Maskable 512: inside</text>
+<text x="1200" y="452" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#111111">the 40% circle</text>
+<rect x="60" y="490" width="720" height="200" rx="16" fill="#E7E4E2"/>
+<rect x="100" y="530" width="96" height="96" rx="21.6" fill="#4A7BD0"/>
+<rect x="236" y="530" width="96" height="96" rx="21.6" fill="#3BA55C"/>
+<defs><clipPath id="cl90262690"><rect x="372" y="530" width="96" height="96" rx="21.6"/></clipPath></defs><g clip-path="url(#cl90262690)"><rect x="372" y="530" width="96" height="96" fill="#DA6600"/><path fill="#291C15" d="M391.12 557L401.62 557L401.62 599L391.12 599ZM406.88 557L417.38 557L417.38 599L406.88 599ZM422.62 557L433.12 557L433.12 583.25A5.25 5.25 0 0 0 438.38 588.5L448.88 588.5L448.88 599L438.38 599A15.75 15.75 0 0 1 422.62 583.25Z"/></g>
+<rect x="508" y="530" width="96" height="96" rx="21.6" fill="#E9E9EE"/>
+<rect x="644" y="530" width="96" height="96" rx="21.6" fill="#222222"/>
+<text x="60" y="720" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#111111">light home screen (other icons are neutral stand-ins)</text>
+<rect x="820" y="490" width="720" height="200" rx="16" fill="#1B110C"/>
+<rect x="860" y="530" width="96" height="96" rx="21.6" fill="#4A7BD0"/>
+<rect x="996" y="530" width="96" height="96" rx="21.6" fill="#3BA55C"/>
+<defs><clipPath id="cl14725380"><rect x="1132" y="530" width="96" height="96" rx="21.6"/></clipPath></defs><g clip-path="url(#cl14725380)"><rect x="1132" y="530" width="96" height="96" fill="#DA6600"/><path fill="#291C15" d="M1151.12 557L1161.62 557L1161.62 599L1151.12 599ZM1166.88 557L1177.38 557L1177.38 599L1166.88 599ZM1182.62 557L1193.12 557L1193.12 583.25A5.25 5.25 0 0 0 1198.38 588.5L1208.88 588.5L1208.88 599L1198.38 599A15.75 15.75 0 0 1 1182.62 583.25Z"/></g>
+<rect x="1268" y="530" width="96" height="96" rx="21.6" fill="#E9E9EE"/>
+<rect x="1404" y="530" width="96" height="96" rx="21.6" fill="#222222"/>
+<text x="820" y="720" font-family="Menlo, Consolas, monospace" font-size="12.5" font-weight="400" text-anchor="start" fill="#111111">dark home screen (other icons are neutral stand-ins)</text>
+<text x="60" y="790" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#111111">Favicons in a browser tab: module = 1 px at 16, 2 px at 32 (every straight edge on the pixel grid); SVG favicon switches to white in dark mode</text>
+<rect x="60" y="810" width="720" height="56" rx="10" fill="#F1F1F3"/>
+<path fill="#291C15" d="M80 834L82 834L82 842L80 842ZM83 834L85 834L85 842L83 842ZM86 834L88 834L88 839A1 1 0 0 0 89 840L91 840L91 842L89 842A3 3 0 0 1 86 839Z"/>
+<text x="104" y="843" font-family="Helvetica, Arial" font-size="14" fill="#222222">Dalbor · Lots</text>
+<path fill="#291C15" d="M300 830L304 830L304 846L300 846ZM306 830L310 830L310 846L306 846ZM312 830L316 830L316 840A2 2 0 0 0 318 842L322 842L322 846L318 846A6 6 0 0 1 312 840Z"/>
+<text x="330" y="843" font-family="Helvetica, Arial" font-size="14" fill="#222222">32 px (retina tab)</text>
+<rect x="820" y="810" width="720" height="56" rx="10" fill="#2B2B30"/>
+<path fill="#FFFFFF" d="M840 834L842 834L842 842L840 842ZM843 834L845 834L845 842L843 842ZM846 834L848 834L848 839A1 1 0 0 0 849 840L851 840L851 842L849 842A3 3 0 0 1 846 839Z"/>
+<text x="864" y="843" font-family="Helvetica, Arial" font-size="14" fill="#EEEEEE">Dalbor · Lots</text>
+<path fill="#FFFFFF" d="M1060 830L1064 830L1064 846L1060 846ZM1066 830L1070 830L1070 846L1066 846ZM1072 830L1076 830L1076 840A2 2 0 0 0 1078 842L1082 842L1082 846L1078 846A6 6 0 0 1 1072 840Z"/>
+<text x="1090" y="843" font-family="Helvetica, Arial" font-size="14" fill="#EEEEEE">32 px (retina tab)</text>
+<text x="60" y="920" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#111111">16 px favicon, each square 1 px:</text>
+<rect x="60" y="935" width="192" height="192" fill="#FFFFFF" stroke="#CCCCCC"/>
+<path fill="#291C15" d="M84 983L108 983L108 1079L84 1079ZM120 983L144 983L144 1079L120 1079ZM156 983L180 983L180 1043A12 12 0 0 0 192 1055L216 1055L216 1079L192 1079A36 36 0 0 1 156 1043Z"/>
+<path d="M60 935V1127M60 935H252M72 935V1127M60 947H252M84 935V1127M60 959H252M96 935V1127M60 971H252M108 935V1127M60 983H252M120 935V1127M60 995H252M132 935V1127M60 1007H252M144 935V1127M60 1019H252M156 935V1127M60 1031H252M168 935V1127M60 1043H252M180 935V1127M60 1055H252M192 935V1127M60 1067H252M204 935V1127M60 1079H252M216 935V1127M60 1091H252M228 935V1127M60 1103H252M240 935V1127M60 1115H252M252 935V1127M60 1127H252" stroke="#2E5BFF" stroke-opacity="0.25" stroke-width="0.6" fill="none"/>
+<text x="280" y="960" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">At 16 px the rows are 2 px and the paths 1 px; only the turn is antialiased.</text>
+<text x="280" y="984" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#111111">Files: icons/ (SVG layers; PNG exports at 16, 32, 180, 192, 512 and 1024 px).</text>
+<text x="60" y="1156" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#777777">Icon judged on screen against neutral stand-ins; not yet tested on real devices with themed icons.</text>
+</svg>

@@ -1,0 +1,26 @@
+Inkset
+Copyright (c) 2026 Sean Rodriguez (https://github.com/SeanLuis)
+Licensed under the PolyForm Internal Use License 1.0.0 (see LICENSE.md and LICENSING.md).
+
+This repository also contains third-party material under its own terms:
+
+Fonts (SIL Open Font License 1.1; licence text next to each font file)
+- Atkinson Hyperlegible Next and Atkinson Hyperlegible Mono, Braille Institute
+  examples/dalbor/fonts/
+- Archivo, The Archivo Project Authors (Omnibus-Type)
+  examples/process-video/assets/fonts/
+
+Font outlines (SIL Open Font License 1.1 permits outlining and modification)
+- Wordmarks in examples/*/outlines/ and examples/*/masters/ are drawn from
+  outlines of OFL families (Archivo, Barlow, Atkinson Hyperlegible Next,
+  IBM Plex Sans, Fraunces and others). Each case's project sheet or README
+  names the family, version and changes. The outlines are artwork, not fonts.
+
+Audio
+- examples/process-video/assets/audio/: the music bed and the voiceover were
+  generated with ElevenLabs on a paid plan for the Inkset promo film, under the
+  maintainer's ElevenLabs terms. They are not covered by the Inkset licence and
+  are not licensed for reuse outside this project.
+
+Example brands
+- All brands in examples/ are fictional. See TRADEMARKS.md.

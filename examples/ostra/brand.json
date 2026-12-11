@@ -1,0 +1,237 @@
+{
+ "brand": "ostra",
+ "id_prefix": "",
+ "name": "Ostra",
+ "spelling": "Ostra, capital O. Full line: Ostra · Ría de Vadal.",
+ "version": "1.0",
+ "typology": "integrated emblem with a responsive set",
+ "palette": {
+  "ink": "#1D2B31",
+  "paper": "#E3E9E8",
+  "mid": "#5B7480",
+  "accent": "#E8582A",
+  "black": "#000000"
+ },
+ "palette_roles": {
+  "lo": {
+   "name": "Estuary Slate",
+   "srgb": "#1D2B31",
+   "one_ink": "ink",
+   "cmyk": null,
+   "spot": null,
+   "status": "proposed: pending physical proof"
+  },
+  "mid": {
+   "name": "Tidal Slate",
+   "srgb": "#5B7480",
+   "one_ink": "removed: ground shows",
+   "cmyk": null,
+   "spot": null,
+   "status": "proposed: pending physical proof"
+  },
+  "hi": {
+   "name": "Cool Pearl",
+   "srgb": "#E3E9E8",
+   "one_ink": "removed: ground shows",
+   "cmyk": null,
+   "spot": null,
+   "status": "proposed: pending physical proof"
+  },
+  "accent": {
+   "name": "Buoy Orange",
+   "srgb": "#E8582A",
+   "one_ink": "ink",
+   "cmyk": null,
+   "spot": null,
+   "status": "proposed: pending physical proof"
+  }
+ },
+ "support_colours": {
+  "kelp": "#3E5A3C",
+  "burn": "#3A2518"
+ },
+ "language": "en",
+ "type": {
+  "display": {
+   "family": "Zilla Slab",
+   "weight": 700,
+   "license": "SIL OFL 1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/zillaslab",
+   "fallback": [
+    "Rockwell",
+    "Georgia",
+    "serif"
+   ],
+   "use": "seal name, crate stencils, sheet titles"
+  },
+  "reading": {
+   "family": "Archivo",
+   "weight": 400,
+   "license": "SIL OFL 1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/archivo",
+   "fallback": [
+    "Arial Narrow",
+    "Arial",
+    "sans-serif"
+   ],
+   "use": "labels, menus, invoices, manual text"
+  }
+ },
+ "theme": {
+  "page": "#E3E9E8",
+  "text": "#1D2B31",
+  "muted": "#5B7480",
+  "accent": "#E8582A",
+  "rule": "#1D2B31",
+  "header": "#1D2B31",
+  "header_text": "#E3E9E8"
+ },
+ "outlined_text": {
+  "name": "Zilla Slab Version 1.1; 2017; ttfautohint (v1.6) · SIL OFL 1.1",
+  "origin_line": "Archivo Version 2.001 (wght 640, wdth 100) · SIL OFL 1.1"
+ },
+ "unit": {
+  "u": 2.0,
+  "clear_space_ideal_u": 12.0,
+  "clear_space_min_u": 6.0,
+  "measured_from": "outer edge of the rope"
+ },
+ "tiers": {
+  "full": {
+   "min_px": 160
+  },
+  "simplified": {
+   "min_px": 64
+  },
+  "micro": {
+   "min_px": 24
+  },
+  "favicon": {
+   "min_px": 16
+  }
+ },
+ "files": {
+  "masters/ostra_emblem_favicon_one-black.svg": {
+   "role": "one-color",
+   "padding": 0,
+   "mark": "favicon",
+   "min_size": 16
+  },
+  "masters/ostra_emblem_full_colour.svg": {
+   "role": "master",
+   "padding": 0,
+   "mark": "full",
+   "min_size": 160,
+   "micro": "masters/ostra_emblem_micro_colour.svg"
+  },
+  "masters/ostra_emblem_full_one-black.svg": {
+   "role": "one-color",
+   "padding": 0,
+   "mark": "full",
+   "min_size": 160,
+   "optical_variant": {
+    "of": "masters/ostra_emblem_full_colour.svg",
+    "max_delta": 0,
+    "reason": "one-ink collapse: pearl field and shell body removed so the ground shows; every remaining node is identical"
+   }
+  },
+  "masters/ostra_emblem_full_reversed-pearl.svg": {
+   "role": "negative",
+   "padding": 0,
+   "mark": "full",
+   "min_size": 160,
+   "optical_variant": {
+    "of": "masters/ostra_emblem_full_colour.svg",
+    "max_delta": 0.38,
+    "reason": "pearl lines on slate spread optically; lines thinned, rope gaps opened: OUTLINE_W -0.15u, GROWTH_W -0.12u, RIB_W -0.08u, TIDE_W -0.1u, ROPE_GAP 0.15u"
+   }
+  },
+  "masters/ostra_emblem_micro_colour.svg": {
+   "role": "master",
+   "padding": 0,
+   "mark": "micro",
+   "min_size": 24
+  },
+  "masters/ostra_emblem_micro_one-black.svg": {
+   "role": "one-color",
+   "padding": 0,
+   "mark": "micro",
+   "min_size": 24,
+   "optical_variant": {
+    "of": "masters/ostra_emblem_micro_colour.svg",
+    "max_delta": 0,
+    "reason": "one-ink collapse: pearl field and shell body removed so the ground shows; every remaining node is identical"
+   }
+  },
+  "masters/ostra_emblem_simplified_colour.svg": {
+   "role": "master",
+   "padding": 0,
+   "mark": "simplified",
+   "min_size": 64
+  },
+  "masters/ostra_emblem_simplified_one-black.svg": {
+   "role": "one-color",
+   "padding": 0,
+   "mark": "simplified",
+   "min_size": 64,
+   "optical_variant": {
+    "of": "masters/ostra_emblem_simplified_colour.svg",
+    "max_delta": 0,
+    "reason": "one-ink collapse: pearl field and shell body removed so the ground shows; every remaining node is identical"
+   }
+  },
+  "masters/ostra_icon_app-background.svg": {
+   "role": "master",
+   "mark": "app-icon-background",
+   "padding": 0,
+   "min_size": 48
+  },
+  "masters/ostra_icon_app-foreground.svg": {
+   "role": "icon",
+   "mark": "app-icon-foreground",
+   "targets": [
+    "android",
+    "maskable"
+   ],
+   "min_size": 48
+  },
+  "masters/ostra_icon_app_1024.svg": {
+   "role": "master",
+   "mark": "app-icon-square",
+   "padding": 0,
+   "min_size": 48
+  },
+  "sheets/01-routes.svg": {
+   "role": "sheet"
+  },
+  "sheets/02-construction.svg": {
+   "role": "sheet"
+  },
+  "sheets/03-inventory.svg": {
+   "role": "sheet"
+  },
+  "sheets/04-tiers.svg": {
+   "role": "sheet"
+  },
+  "sheets/05-clearspace.svg": {
+   "role": "sheet"
+  },
+  "sheets/06-colour.svg": {
+   "role": "sheet"
+  },
+  "sheets/07-type.svg": {
+   "role": "sheet"
+  },
+  "sheets/08-misuse.svg": {
+   "role": "sheet"
+  },
+  "sheets/09-applications.svg": {
+   "role": "sheet"
+  }
+ },
+ "pending": [
+  "Stamp proof on pine at 30, 40 and 60 mm",
+  "CMYK and spot values from an approved print",
+  "Thermal printer test of the simplified tier at 25 mm"
+ ]
+}

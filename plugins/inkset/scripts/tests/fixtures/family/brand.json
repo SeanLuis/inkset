@@ -1,0 +1,11 @@
+{
+  "brand": "fixture",
+  "palette": {"ink": "#174B45", "paper": "#F7F3E9", "black": "#000000"},
+  "files": {
+    "mark.svg": {"role": "master", "mark": "mark"},
+    "mark-one-color.svg": {"role": "one-color", "mark": "mark"},
+    "mark-negative.svg": {"role": "negative", "mark": "mark",
+                          "optical_variant": {"of": "mark.svg", "max_delta": 0.6,
+                                              "reason": "counter opened 0.4 u for reversed reading"}}
+  }
+}

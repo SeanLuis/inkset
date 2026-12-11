@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1188 840" role="img" aria-labelledby="title"><title id="title">OXBOW identity standards, sheet 02: Construction of the bend</title>
+<rect x="0" y="0" width="1188" height="840" fill="#F5F7F7"/>
+<rect x="0" y="0" width="1188" height="56" fill="#14181B"/>
+<text x="48" y="35" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="13" fill="#F5F7F7" font-weight="500" letter-spacing="1.5">OXBOW  RIVER FREIGHT CO-OP</text>
+<text x="1140" y="35" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="13" fill="#FFC20E" font-weight="500" text-anchor="end" letter-spacing="1.5">OX-02  /  IDENTITY STANDARDS  v1.0</text>
+<text x="48" y="118" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="40" fill="#14181B" font-weight="800" font-stretch="expanded">Construction of the bend</text>
+<text x="48" y="146" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5B6762">OX-02 · Grid. Archivo outlines; one letter redrawn. All values in font units from the model.</text>
+<rect x="48" y="166" width="1092" height="3" fill="#14181B"/>
+<g id="guides">
+<path d="M40 330H767.54" fill="none" stroke="#2557D6" stroke-width="1"/>
+<path d="M40 227.1H767.54" fill="none" stroke="#2557D6" stroke-width="1"/>
+<path d="M40 225H767.54" fill="none" stroke="#2557D6" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M40 331.8H767.54" fill="none" stroke="#2557D6" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="775.54" y="225.1" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#2557D6" font-weight="600">cap −686</text>
+<text x="775.54" y="239.1" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#2557D6">O +14</text>
+<text x="775.54" y="328" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#2557D6" font-weight="600">baseline 0</text>
+<text x="775.54" y="342" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#2557D6">O +12</text>
+<path d="M41.25 213.1V344" fill="none" stroke="#5B6762" stroke-width="0.6" stroke-dasharray="2 3"/>
+<path d="M176.25 213.1V344" fill="none" stroke="#5B6762" stroke-width="0.6" stroke-dasharray="2 3"/>
+<path d="M310.05 213.1V344" fill="none" stroke="#5B6762" stroke-width="0.6" stroke-dasharray="2 3"/>
+<path d="M441.6 213.1V344" fill="none" stroke="#5B6762" stroke-width="0.6" stroke-dasharray="2 3"/>
+<path d="M579.45 213.1V344" fill="none" stroke="#5B6762" stroke-width="0.6" stroke-dasharray="2 3"/>
+</g>
+<g id="mark"><g transform="translate(48 225) scale(0.15) translate(-45 700)"><path d="M479.1 12Q345.4 12 247.8 -30.2Q150.3 -72.3 97.6 -151.8Q45 -231.3 45 -343.7Q45 -457 97.6 -536.7Q150.3 -616.4 247.8 -658.2Q345.4 -700 479.1 -700Q614.6 -700 711.7 -658.2Q808.7 -616.4 861.4 -536.7Q914 -457 914 -343.7Q914 -231.3 861.4 -151.8Q808.7 -72.3 711.7 -30.2Q614.6 12 479.1 12ZM479.4 -157.3Q523.3 -157.3 558.3 -169.5Q593.4 -181.8 618 -204.6Q642.6 -227.4 655.2 -258.7Q667.8 -290.1 667.8 -327.1L667.8 -362.3Q667.8 -399.2 655.2 -430.3Q642.6 -461.4 618 -483.8Q593.4 -506.2 558.3 -518.5Q523.3 -530.7 479.4 -530.7Q435.4 -530.7 400.4 -518.5Q365.3 -506.2 340.8 -483.8Q316.4 -461.4 303.8 -430.3Q291.2 -399.2 291.2 -362.3L291.2 -327.1Q291.2 -290.1 303.8 -258.7Q316.4 -227.4 340.8 -204.6Q365.3 -181.8 400.4 -169.5Q435.4 -157.3 479.4 -157.3ZM909.8 0L1214.8 -357.5L938.1 -688L1242.5 -688L1368.8 -521.4L1375.7 -521.4L1508.8 -688L1788.2 -688L1509.8 -364.4L1814.1 0L1510.1 0L1356.4 -199.6L1348.8 -199.6L1190.9 0L909.8 0ZM1866 0L1866 -688L2421.9 -688Q2477.3 -688 2522.9 -666.5Q2568.6 -645 2595.6 -607Q2622.7 -569 2622.7 -519Q2622.7 -469 2606 -437Q2589.3 -405 2561.5 -386.5Q2533.7 -368 2500.5 -359L2500.5 -355Q2538.8 -347 2570 -327.5Q2601.3 -308 2620 -273Q2638.7 -238 2638.7 -183Q2638.7 -128 2610.6 -87Q2582.6 -46 2534.7 -23Q2486.8 0 2427.9 0L1866 0ZM2105.7 -160L2335.6 -160Q2361.8 -160 2377.8 -176Q2393.8 -192 2393.8 -224Q2393.8 -239 2386.5 -251.5Q2379.1 -264 2365.8 -271Q2352.5 -278 2335.6 -278L2105.7 -278L2105.7 -160ZM2105.7 -420L2319.6 -420Q2338.1 -420 2350.7 -427.5Q2363.4 -435 2370.6 -449Q2377.8 -463 2377.8 -484Q2377.8 -506 2360.8 -521.5Q2343.9 -537 2319.6 -537L2105.7 -537L2105.7 -420ZM3148.1 12Q3014.4 12 2916.8 -30.2Q2819.3 -72.3 2766.6 -151.8Q2714 -231.3 2714 -343.7Q2714 -457 2766.6 -536.7Q2819.3 -616.4 2916.8 -658.2Q3014.4 -700 3148.1 -700Q3283.6 -700 3380.7 -658.2Q3477.7 -616.4 3530.4 -536.7Q3583 -457 3583 -343.7Q3583 -231.3 3530.4 -151.8Q3477.7 -72.3 3380.7 -30.2Q3283.6 12 3148.1 12ZM3335 -335.9A56.5 56.5 0 0 0 3222.1 -340.8A73.7 73.7 0 1 1 3145.3 -417.6A56.5 56.5 0 0 0 3140.4 -530.5A186.7 186.7 0 1 0 3335 -335.9ZM3783.5 0L3593 -688L3838.8 -688L3914.7 -386.1Q3920.3 -366.6 3924.7 -345.4Q3929.2 -324.2 3933.2 -305.4Q3937.2 -286.6 3939.4 -274.2L3945.6 -274.2Q3947.6 -284.7 3950.5 -299Q3953.3 -313.3 3956.2 -328.4Q3959 -343.6 3962.6 -358.8Q3966.2 -373.9 3968.9 -386.1L4041.6 -688L4319.4 -688L4392.4 -386.1Q4396.6 -370.3 4400.8 -350.1Q4405 -329.8 4409 -309.5Q4413 -289.2 4416 -274.2L4422.2 -274.2Q4424.2 -285.7 4427.4 -300Q4430.6 -314.3 4433.7 -329.4Q4436.8 -344.6 4440.4 -359.3Q4443.9 -373.9 4446.7 -386.1L4522.1 -688L4748.6 -688L4558.1 0L4285.6 0L4195.2 -368.8Q4191.8 -384.7 4187.4 -401.8Q4183.1 -419 4179.8 -434.1Q4176.5 -449.2 4174.2 -458.6L4168.1 -458.6Q4165.1 -446.6 4161.2 -430.2Q4157.4 -413.8 4153.7 -397.7Q4150.1 -381.6 4147.1 -368.8L4056 0L3783.5 0Z" fill="#14181B"/></g></g>
+<g id="annotations">
+<rect x="321.15" y="201.1" width="35.96" height="8" fill="#FFC20E"/>
+<text x="321.15" y="193.1" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#14181B" font-weight="600">s = B stem = 240</text>
+<text x="310.05" y="360" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#2557D6" font-weight="600" text-anchor="middle">-18</text>
+<text x="441.6" y="360" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#2557D6" font-weight="600" text-anchor="middle">-10</text>
+<text x="579.45" y="360" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#2557D6" font-weight="600" text-anchor="middle">-6</text>
+<text x="48" y="382" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5B6762">Hand kerning (font units) added after HarfBuzz shaping with the font's own kerning.</text>
+</g>
+<rect x="846" y="196" width="294" height="300" fill="#FFFFFF" stroke="#DCE3E4" stroke-width="1"/>
+<text x="860" y="482" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#5B6762">Second O, enlarged ×2</text>
+<g id="mark-zoom" transform="translate(48.45 430) scale(0.3)"><path d="M3148.1 12Q3014.4 12 2916.8 -30.2Q2819.3 -72.3 2766.6 -151.8Q2714 -231.3 2714 -343.7Q2714 -457 2766.6 -536.7Q2819.3 -616.4 2916.8 -658.2Q3014.4 -700 3148.1 -700Q3283.6 -700 3380.7 -658.2Q3477.7 -616.4 3530.4 -536.7Q3583 -457 3583 -343.7Q3583 -231.3 3530.4 -151.8Q3477.7 -72.3 3380.7 -30.2Q3283.6 12 3148.1 12ZM3335 -335.9A56.5 56.5 0 0 0 3222.1 -340.8A73.7 73.7 0 1 1 3145.3 -417.6A56.5 56.5 0 0 0 3140.4 -530.5A186.7 186.7 0 1 0 3335 -335.9Z" fill="#14181B"/></g>
+<g id="guides-zoom">
+<path d="M3148.4 -157.3Q3192.3 -157.3 3227.3 -169.5Q3262.4 -181.8 3287 -204.6Q3311.6 -227.4 3324.2 -258.7Q3336.8 -290.1 3336.8 -327.1L3336.8 -362.3Q3336.8 -399.2 3324.2 -430.3Q3311.6 -461.4 3287 -483.8Q3262.4 -506.2 3227.3 -518.5Q3192.3 -530.7 3148.4 -530.7Q3104.4 -530.7 3069.4 -518.5Q3034.3 -506.2 3009.8 -483.8Q2985.4 -461.4 2972.8 -430.3Q2960.2 -399.2 2960.2 -362.3L2960.2 -327.1Q2960.2 -290.1 2972.8 -258.7Q2985.4 -227.4 3009.8 -204.6Q3034.3 -181.8 3069.4 -169.5Q3104.4 -157.3 3148.4 -157.3Z" transform="translate(48.45 430) scale(0.3)" fill="none" stroke="#FFC20E" stroke-width="8.33" stroke-dasharray="23.33 16.67"/>
+<circle cx="993" cy="326.8" r="56" fill="none" stroke="#2557D6" stroke-width="1"/>
+<circle cx="993" cy="326.8" r="22.1" fill="none" stroke="#2557D6" stroke-width="1"/>
+<circle cx="993" cy="326.8" r="39.05" fill="none" stroke="#2557D6" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M993 326.8L1056.64 263.16" fill="none" stroke="#2557D6" stroke-width="1"/>
+<path d="M993 326.8L1082.92 330.73" fill="none" stroke="#2557D6" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M993 326.8L989.07 236.88" fill="none" stroke="#2557D6" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="1032.02" cy="328.5" r="2.5" fill="#2557D6"/>
+<circle cx="991.3" cy="287.78" r="2.5" fill="#2557D6"/>
+<circle cx="993" cy="326.8" r="3" fill="#2557D6"/>
+</g>
+<g id="notes">
+<text x="48" y="450" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="13" fill="#2557D6" font-weight="700">01</text>
+<text x="82" y="450" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#14181B" font-weight="700">Counter kept as the reference</text>
+<text x="82" y="471" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#14181B">Archivo's O counter, 377 × 373 units (yellow dash).</text>
+<text x="48" y="506" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="13" fill="#2557D6" font-weight="700">02</text>
+<text x="82" y="506" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#14181B" font-weight="700">Lake outer bank</text>
+<text x="82" y="527" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#14181B">Circle on the counter centre, r = 187: half the counter × 1.</text>
+<text x="48" y="562" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="13" fill="#2557D6" font-weight="700">03</text>
+<text x="82" y="562" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#14181B" font-weight="700">Uniform band, round ends</text>
+<text x="82" y="583" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#14181B">Band 113 = 0.3 × counter width. End radius 57.</text>
+<text x="48" y="618" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="13" fill="#2557D6" font-weight="700">04</text>
+<text x="82" y="618" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#14181B" font-weight="700">Neck faces downstream</text>
+<text x="82" y="639" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#14181B">Opening 95° between end centres, centred at -45°: up and right, toward the W.</text>
+<text x="48" y="674" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="13" fill="#2557D6" font-weight="700">05</text>
+<text x="82" y="674" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#14181B" font-weight="700">Overshoot stays the font's</text>
+<text x="82" y="695" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#14181B">The O rises 14 and drops 12 units: 2% of cap 686.</text>
+</g>
+<text x="846" y="540" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="11" fill="#5B6762" font-weight="600" letter-spacing="1">UNITS</text>
+<text x="846" y="562" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="13" fill="#14181B">Archivo, 1000 units/em</text>
+<text x="846" y="582" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="13" fill="#14181B">wght 900 · wdth 118</text>
+<text x="846" y="602" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="13" fill="#14181B">Ink box 4704 × 712</text>
+<text x="846" y="622" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="13" fill="#14181B">s = 240</text>
+<text x="846" y="664" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5B6762">The grid is for large-format</text>
+<text x="846" y="682" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5B6762">rebuilds and audits only.</text>
+<text x="846" y="700" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5B6762">Everyone else uses the files.</text>
+<rect x="48" y="786" width="1092" height="1" fill="#5B6762"/>
+<text x="48" y="810" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="12" fill="#5B6762">Fictional brand · Inkset example · generated by examples/oxbow/generate.py</text>
+<text x="1140" y="810" font-family="'IBM Plex Mono', Menlo, Consolas, monospace" font-size="12" fill="#14181B" font-weight="600" text-anchor="end">02 / 08</text>
+</svg>

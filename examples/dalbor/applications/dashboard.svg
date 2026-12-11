@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title"><title id="title">DALBOR dashboard</title>
+<style>@font-face{font-family:'AHN';src:url('../fonts/AtkinsonHyperlegibleNext%5Bwght%5D.ttf')}@font-face{font-family:'AHM';src:url('../fonts/AtkinsonHyperlegibleMono%5Bwght%5D.ttf')}.n{font-family:'AHN',Verdana,sans-serif}.m{font-family:'AHM',Menlo,monospace}</style>
+<rect width="1440" height="900" fill="#F7F4F3"/>
+<rect width="1440" height="64" fill="#291C15"/>
+<path fill="#FFFFFF" d="M32.22 18.22L38.72 18.22L38.72 45.53L32.22 45.53ZM42.62 18.22L49.13 18.22L49.13 45.53L42.62 45.53ZM53.03 18.22L59.53 18.22L59.53 35.34A3.69 3.69 0 0 0 63.22 39.03L69.94 39.03L69.94 45.53L63.22 45.53A10.19 10.19 0 0 1 53.03 35.34ZM80.56 45.75L80.56 31.88L84.89 31.88Q86.65 31.88 88.11 32.25Q89.56 32.62 90.6 33.43Q91.65 34.25 92.22 35.57Q92.78 36.9 92.78 38.81Q92.78 40.76 92.21 42.09Q91.63 43.42 90.57 44.23Q89.51 45.04 88.07 45.39Q86.63 45.75 84.89 45.75ZM83.43 43.34L84.92 43.34Q85.97 43.34 86.87 43.16Q87.77 42.97 88.43 42.49Q89.09 42.01 89.46 41.12Q89.83 40.22 89.83 38.81Q89.83 37.4 89.46 36.5Q89.09 35.6 88.42 35.11Q87.75 34.63 86.86 34.44Q85.97 34.26 84.92 34.26L83.43 34.26ZM94.02 45.75L99.26 31.88L102.43 31.88L107.66 45.75L104.56 45.75L103.65 43.1L98.03 43.1L97.12 45.75ZM98.81 40.75L102.85 40.75L100.83 34.88ZM110.04 31.88L112.91 31.88L112.91 41.81A1.43 1.43 0 0 0 114.34 43.24L119.81 43.24L119.81 45.75L114.34 45.75A4.3 3.94 0 0 1 110.04 41.81ZM122.4 45.75L122.4 31.88L128.25 31.88Q129.87 31.88 130.99 32.3Q132.11 32.72 132.69 33.53Q133.28 34.33 133.28 35.47Q133.28 36.43 132.8 37.19Q132.33 37.95 131.37 38.42Q132.57 38.84 133.21 39.67Q133.85 40.51 133.85 41.68Q133.85 42.95 133.22 43.86Q132.59 44.78 131.39 45.26Q130.2 45.75 128.51 45.75ZM125.26 43.37L128.58 43.37Q129.36 43.37 129.87 43.13Q130.38 42.9 130.62 42.47Q130.87 42.05 130.87 41.51Q130.87 40.72 130.31 40.22Q129.75 39.72 128.58 39.72L125.26 39.72ZM125.26 37.5L128.38 37.5Q129.36 37.5 129.85 37.05Q130.34 36.59 130.34 35.86Q130.34 35.09 129.82 34.66Q129.3 34.23 128.32 34.23L125.26 34.23ZM142.98 46Q140.9 46 139.32 45.1Q137.75 44.19 136.87 42.57Q135.99 40.95 135.99 38.81Q135.99 36.67 136.87 35.05Q137.75 33.43 139.32 32.53Q140.9 31.63 142.98 31.63Q145.06 31.63 146.63 32.53Q148.2 33.43 149.08 35.05Q149.97 36.67 149.97 38.81Q149.97 40.95 149.08 42.57Q148.2 44.19 146.63 45.1Q145.06 46 142.98 46ZM142.98 43.63Q144.08 43.63 144.97 43.08Q145.87 42.54 146.41 41.46Q146.94 40.39 146.94 38.81Q146.94 37.23 146.41 36.16Q145.87 35.09 144.97 34.54Q144.08 34 142.98 34Q141.9 34 141 34.54Q140.09 35.09 139.55 36.16Q139.01 37.23 139.01 38.81Q139.01 40.39 139.55 41.46Q140.09 42.54 141 43.08Q141.9 43.63 142.98 43.63ZM152.93 45.75L152.93 31.88L158.89 31.88Q160.36 31.88 161.54 32.32Q162.71 32.76 163.41 33.7Q164.12 34.63 164.12 36.13Q164.12 37.86 163.15 38.85Q162.18 39.83 160.65 40.14L164.7 45.75L161.31 45.75L157.54 40.38L155.8 40.38L155.8 45.75ZM155.8 37.94L158.79 37.94Q159.46 37.94 159.99 37.76Q160.52 37.59 160.82 37.19Q161.12 36.79 161.12 36.13Q161.12 35.47 160.82 35.07Q160.52 34.67 159.99 34.49Q159.46 34.31 158.79 34.31L155.8 34.31Z"/>
+<text x="420" y="39" font-family="'AHN',Verdana,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">Lots</text>
+<text x="540" y="39" font-family="'AHN',Verdana,sans-serif" font-size="15" font-weight="400" fill="#CEC9C7" text-anchor="start">Growers</text>
+<text x="660" y="39" font-family="'AHN',Verdana,sans-serif" font-size="15" font-weight="400" fill="#CEC9C7" text-anchor="start">Warehouses</text>
+<text x="780" y="39" font-family="'AHN',Verdana,sans-serif" font-size="15" font-weight="400" fill="#CEC9C7" text-anchor="start">Audits</text>
+<rect x="420" y="58" width="36" height="3" fill="#DA6600"/>
+<text x="1408" y="39" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="400" fill="#CEC9C7" text-anchor="end">Cooperativa Campo Sur</text>
+<text x="32" y="112" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="700" fill="#746D6A" text-anchor="start">Lot</text>
+<text x="32" y="148" font-family="'AHM',Menlo,monospace" font-size="32" font-weight="700" fill="#291C15" text-anchor="start">24-0711-B</text>
+<text x="32" y="176" font-family="'AHN',Verdana,sans-serif" font-size="16" font-weight="400" fill="#57514E" text-anchor="start">Vine tomatoes · Finca Los Álamos · harvested 11.07.2026 05:40</text>
+<rect x="1188" y="112" width="220" height="44" rx="6" fill="#DA6600"/>
+<text x="1298" y="140" font-family="'AHN',Verdana,sans-serif" font-size="16" font-weight="700" fill="#291C15" text-anchor="middle">Export audit PDF</text>
+<rect x="1028" y="112" width="148" height="44" rx="6" fill="#FFFFFF" stroke="#AFA9A6"/>
+<text x="1102" y="140" font-family="'AHN',Verdana,sans-serif" font-size="16" font-weight="700" fill="#291C15" text-anchor="middle">Share link</text>
+<rect x="32" y="210" width="1376" height="170" rx="8" fill="#FFFFFF" stroke="#CEC9C7"/>
+<text x="56" y="242" font-family="'AHN',Verdana,sans-serif" font-size="16" font-weight="700" fill="#291C15" text-anchor="start">Journey</text>
+<path d="M150 300H1290" stroke="#291C15" stroke-width="4"/>
+<rect x="142.0" y="292" width="16" height="16" fill="#291C15"/>
+<text x="150" y="280" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="700" fill="#291C15" text-anchor="middle">Plot</text>
+<text x="150" y="334" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="middle">Finca Los Álamos · P-07</text>
+<text x="150" y="354" font-family="'AHM',Menlo,monospace" font-size="13" font-weight="400" fill="#746D6A" text-anchor="middle">11.07 05:40</text>
+<rect x="370.0" y="292" width="16" height="16" fill="#291C15"/>
+<text x="378" y="280" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="700" fill="#291C15" text-anchor="middle">Packhouse</text>
+<text x="378" y="334" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="middle">Campo Sur · Níjar</text>
+<text x="378" y="354" font-family="'AHM',Menlo,monospace" font-size="13" font-weight="400" fill="#746D6A" text-anchor="middle">11.07 09:12</text>
+<rect x="598.0" y="292" width="16" height="16" fill="#291C15"/>
+<text x="606" y="280" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="700" fill="#291C15" text-anchor="middle">Cold store</text>
+<text x="606" y="334" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="middle">Campo Sur · CS-2</text>
+<text x="606" y="354" font-family="'AHM',Menlo,monospace" font-size="13" font-weight="400" fill="#746D6A" text-anchor="middle">11.07 10:30</text>
+<rect x="826.0" y="292" width="16" height="16" fill="#291C15"/>
+<text x="834" y="280" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="700" fill="#291C15" text-anchor="middle">Truck</text>
+<text x="834" y="334" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="middle">Plate 1234-KLM · 1,840 km</text>
+<text x="834" y="354" font-family="'AHM',Menlo,monospace" font-size="13" font-weight="400" fill="#746D6A" text-anchor="middle">12.07 06:00</text>
+<rect x="1054.0" y="292" width="16" height="16" fill="#291C15"/>
+<text x="1062" y="280" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="700" fill="#291C15" text-anchor="middle">DC</text>
+<text x="1062" y="334" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="middle">Buyer DC · Köln</text>
+<text x="1062" y="354" font-family="'AHM',Menlo,monospace" font-size="13" font-weight="400" fill="#746D6A" text-anchor="middle">13.07 22:15</text>
+<rect x="1282.0" y="292" width="16" height="16" fill="#291C15"/>
+<text x="1290" y="280" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="700" fill="#291C15" text-anchor="middle">Shop</text>
+<text x="1290" y="334" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="middle">Store 0412</text>
+<text x="1290" y="354" font-family="'AHM',Menlo,monospace" font-size="13" font-weight="400" fill="#746D6A" text-anchor="middle">14.07 07:50</text>
+<rect x="32" y="410" width="860" height="380" rx="8" fill="#FFFFFF" stroke="#CEC9C7"/>
+<text x="56" y="442" font-family="'AHN',Verdana,sans-serif" font-size="16" font-weight="700" fill="#291C15" text-anchor="start">Temperature, packhouse to shop</text>
+<text x="56" y="464" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="start">Target 2.0–4.0 °C · recorded 2.1–4.0 °C · 0 excursions</text>
+<rect x="92" y="610.0" width="760" height="60.0" fill="#2E7C35" fill-opacity="0.12"/>
+<path d="M92 730.0H852" stroke="#CEC9C7" stroke-width="1"/>
+<text x="82" y="734" font-family="'AHM',Menlo,monospace" font-size="12" font-weight="400" fill="#746D6A" text-anchor="end">0 °C</text>
+<path d="M92 670.0H852" stroke="#CEC9C7" stroke-width="1"/>
+<text x="82" y="674" font-family="'AHM',Menlo,monospace" font-size="12" font-weight="400" fill="#746D6A" text-anchor="end">2 °C</text>
+<path d="M92 610.0H852" stroke="#CEC9C7" stroke-width="1"/>
+<text x="82" y="614" font-family="'AHM',Menlo,monospace" font-size="12" font-weight="400" fill="#746D6A" text-anchor="end">4 °C</text>
+<path d="M92 550.0H852" stroke="#CEC9C7" stroke-width="1"/>
+<text x="82" y="554" font-family="'AHM',Menlo,monospace" font-size="12" font-weight="400" fill="#746D6A" text-anchor="end">6 °C</text>
+<path d="M92 490.0H852" stroke="#CEC9C7" stroke-width="1"/>
+<text x="82" y="494" font-family="'AHM',Menlo,monospace" font-size="12" font-weight="400" fill="#746D6A" text-anchor="end">8 °C</text>
+<path d="M92 642.83 L101.62 642.35 L111.24 643.76 L120.86 642.63 L130.48 641.28 L140.1 645.97 L149.72 651.23 L159.34 647.58 L168.96 650.18 L178.58 653.05 L188.2 647.7 L197.82 648.02 L207.44 644.38 L217.06 644.64 L226.68 643.14 L236.3 646.91 L245.92 645.45 L255.54 641.48 L265.16 641.23 L274.78 638.62 L284.41 636.77 L294.03 641.48 L303.65 638.69 L313.27 637.71 L322.89 639.85 L332.51 644.92 L342.13 640.97 L351.75 641.27 L361.37 638.9 L370.99 634.81 L380.61 632.5 L390.23 627.95 L399.85 629.09 L409.47 625.84 L419.09 626.43 L428.71 621.73 L438.33 617.64 L447.95 621.99 L457.57 625.92 L467.19 628.97 L476.81 623.95 L486.43 624.64 L496.05 623.27 L505.67 625.42 L515.29 625.34 L524.91 626.57 L534.53 628.18 L544.15 627.26 L553.77 626.35 L563.39 621.99 L573.01 620.02 L582.63 615.39 L592.25 613 L601.87 613 L611.49 613 L621.11 616.64 L630.73 613 L640.35 613 L649.97 613 L659.59 613 L669.22 613 L678.84 616.12 L688.46 613 L698.08 613 L707.7 615.32 L717.32 620.04 L726.94 616.21 L736.56 613 L746.18 617.44 L755.8 614.2 L765.42 615.16 L775.04 618.94 L784.66 621.16 L794.28 618.26 L803.9 614.23 L813.52 619.16 L823.14 617.92 L832.76 622.83 L842.38 620.47 L852 622.3" fill="none" stroke="#291C15" stroke-width="2.5"/>
+<text x="92" y="752" font-family="'AHM',Menlo,monospace" font-size="12" font-weight="400" fill="#746D6A" text-anchor="middle">11.07</text>
+<text x="345.33" y="752" font-family="'AHM',Menlo,monospace" font-size="12" font-weight="400" fill="#746D6A" text-anchor="middle">12.07</text>
+<text x="598.67" y="752" font-family="'AHM',Menlo,monospace" font-size="12" font-weight="400" fill="#746D6A" text-anchor="middle">13.07</text>
+<text x="852" y="752" font-family="'AHM',Menlo,monospace" font-size="12" font-weight="400" fill="#746D6A" text-anchor="middle">14.07</text>
+<rect x="924" y="410" width="484" height="380" rx="8" fill="#FFFFFF" stroke="#CEC9C7"/>
+<text x="948" y="442" font-family="'AHN',Verdana,sans-serif" font-size="16" font-weight="700" fill="#291C15" text-anchor="start">Records</text>
+<path d="M948 502H1384" stroke="#E7E4E2"/>
+<text x="948" y="486" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="400" fill="#291C15" text-anchor="start">Treatment log</text>
+<circle cx="1218" cy="481" r="9" fill="#2E7C35"/><path d="M-5 0l3.5 3.5L5-4" transform="translate(1218 481)" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="1236" y="486" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="start">signed</text>
+<path d="M948 552H1384" stroke="#E7E4E2"/>
+<text x="948" y="536" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="400" fill="#291C15" text-anchor="start">GLOBALG.A.P. GGN</text>
+<circle cx="1218" cy="531" r="9" fill="#2E7C35"/><path d="M-5 0l3.5 3.5L5-4" transform="translate(1218 531)" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="1236" y="536" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="start">valid to 03.2027</text>
+<path d="M948 602H1384" stroke="#E7E4E2"/>
+<text x="948" y="586" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="400" fill="#291C15" text-anchor="start">Residue analysis</text>
+<circle cx="1218" cy="581" r="9" fill="#EABF3A"/><path d="M0-5V1M0 3.5V4.5" transform="translate(1218 581)" stroke="#000000" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="1236" y="586" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="start">pending lab</text>
+<path d="M948 652H1384" stroke="#E7E4E2"/>
+<text x="948" y="636" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="400" fill="#291C15" text-anchor="start">Cold chain</text>
+<circle cx="1218" cy="631" r="9" fill="#2E7C35"/><path d="M-5 0l3.5 3.5L5-4" transform="translate(1218 631)" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="1236" y="636" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="start">no breaks</text>
+<path d="M948 702H1384" stroke="#E7E4E2"/>
+<text x="948" y="686" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="400" fill="#291C15" text-anchor="start">Handover CS-2 → truck</text>
+<circle cx="1218" cy="681" r="9" fill="#2E7C35"/><path d="M-5 0l3.5 3.5L5-4" transform="translate(1218 681)" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="1236" y="686" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="start">signed by both</text>
+<path d="M948 752H1384" stroke="#E7E4E2"/>
+<text x="948" y="736" font-family="'AHN',Verdana,sans-serif" font-size="14" font-weight="400" fill="#291C15" text-anchor="start">Record hash</text>
+<circle cx="1218" cy="731" r="9" fill="#286CAB"/><path d="M0-1V4M0-4V-3" transform="translate(1218 731)" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="1236" y="736" font-family="'AHN',Verdana,sans-serif" font-size="13" font-weight="400" fill="#57514E" text-anchor="start">unchanged since 11.07</text>
+<text x="32" y="876" font-family="'AHN',Verdana,sans-serif" font-size="12" font-weight="400" fill="#746D6A" text-anchor="start">Sample data. Status colours appear with an icon and a label, never alone.</text>
+</svg>

@@ -1,0 +1,309 @@
+{
+  "brand": "lidobrava",
+  "name": "Lido Brava",
+  "version": "1.1",
+  "status": "fictional example",
+  "id_prefix": "lidobrava-",
+  "palette": {
+    "ink": "#0A6EBD",
+    "paper": "#F2F6F7",
+    "dark": "#0B2A4A",
+    "accent": "#F4C21B",
+    "alert": "#E23B2E",
+    "rule": "#C9D3D8",
+    "black": "#000000"
+  },
+  "colours": [
+    {
+      "name": "Lido Blue",
+      "hex": "#0A6EBD",
+      "role": "Primary mark colour on Tile White; app icon field",
+      "print": "PANTONE 2186 C (proposed) · CMYK 95 50 0 0 (proposed)",
+      "contrast_on_tile_white": 4.85
+    },
+    {
+      "name": "Deep End",
+      "hex": "#0B2A4A",
+      "role": "Signage panels, body text, dark fields",
+      "print": "PANTONE 2965 C (proposed) · CMYK 100 75 30 45 (proposed)",
+      "contrast_on_tile_white": 13.36
+    },
+    {
+      "name": "Tile White",
+      "hex": "#F2F6F7",
+      "role": "Ground; reversed mark on Blue, Deep End and Red",
+      "print": "screen only",
+      "contrast_on_tile_white": 1.0
+    },
+    {
+      "name": "Lifeguard Red",
+      "hex": "#E23B2E",
+      "role": "Safety information and swim caps only",
+      "print": "PANTONE 7625 C (proposed) · CMYK 0 85 80 0 (proposed)",
+      "contrast_on_tile_white": 3.94
+    },
+    {
+      "name": "Lane Yellow",
+      "hex": "#F4C21B",
+      "role": "Highlights: the current session, the water temperature",
+      "print": "PANTONE 123 C (proposed) · CMYK 0 22 95 0 (proposed)",
+      "contrast_on_tile_white": 1.53
+    },
+    {
+      "name": "Grout",
+      "hex": "#C9D3D8",
+      "role": "Rules, tables and the tile grid; never the mark",
+      "print": "screen only",
+      "contrast_on_tile_white": 1.4
+    }
+  ],
+  "type": {
+    "display": {
+      "family": "Barlow Condensed",
+      "weights": [
+        500,
+        600
+      ],
+      "role": "signs, numbers, labels, headings",
+      "fallback": "'Arial Narrow', sans-serif",
+      "source": "https://github.com/google/fonts/tree/main/ofl/barlowcondensed",
+      "license": "SIL OFL 1.1",
+      "version": "1.408"
+    },
+    "reading": {
+      "family": "Barlow",
+      "weights": [
+        400,
+        600
+      ],
+      "role": "paragraphs, screen text",
+      "fallback": "Arial, sans-serif",
+      "source": "https://github.com/google/fonts/tree/main/ofl/barlow",
+      "license": "SIL OFL 1.1",
+      "version": "1.408"
+    },
+    "logotype": {
+      "drawing": "outlined from Barlow Condensed SemiBold; reversed lockups use Medium",
+      "tracking_per_1000": 26,
+      "word_space_per_1000": -64,
+      "pairs": {
+        "LI": -10,
+        "DO": 0,
+        "AV": 6,
+        "VA": 6,
+        "RA": -4
+      },
+      "horizontal_lockup": {
+        "cap_line_y": 10.0,
+        "baseline_y": 21.0,
+        "gap_u": 6.0
+      }
+    }
+  },
+  "unit": {
+    "name": "u",
+    "master_viewbox_units": 1,
+    "R": 3.0
+  },
+  "clear_space": {
+    "ideal": 9.0,
+    "minimum": 3.0,
+    "unit": "u",
+    "measured_from": "ink"
+  },
+  "minimum_sizes": {
+    "symbol": {
+      "screen_px": 32,
+      "print_mm_proposed": 9,
+      "measure": "symbol height; below it, the micro"
+    },
+    "symbol micro": {
+      "screen_px": 16,
+      "print_mm_proposed": 5,
+      "measure": "symbol height, on whole pixels"
+    },
+    "horizontal": {
+      "screen_px": 24,
+      "print_mm_proposed": 7,
+      "measure": "lockup height (symbol height)"
+    },
+    "two-line": {
+      "screen_px": 32,
+      "print_mm_proposed": 9,
+      "measure": "lockup height"
+    },
+    "stacked": {
+      "screen_px": 48,
+      "print_mm_proposed": 14,
+      "measure": "symbol height"
+    }
+  },
+  "micro": {
+    "file": "masters/lidobrava_symbol-micro_positive_blue_16px_v1.1.svg",
+    "use_below_px": 32
+  },
+  "app_icon": {
+    "composite": "masters/lidobrava_appicon_unmasked_blue_1024px_v1.1.svg",
+    "foreground": "masters/lidobrava_appicon-foreground_reversed_tile_1024px_v1.1.svg",
+    "background": "#0A6EBD",
+    "symbol_height": "47 % of the canvas"
+  },
+  "files": {
+    "masters/lidobrava_symbol_positive_blue_v1.1.svg": {
+      "role": "master",
+      "mark": "symbol",
+      "padding": 0,
+      "min_size": 32,
+      "micro": "masters/lidobrava_symbol-micro_positive_blue_16px_v1.1.svg"
+    },
+    "masters/lidobrava_lockup-horizontal_positive_blue_v1.1.svg": {
+      "role": "master",
+      "mark": "lockup-horizontal",
+      "padding": 0,
+      "min_size": 24
+    },
+    "masters/lidobrava_lockup-two-line_positive_blue_v1.1.svg": {
+      "role": "master",
+      "mark": "lockup-two-line",
+      "padding": 0,
+      "min_size": 32
+    },
+    "masters/lidobrava_lockup-stacked_positive_blue_v1.1.svg": {
+      "role": "master",
+      "mark": "lockup-stacked",
+      "padding": 0,
+      "min_size": 68
+    },
+    "masters/lidobrava_symbol-micro_positive_blue_16px_v1.1.svg": {
+      "role": "icon",
+      "mark": "symbol-micro",
+      "min_size": 16
+    },
+    "masters/lidobrava_symbol_reversed_tile_v1.1.svg": {
+      "role": "negative",
+      "mark": "symbol",
+      "padding": 0,
+      "min_size": 32,
+      "optical_variant": {
+        "of": "masters/lidobrava_symbol_positive_blue_v1.1.svg",
+        "max_delta": 0.18,
+        "reason": "rails, rungs and coping 2.82u instead of 3u: light on Deep End spreads"
+      }
+    },
+    "masters/lidobrava_lockup-horizontal_reversed_tile_v1.1.svg": {
+      "role": "negative",
+      "mark": "lockup-horizontal",
+      "padding": 0,
+      "min_size": 24,
+      "optical_variant": {
+        "of": "masters/lidobrava_lockup-horizontal_positive_blue_v1.1.svg",
+        "max_delta": 3.0,
+        "reason": "rails, rungs and coping 2.82u instead of 3u; name in Barlow Condensed Medium: light on Deep End spreads"
+      }
+    },
+    "masters/lidobrava_lockup-two-line_reversed_tile_v1.1.svg": {
+      "role": "negative",
+      "mark": "lockup-two-line",
+      "padding": 0,
+      "min_size": 32,
+      "optical_variant": {
+        "of": "masters/lidobrava_lockup-two-line_positive_blue_v1.1.svg",
+        "max_delta": 3.0,
+        "reason": "rails, rungs and coping 2.82u instead of 3u; name in Barlow Condensed Medium: light on Deep End spreads"
+      }
+    },
+    "masters/lidobrava_lockup-stacked_reversed_tile_v1.1.svg": {
+      "role": "negative",
+      "mark": "lockup-stacked",
+      "padding": 0,
+      "min_size": 68,
+      "optical_variant": {
+        "of": "masters/lidobrava_lockup-stacked_positive_blue_v1.1.svg",
+        "max_delta": 3.0,
+        "reason": "rails, rungs and coping 2.82u instead of 3u; name in Barlow Condensed Medium: light on Deep End spreads"
+      }
+    },
+    "masters/lidobrava_symbol-micro_reversed_tile_16px_v1.1.svg": {
+      "role": "negative",
+      "mark": "symbol-micro",
+      "min_size": 16
+    },
+    "masters/lidobrava_symbol_onecolor_black_v1.1.svg": {
+      "role": "one-color",
+      "mark": "symbol",
+      "padding": 0,
+      "min_size": 32
+    },
+    "masters/lidobrava_lockup-horizontal_onecolor_black_v1.1.svg": {
+      "role": "one-color",
+      "mark": "lockup-horizontal",
+      "padding": 0,
+      "min_size": 24
+    },
+    "masters/lidobrava_lockup-two-line_onecolor_black_v1.1.svg": {
+      "role": "one-color",
+      "mark": "lockup-two-line",
+      "padding": 0,
+      "min_size": 32
+    },
+    "masters/lidobrava_lockup-stacked_onecolor_black_v1.1.svg": {
+      "role": "one-color",
+      "mark": "lockup-stacked",
+      "padding": 0,
+      "min_size": 68
+    },
+    "masters/lidobrava_symbol-micro_onecolor_black_16px_v1.1.svg": {
+      "role": "one-color",
+      "mark": "symbol-micro",
+      "min_size": 16
+    },
+    "masters/lidobrava_name_positive_blue_v1.1.svg": {
+      "role": "master",
+      "mark": "name",
+      "padding": 0
+    },
+    "masters/lidobrava_appicon_unmasked_blue_1024px_v1.1.svg": {
+      "role": "icon",
+      "mark": "appicon"
+    },
+    "masters/lidobrava_appicon-foreground_reversed_tile_1024px_v1.1.svg": {
+      "role": "icon",
+      "mark": "appicon-fg",
+      "targets": [
+        "android",
+        "maskable"
+      ]
+    },
+    "sheets/01-explore.svg": {
+      "role": "sheet"
+    },
+    "sheets/02-construction.svg": {
+      "role": "sheet"
+    },
+    "sheets/03-refine-reduce.svg": {
+      "role": "sheet"
+    },
+    "sheets/04-lockups-clearspace.svg": {
+      "role": "sheet"
+    },
+    "sheets/05-colour-value.svg": {
+      "role": "sheet"
+    },
+    "sheets/06-typography.svg": {
+      "role": "sheet"
+    },
+    "sheets/07-misuse.svg": {
+      "role": "sheet"
+    },
+    "sheets/08-applications.svg": {
+      "role": "sheet"
+    }
+  },
+  "pending": [
+    "press proof for CMYK/Pantone values",
+    "print minimum sizes",
+    "enamel sign sample at 10 m",
+    "silicone cap print test",
+    "script-resemblance read by a second reader"
+  ]
+}

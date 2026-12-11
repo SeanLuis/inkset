@@ -1,0 +1,343 @@
+{
+ "brand": "tessera",
+ "name": "Tessera",
+ "version": "1.0",
+ "language": "en",
+ "status": "fictional example",
+ "id_prefix": "tessera-",
+ "palette": {
+  "ink": "#13244D",
+  "paper": "#F3F4F1",
+  "lapis": "#1F3B7A",
+  "lapis_light": "#2F4F97",
+  "lapis_deep": "#13244D",
+  "gold": "#C79A3B",
+  "mortar": "#D7D9D4",
+  "marble": "#F3F4F1",
+  "tufa": "#2F2D2B"
+ },
+ "colours": [
+  {
+   "role": "lapis",
+   "name": "Lapis",
+   "hex": "#1F3B7A",
+   "use": "Main tesserae; primary ink; text on light grounds",
+   "cmyk": null,
+   "spot": null,
+   "status": "proposed"
+  },
+  {
+   "role": "lapis_light",
+   "name": "Azurite",
+   "hex": "#2F4F97",
+   "use": "Tonal variation in the field (one tile in four)",
+   "cmyk": null,
+   "spot": null,
+   "status": "proposed"
+  },
+  {
+   "role": "lapis_deep",
+   "name": "Lapis deep",
+   "hex": "#13244D",
+   "use": "Border ring; dark grounds",
+   "cmyk": null,
+   "spot": null,
+   "status": "proposed"
+  },
+  {
+   "role": "gold",
+   "name": "Smalti gold",
+   "hex": "#C79A3B",
+   "use": "The tile being set; foil; never text",
+   "cmyk": null,
+   "spot": null,
+   "status": "proposed"
+  },
+  {
+   "role": "mortar",
+   "name": "Lime mortar",
+   "hex": "#D7D9D4",
+   "use": "Light ground; mortar shows through the joints",
+   "cmyk": null,
+   "spot": null,
+   "status": "proposed"
+  },
+  {
+   "role": "marble",
+   "name": "Marble",
+   "hex": "#F3F4F1",
+   "use": "Paper and the reversed mark",
+   "cmyk": null,
+   "spot": null,
+   "status": "proposed"
+  },
+  {
+   "role": "tufa",
+   "name": "Tufa",
+   "hex": "#2F2D2B",
+   "use": "Text, dark grounds, one-ink black",
+   "cmyk": null,
+   "spot": null,
+   "status": "proposed"
+  }
+ ],
+ "unit": {
+  "name": "u",
+  "viewbox_units": 1,
+  "defined_by": "disc radius / 60"
+ },
+ "type": {
+  "display": {
+   "family": "Alegreya",
+   "fallback": [
+    "Palatino Linotype",
+    "Palatino",
+    "Book Antiqua",
+    "Georgia"
+   ],
+   "license": "OFL-1.1",
+   "use": "report titles, plate titles"
+  },
+  "body": {
+   "family": "Alegreya",
+   "fallback": [
+    "Palatino Linotype",
+    "Palatino",
+    "Georgia"
+   ],
+   "license": "OFL-1.1",
+   "use": "reports, running text"
+  },
+  "ui": {
+   "family": "Alegreya Sans",
+   "fallback": [
+    "Gill Sans",
+    "Gill Sans MT",
+    "Calibri"
+   ],
+   "license": "OFL-1.1",
+   "use": "labels, captions, interface"
+  },
+  "wordmark": {
+   "family": "Alegreya Sans SC",
+   "style": "Medium",
+   "version": "Version 2.003",
+   "license": "OFL-1.1",
+   "outlined": true,
+   "modifications": "respaced {'TE': 50, 'ES': 74, 'SS': 70, 'SE': 74, 'ER': 72, 'RA': 38}; A without bar plus 92-unit tile turned 14 deg"
+  },
+  "descriptor": {
+   "family": "Alegreya Sans SC",
+   "style": "Regular",
+   "version": "Version 2.003",
+   "license": "OFL-1.1",
+   "outlined": true,
+   "modifications": "tracking +80; set to the measure of the name"
+  }
+ },
+ "theme": {
+  "display_font": "Alegreya",
+  "reading_font": "Alegreya",
+  "ui_font": "Alegreya Sans",
+  "fallback_serif": "Palatino Linotype, Palatino, Book Antiqua, Georgia, serif",
+  "fallback_sans": "Gill Sans, Gill Sans MT, Calibri, sans-serif",
+  "colors": {
+   "ink": "#1F3B7A",
+   "text": "#2F2D2B",
+   "paper": "#F3F4F1",
+   "accent": "#C79A3B",
+   "rule": "#D7D9D4",
+   "dark": "#13244D"
+  }
+ },
+ "model": {
+  "R": 60,
+  "T": 7.0,
+  "F": 7.0,
+  "G": 1.5,
+  "N": 42,
+  "S": 0.1,
+  "socket_deg": -45,
+  "lift": 1.15,
+  "lift_turn_deg": 14,
+  "joint_floor_px": 1.0,
+  "print_joint_mm": 0.2
+ },
+ "clear_space": {
+  "unit": "disc diameter D",
+  "ideal": 0.25,
+  "minimum": 0.125,
+  "measured_from": "ink"
+ },
+ "tiers": {
+  "full": {
+   "min_disc_px": 96,
+   "joint_u": 1.5
+  },
+  "simplified": {
+   "min_disc_px": 48,
+   "joint_u": 2.6
+  },
+  "micro": {
+   "min_disc_px": 16,
+   "joint_u": 8.0
+  }
+ },
+ "min_sizes": [
+  {
+   "file": "Symbol, full",
+   "px": 96,
+   "mm": 16,
+   "measured": "disc diameter",
+   "mm_status": "proposed"
+  },
+  {
+   "file": "Symbol, simplified",
+   "px": 48,
+   "mm": 10,
+   "measured": "disc diameter",
+   "mm_status": "proposed"
+  },
+  {
+   "file": "Symbol, micro",
+   "px": 16,
+   "mm": 5,
+   "measured": "disc diameter",
+   "mm_status": "proposed"
+  },
+  {
+   "file": "Horizontal lockup",
+   "px": 96,
+   "mm": 18,
+   "measured": "disc diameter",
+   "mm_status": "proposed"
+  }
+ ],
+ "variants": {
+  "negative": {
+   "optical_delta": "joints +0.3u",
+   "reason": "light glass on a dark ground closes the mortar lines"
+  }
+ },
+ "files": {
+  "masters/tessera_appicon-background_1024_lapis.svg": {
+   "role": "icon",
+   "reason": "background layer of an adaptive icon: a full-bleed square by design"
+  },
+  "masters/tessera_appicon-foreground_1024_marble.svg": {
+   "role": "icon",
+   "targets": [
+    "material",
+    "android",
+    "maskable"
+   ]
+  },
+  "masters/tessera_lockup_horizontal-negative_marble.svg": {
+   "role": "negative",
+   "mark": "lockup-horizontal",
+   "min_size": 96,
+   "optical_variant": {
+    "of": "tessera_lockup_horizontal_lapis.svg",
+    "max_delta": 0.3,
+    "reason": "the symbol inside uses the reversed tiles with opened joints"
+   }
+  },
+  "masters/tessera_lockup_horizontal-one-color_tufa.svg": {
+   "role": "one-color",
+   "mark": "lockup-horizontal",
+   "min_size": 96
+  },
+  "masters/tessera_lockup_horizontal_lapis.svg": {
+   "role": "master",
+   "mark": "lockup-horizontal",
+   "min_size": 96
+  },
+  "masters/tessera_lockup_stacked_lapis.svg": {
+   "role": "master",
+   "mark": "lockup-stacked",
+   "min_size": 168
+  },
+  "masters/tessera_name_wordmark_tufa.svg": {
+   "role": "master",
+   "mark": "name"
+  },
+  "masters/tessera_symbol_full-foil_gold.svg": {
+   "mark": "symbol-full",
+   "min_size": 96,
+   "micro": "masters/tessera_symbol_micro_lapis.svg",
+   "role": "one-color"
+  },
+  "masters/tessera_symbol_full-negative_marble.svg": {
+   "mark": "symbol-full",
+   "min_size": 96,
+   "micro": "masters/tessera_symbol_micro_lapis.svg",
+   "role": "negative",
+   "optical_variant": {
+    "of": "tessera_symbol_full_lapis.svg",
+    "max_delta": 0.3,
+    "reason": "joints opened by 0.3u for light glass on a dark ground"
+   }
+  },
+  "masters/tessera_symbol_full-one-color_tufa.svg": {
+   "mark": "symbol-full",
+   "min_size": 96,
+   "micro": "masters/tessera_symbol_micro_lapis.svg",
+   "role": "one-color"
+  },
+  "masters/tessera_symbol_full_lapis.svg": {
+   "mark": "symbol-full",
+   "min_size": 96,
+   "micro": "masters/tessera_symbol_micro_lapis.svg",
+   "role": "master"
+  },
+  "masters/tessera_symbol_micro-negative_marble.svg": {
+   "mark": "symbol-micro",
+   "min_size": 16,
+   "role": "negative",
+   "optical_variant": {
+    "of": "tessera_symbol_micro_lapis.svg",
+    "max_delta": 0.3,
+    "reason": "joints opened by 0.3u for light glass on a dark ground"
+   }
+  },
+  "masters/tessera_symbol_micro-one-color_tufa.svg": {
+   "mark": "symbol-micro",
+   "min_size": 16,
+   "role": "one-color"
+  },
+  "masters/tessera_symbol_micro_lapis.svg": {
+   "mark": "symbol-micro",
+   "min_size": 16,
+   "role": "master"
+  },
+  "masters/tessera_symbol_simplified-foil_gold.svg": {
+   "mark": "symbol-simplified",
+   "min_size": 48,
+   "micro": "masters/tessera_symbol_micro_lapis.svg",
+   "role": "one-color"
+  },
+  "masters/tessera_symbol_simplified-negative_marble.svg": {
+   "mark": "symbol-simplified",
+   "min_size": 48,
+   "micro": "masters/tessera_symbol_micro_lapis.svg",
+   "role": "negative",
+   "optical_variant": {
+    "of": "tessera_symbol_simplified_lapis.svg",
+    "max_delta": 0.3,
+    "reason": "joints opened by 0.3u for light glass on a dark ground"
+   }
+  },
+  "masters/tessera_symbol_simplified-one-color_tufa.svg": {
+   "mark": "symbol-simplified",
+   "min_size": 48,
+   "micro": "masters/tessera_symbol_micro_lapis.svg",
+   "role": "one-color"
+  },
+  "masters/tessera_symbol_simplified_lapis.svg": {
+   "mark": "symbol-simplified",
+   "min_size": 48,
+   "micro": "masters/tessera_symbol_micro_lapis.svg",
+   "role": "master"
+  }
+ }
+}

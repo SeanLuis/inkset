@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lido Brava · Identity manual · v1.1</title>
+<meta name="generator" content="Inkset build_manual.py">
+<style>
+@page {
+  size: A4;
+  margin: 23mm 18mm 21mm 18mm;
+  @top-left { content: "Lido Brava"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; font-weight: 700; color: #0A6EBD; }
+  @top-right { content: "Identity manual"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; }
+  @bottom-left { content: "Identity manual · 1.1"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: top; padding-top: 5mm; }
+  @bottom-right { content: counter(page) " / " counter(pages); font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: top; padding-top: 5mm; font-variant-numeric: tabular-nums; }
+}
+@page cover {
+  margin: 0;
+  @top-left { content: none; } @top-right { content: none; }
+  @bottom-left { content: none; } @bottom-right { content: none; }
+}
+@page contents { @top-right { content: "Contents"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch01 { @top-right { content: "01  Choose a file"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch02 { @top-right { content: "02  Recognize the mark"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch03 { @top-right { content: "03  Mark type and independence of its parts"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch04 { @top-right { content: "04  Construction and optics"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch05 { @top-right { content: "05  Clear space"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch06 { @top-right { content: "06  Minimum sizes and responsive set"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch07 { @top-right { content: "07  Colour"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch08 { @top-right { content: "08  Typography"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch09 { @top-right { content: "09  Co-branding"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch10 { @top-right { content: "10  Applications"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch11 { @top-right { content: "11  Misuse"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch12 { @top-right { content: "12  Exceptions"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch13 { @top-right { content: "13  Production, files and changes"; font-family: "Barlow", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+:root {
+  --ink: #0A6EBD; --paper: #F2F6F7; --accent: #F4C21B; --text: color-mix(in oklab, #0A6EBD 28%, #141414); --head: #0A6EBD;
+  --muted: color-mix(in oklab, color-mix(in oklab, #0A6EBD 28%, #141414) 62%, white);
+  --rule: color-mix(in oklab, #0A6EBD 24%, white);
+  --hair: color-mix(in oklab, #0A6EBD 12%, white);
+  --tint: color-mix(in oklab, #F2F6F7 55%, white);
+}
+html {
+  font-family: "Barlow", "Arial", sans-serif; font-size: 9.5pt; line-height: 1.45; color: var(--text);
+  font-kerning: normal; font-variant-numeric: lining-nums; hyphens: auto;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; text-rendering: geometricPrecision;
+}
+body { margin: 0; counter-reset: figure; }
+h1, h2, h3, h4 { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; color: var(--head); break-after: avoid; }
+h3 { font-size: 11.5pt; line-height: 1.25; margin: 7mm 0 2mm; }
+h4 { font-size: 9.5pt; margin: 5mm 0 1.5mm; }
+p, ul, ol, blockquote, pre { max-width: 122mm; }
+p { margin: 0 0 3mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin: 0 0 1.2mm; }
+li::marker { color: var(--ink); }
+strong { font-weight: 700; color: var(--head); }
+a { color: inherit; text-decoration: underline; text-decoration-thickness: 0.4pt; text-underline-offset: 1.6pt; text-decoration-color: var(--rule); }
+code, .file-ref, pre {
+  font-family: "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 0.86em;
+}
+code { background: var(--tint); padding: 0.1em 0.3em; border-radius: 1.5pt; }
+.file-ref { font-weight: 600; color: var(--head); white-space: nowrap; }
+code { hyphens: none; }
+td code, th code { white-space: nowrap; }
+pre { background: var(--tint); padding: 3mm 4mm; white-space: pre-wrap; break-inside: avoid; }
+pre code { background: none; padding: 0; }
+blockquote { margin: 4mm 0 5mm; padding: 2.5mm 4mm; border-left: 2pt solid var(--ink); background: var(--tint); break-inside: avoid; }
+blockquote p:last-child { margin-bottom: 0; }
+hr { border: 0; border-top: 0.5pt solid var(--rule); margin: 6mm 0; }
+table {
+  width: 100%; border-collapse: collapse; margin: 3mm 0 7mm; font-size: 8.2pt; line-height: 1.35;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th { text-align: left; font-weight: 700; color: var(--head); border-bottom: 0.9pt solid var(--ink); padding: 0 3mm 1.6mm 0; vertical-align: bottom; }
+td { border-bottom: 0.4pt solid var(--hair); padding: 1.7mm 3mm 1.7mm 0; vertical-align: top; }
+th:last-child, td:last-child { padding-right: 0; }
+figure { margin: 4mm 0 7mm; break-inside: avoid; counter-increment: figure; }
+figure img { display: block; width: 100%; max-width: 100%; max-height: 170mm; height: auto; object-fit: contain; object-position: left top; }
+figcaption { font-size: 7.8pt; line-height: 1.4; color: var(--muted); margin-top: 2.2mm; max-width: 122mm; }
+figcaption::before { content: "Figure " counter(figure) "\2003"; font-weight: 700; color: var(--head); }
+img { max-width: 100%; }
+
+/* Cover */
+.cover {
+  page: cover; box-sizing: border-box; width: 210mm; height: 297mm; overflow: hidden;
+  padding: 22mm 20mm 20mm; display: flex; flex-direction: column;
+  background: #0A6EBD; color: #F2F6F7; break-after: page;
+}
+.cover .mark { width: 44mm; height: auto; display: block; }
+.cover .titles { margin-top: auto; }
+.cover .brand { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 40pt; line-height: 1.02; font-weight: 700; letter-spacing: -0.015em; margin: 0; color: #F2F6F7; }
+.cover .doc-title { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 17pt; line-height: 1.2; margin: 3mm 0 0; font-weight: 400; color: #F2F6F7; }
+.cover .meta { display: flex; gap: 10mm; font-size: 8.5pt; margin-top: 9mm; padding-top: 3mm; border-top: 0.8pt solid #F2F6F7; font-variant-numeric: tabular-nums; }
+.cover .meta b { display: block; font-weight: 700; }
+.cover .use { font-size: 8.5pt; line-height: 1.45; max-width: 118mm; margin-top: 7mm; }
+.cover .use strong { color: inherit; }
+
+/* Contents and chapters */
+.contents { page: contents; break-after: page; }
+.chapter { break-before: page; }
+.chapter.flow { break-before: auto; margin-top: 12mm; }
+.chapter-head { border-top: 1.4pt solid var(--ink); padding-top: 2.6mm; margin: 0 0 9mm; break-inside: avoid; break-after: avoid; }
+.flow .chapter-head { margin-bottom: 6mm; }
+.flow .chapter-no { margin-bottom: 3mm; }
+.chapter-no { display: block; font-size: 8.5pt; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); font-variant-numeric: tabular-nums; margin-bottom: 7mm; }
+.chapter-head h2 { font-size: 24pt; line-height: 1.08; letter-spacing: -0.012em; margin: 0; max-width: 150mm; }
+.about { max-width: 122mm; margin: 0 0 10mm; font-size: 10.5pt; line-height: 1.45; }
+.toc { list-style: none; padding: 0; margin: 0; max-width: none; }
+.toc li { margin: 0; }
+.toc a { display: flex; align-items: baseline; gap: 4mm; text-decoration: none; padding: 2.2mm 0; border-bottom: 0.4pt solid var(--hair); font-size: 11pt; }
+.toc .n { width: 9mm; font-size: 8.5pt; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+.toc .t { flex: 1; color: var(--head); }
+.toc .p { font-variant-numeric: tabular-nums; color: var(--muted); }
+@font-face { font-family: "Barlow"; src: local("Barlow"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "Barlow"; src: local("Barlow"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Barlow"; src: local("Barlow"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Barlow Condensed"; src: local("Barlow Condensed"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "Barlow Condensed"; src: local("Barlow Condensed"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "Barlow Condensed"; src: local("Barlow Condensed"); font-weight: 600; font-style: normal; }
+
+</style>
+</head>
+<body>
+<section class="cover"><img class="mark" src="masters/lidobrava_symbol_reversed_tile_v1.1.svg" alt="Lido Brava mark"><div class="titles"><h1 class="brand">Lido Brava</h1><p class="doc-title">Identity manual</p><div class="meta"><div><b>Edition</b>1.1</div><div><b>Contents</b>13 chapters</div><div><b>Built</b>2026-12-10</div></div><div class="use"><p><strong>Intended use.</strong> For the city's sports department, sign makers, printers and the app team who apply the Lido Brava identity on signs, print, merchandise and screens. Edition 1.1, December 2026. The identity owner is the Lido Brava manager (role); send exceptions to that role. Lido Brava is a fictional seawater pool, built as an example for Inkset. Every rule below states a value, a unit, the edge it is measured from and the file it applies to.</p></div></div></section>
+<section class="contents" id="contents"><div class="chapter-head"><span class="chapter-no">Identity manual</span><h2>Contents</h2></div><ol class="toc"><li><a href="#choose-a-file"><span class="n">01</span><span class="t">Choose a file</span><span class="p">3</span></a></li>
+<li><a href="#recognize-the-mark"><span class="n">02</span><span class="t">Recognize the mark</span><span class="p">4</span></a></li>
+<li><a href="#mark-type-and-independence-of-its-parts"><span class="n">03</span><span class="t">Mark type and independence of its parts</span><span class="p">5</span></a></li>
+<li><a href="#construction-and-optics"><span class="n">04</span><span class="t">Construction and optics</span><span class="p">6</span></a></li>
+<li><a href="#clear-space"><span class="n">05</span><span class="t">Clear space</span><span class="p">8</span></a></li>
+<li><a href="#minimum-sizes-and-responsive-set"><span class="n">06</span><span class="t">Minimum sizes and responsive set</span><span class="p">9</span></a></li>
+<li><a href="#colour"><span class="n">07</span><span class="t">Colour</span><span class="p">11</span></a></li>
+<li><a href="#typography"><span class="n">08</span><span class="t">Typography</span><span class="p">13</span></a></li>
+<li><a href="#co-branding"><span class="n">09</span><span class="t">Co-branding</span><span class="p">15</span></a></li>
+<li><a href="#applications"><span class="n">10</span><span class="t">Applications</span><span class="p">16</span></a></li>
+<li><a href="#misuse"><span class="n">11</span><span class="t">Misuse</span><span class="p">17</span></a></li>
+<li><a href="#exceptions"><span class="n">12</span><span class="t">Exceptions</span><span class="p">19</span></a></li>
+<li><a href="#production-files-and-changes"><span class="n">13</span><span class="t">Production, files and changes</span><span class="p">20</span></a></li></ol></section>
+<section class="chapter" style="page: ch01"><header class="chapter-head"><span class="chapter-no">01</span><h2 id="choose-a-file">Choose a file</h2></header>
+<p>Pick a file from this table. Nobody redraws the mark or builds a new lockup. Names follow <code>brand_role_variant_colour_size_version.svg</code>. All files are in <span class="file-ref">masters/</span>. The machine-readable twin is <span class="file-ref">brand.json</span>.</p>
+<table>
+<thead><tr><th>I need</th><th>File</th><th>Minimum and grounds</th></tr></thead>
+<tbody>
+<tr><td>Name and symbol, everyday</td><td><code>lidobrava_lockup-horizontal_positive_blue_v1.1.svg</code></td><td>24 px or 7 mm tall. Tile White, white, light photo</td></tr>
+<tr><td>The same on a dark or coloured field</td><td><code>lidobrava_lockup-horizontal_reversed_tile_v1.1.svg</code></td><td>24 px or 7 mm tall. Lido Blue, Deep End, Lifeguard Red, dark photo</td></tr>
+<tr><td>A narrow or square space</td><td><code>lidobrava_lockup-two-line_positive_blue_v1.1.svg</code></td><td>32 px or 9 mm tall. As above</td></tr>
+<tr><td>A centred format (cap, bag)</td><td><code>lidobrava_lockup-stacked_reversed_tile_v1.1.svg</code></td><td>Symbol 48 px or 14 mm tall. Red, Blue, Deep End</td></tr>
+<tr><td>The symbol alone</td><td><code>lidobrava_symbol_positive_blue_v1.1.svg</code></td><td>32 px tall. Below that, the micro</td></tr>
+<tr><td>The symbol below 32 px</td><td><code>lidobrava_symbol-micro_positive_blue_16px_v1.1.svg</code></td><td>16 px, crisp on whole pixels</td></tr>
+<tr><td>One paint only</td><td><code>lidobrava_*_onecolor_black_v1.1.svg</code></td><td>As the lockup. White or light grounds</td></tr>
+<tr><td>App icon, single layer</td><td><code>lidobrava_appicon_unmasked_blue_1024px_v1.1.svg</code></td><td>Supplied unmasked</td></tr>
+<tr><td>App icon, Android layers</td><td><code>lidobrava_appicon-foreground_reversed_tile_1024px_v1.1.svg</code></td><td>Background layer: flat #0A6EBD</td></tr>
+</tbody>
+</table>
+<p><strong>Delivery matrix.</strong> Every file is version 1.1.</p>
+<table>
+<thead><tr><th>File family</th><th>Medium</th><th>Colour mode</th></tr></thead>
+<tbody>
+<tr><td>positive and reversed lockups</td><td>screen, offset, enamel</td><td>sRGB; CMYK and spot proposed</td></tr>
+<tr><td>stacked reversed</td><td>silicone, screen-print</td><td>single paint</td></tr>
+<tr><td>one-colour</td><td>stamps, engraving, any single ink</td><td>single paint</td></tr>
+<tr><td>micro, app icons</td><td>screen</td><td>sRGB</td></tr>
+</tbody>
+</table>
+</section>
+<section class="chapter" style="page: ch02"><header class="chapter-head"><span class="chapter-no">02</span><h2 id="recognize-the-mark">Recognize the mark</h2></header>
+<figure><img src="sheets/01-explore.svg" alt="Three routes and the obvious answer, with route A selected" style="width: 1440px"><figcaption>Three routes and the obvious answer, with route A selected</figcaption></figure>
+<p>The symbol is a pool ladder seen from the water. Two rails rise out of the pool, crook outward over the edge and come down onto the deck. The coping, the stone edge of the pool, runs behind them and is cut either side of each rail, so the rails visibly pass in front of it and over it. Two rungs stand in the water below. The coping does the work a wave would do: it says "pool edge" without a cliché.</p>
+<p>The name is <strong>LIDO BRAVA</strong>: two words, set in capitals in the drawn name. In running text, write "Lido Brava". The drawn name is an outline file, never typed. Alt text: <code>Lido Brava</code> for any lockup. For the symbol alone, use <code>Lido Brava</code> when it is the only identifier, and <code>alt=""</code> when the name is already next to it as text.</p>
+</section>
+<section class="chapter" style="page: ch03"><header class="chapter-head"><span class="chapter-no">03</span><h2 id="mark-type-and-independence-of-its-parts">Mark type and independence of its parts</h2></header>
+<p>Lido Brava is a combination mark. The symbol and the name are separate drawings, and each may appear alone:</p>
+<ul>
+<li><strong>Symbol alone:</strong> app icon, avatar, wayfinding pictograms (the ladder doubles as the "pool access" sign on site), and any place where the name is already in text nearby.</li>
+<li><strong>Name alone:</strong> never as a logo. Use a lockup. In text, type "Lido Brava" in the reading face.</li>
+<li><strong>Lockups:</strong> horizontal is the primary. Two-line is for narrow or square spaces. Stacked is for centred formats.</li>
+</ul>
+</section>
+<section class="chapter" style="page: ch04"><header class="chapter-head"><span class="chapter-no">04</span><h2 id="construction-and-optics">Construction and optics</h2></header>
+<figure><img src="sheets/02-construction.svg" alt="Construction of the symbol on its unit grid, with the measurement table" style="width: 1440px"><figcaption>Construction of the symbol on its unit grid, with the measurement table</figcaption></figure>
+<p>Origin is the top-left corner of the ink box, x to the right, y down, 1u = 1 viewBox unit. The ink box is a 32 × 32u square and the viewBox is tight to the ink. Every straight edge is on a whole unit, so the master is on-pixel at 32 px.</p>
+<table>
+<thead><tr><th>Feature</th><th>Value</th><th>Measured from</th></tr></thead>
+<tbody>
+<tr><td>Rail, rung and coping thickness (R)</td><td>3u</td><td>edge to edge</td></tr>
+<tr><td>Rail centrelines</td><td>x 10.5 and 21.5 (8u of water between the rails)</td><td>origin</td></tr>
+<tr><td>Crooks</td><td>centreline radius 3.5u (outer 5u, inner 2u), centres (7, 5) and (25, 5), turning outward</td><td>origin</td></tr>
+<tr><td>Deck anchors</td><td>centrelines x 3.5 and 28.5, standing on the coping</td><td>origin</td></tr>
+<tr><td>Coping</td><td>band y 10–13, running 2u beyond the anchors on each side</td><td>origin</td></tr>
+<tr><td>Coping cuts</td><td>1u either side of each rail; the middle piece floats behind the rails</td><td>the rail edge</td></tr>
+<tr><td>Rungs</td><td>centrelines y 19.5 and 26.5 (7u pitch), in the water</td><td>origin</td></tr>
+<tr><td>Name in the horizontal lockup</td><td>cap line on the coping top (y 10), baseline on the underside of the first rung (y 21): cap height 11u, centred on the symbol</td><td>symbol ink top</td></tr>
+<tr><td>Gap, symbol to name</td><td>6u (2R) from the end of the coping to the L</td><td>coping end</td></tr>
+</tbody>
+</table>
+<blockquote>
+<p>The construction grid is for large-format rebuilds and audits. For everything else, use the files in "Choose a file".</p>
+</blockquote>
+</section>
+<section class="chapter" style="page: ch05"><header class="chapter-head"><span class="chapter-no">05</span><h2 id="clear-space">Clear space</h2></header>
+<figure><img src="sheets/04-lockups-clearspace.svg" alt="Three lockups with ideal and minimum clear space, and the minimum-size table" style="width: 1440px"><figcaption>Three lockups with ideal and minimum clear space, and the minimum-size table</figcaption></figure>
+<p>X is R, one rail of the symbol (3u). Because R is part of the mark, it scales with any reproduction.</p>
+<table>
+<thead><tr><th>Value</th><th>Multiple of X</th><th>X is</th><th>Measured from</th></tr></thead>
+<tbody>
+<tr><td>Ideal</td><td>3R (9u, the hook's outer diameter)</td><td>one rail width</td><td>the ink, every side</td></tr>
+<tr><td>Minimum</td><td>1R (3u)</td><td>same</td><td>the ink, every side; only where the ideal cannot fit</td></tr>
+</tbody>
+</table>
+<p>The SVG files have no built-in padding. The layout provides the clear space.</p>
+</section>
+<section class="chapter" style="page: ch06"><header class="chapter-head"><span class="chapter-no">06</span><h2 id="minimum-sizes-and-responsive-set">Minimum sizes and responsive set</h2></header>
+<figure><img src="sheets/03-refine-reduce.svg" alt="Reduction ladder, micro drawing on its pixel grid, reversed optical variant and print ladder" style="width: 1440px"><figcaption>Reduction ladder, micro drawing on its pixel grid, reversed optical variant and print ladder</figcaption></figure>
+<table>
+<thead><tr><th>File or lockup</th><th>Screen minimum</th><th>Print minimum</th><th>Below that, use</th><th>Evidence</th></tr></thead>
+<tbody>
+<tr><td>Symbol</td><td>32 px tall</td><td>9 mm (proposed)</td><td>the micro drawing</td><td>Ladder render at 1×: the 1u coping cuts fill in at 24 px and the ladder becomes a cross</td></tr>
+<tr><td>Symbol, micro</td><td>16 px tall</td><td>5 mm (proposed)</td><td>nothing smaller</td><td>16 px pixel-grid render</td></tr>
+<tr><td>Horizontal lockup</td><td>24 px tall</td><td>7 mm (proposed)</td><td>the symbol alone</td><td>Render at 1×; print pending</td></tr>
+<tr><td>Two-line lockup</td><td>32 px tall</td><td>9 mm (proposed)</td><td>the horizontal lockup</td><td>Render at 1×; print pending</td></tr>
+<tr><td>Stacked lockup</td><td>48 px symbol height</td><td>14 mm (proposed)</td><td>the symbol alone</td><td>Render at 1×; silicone test pending</td></tr>
+</tbody>
+</table>
+<p>The micro is a separate drawing, not a scaled master. On a 16 px grid it keeps both crooks, the deck ends of the coping, the 1 px cuts and two rungs, and drops the middle coping piece. Every edge lands on a whole pixel at 16 px. Between 16 and 31 px the micro scales and is crisp only at 16 px. Use the master at 32 px and above.</p>
+<p>The reversed files are drawn, not inverted. Their rails, rungs and coping are 2.82u instead of 3u (−6 %); centrelines stay, so the cuts and counters open slightly and the name uses the Medium cut, because light on Deep End spreads and looks heavier at the same geometry.</p>
+</section>
+<section class="chapter" style="page: ch07"><header class="chapter-head"><span class="chapter-no">07</span><h2 id="colour">Colour</h2></header>
+<figure><img src="sheets/05-colour-value.svg" alt="Colour roles with contrast ratios, and the value matrix" style="width: 1440px"><figcaption>Colour roles with contrast ratios, and the value matrix</figcaption></figure>
+<p><strong>Value matrix.</strong> Choose the mark colour by how light or dark the ground is.</p>
+<table>
+<thead><tr><th>Ground</th><th>File</th><th>Colour</th><th>Not allowed</th></tr></thead>
+<tbody>
+<tr><td>White, Tile White</td><td>positive</td><td>Lido Blue (4.85:1 on Tile White)</td><td>Lane Yellow, Grout</td></tr>
+<tr><td>Light (light photo, Grout, pale sky)</td><td>positive or one-colour</td><td>Deep End</td><td>Lido Blue on Grout (3.5:1 is too weak for the name)</td></tr>
+<tr><td>Medium (Lido Blue, Lifeguard Red)</td><td>reversed</td><td>Tile White (4.85:1 on Blue, 3.94:1 on Red)</td><td>Blue on Red (1.2:1), Red on Blue</td></tr>
+<tr><td>Dark (Deep End, dark photo)</td><td>reversed</td><td>Tile White (13.4:1)</td><td>Lido Blue on Deep End (2.75:1)</td></tr>
+<tr><td>Lane Yellow</td><td>positive or one-colour</td><td>Deep End (8.7:1)</td><td>Tile White (1.5:1), Lifeguard Red</td></tr>
+<tr><td>Photo</td><td>positive or reversed, chosen where the mark sits</td><td>the ground under the mark decides</td><td>busy detail under the mark: put it on a flat field</td></tr>
+</tbody>
+</table>
+<p>Logo-on-colour contrast: at least 3:1 between the mark and the ground directly under it (WCAG 2.2, 1.4.11, non-text graphics). Text of the reading face needs 4.5:1.</p>
+<p><strong>Colour spec.</strong></p>
+<table>
+<thead><tr><th>Role</th><th>sRGB hex</th><th>CMYK (profile)</th><th>Spot</th><th>Reference artefact per medium</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Lido Blue: mark, app icon field</td><td>#0A6EBD</td><td>95 50 0 0 (FOGRA39, proposed)</td><td>PANTONE 2186 C (proposed)</td><td>Screen: this hex. Print: approved press proof, pending</td><td>Proposed</td></tr>
+<tr><td>Deep End: signs, text, dark fields</td><td>#0B2A4A</td><td>100 75 30 45 (proposed)</td><td>PANTONE 2965 C (proposed)</td><td>Enamel: RAL sample to be chosen against the proof</td><td>Proposed</td></tr>
+<tr><td>Tile White: ground, reversed mark</td><td>#F2F6F7</td><td>3 0 1 0 or paper white</td><td>n.a.</td><td>Paper white on print</td><td>Proposed</td></tr>
+<tr><td>Lifeguard Red: safety, caps</td><td>#E23B2E</td><td>0 85 80 0 (proposed)</td><td>PANTONE 7625 C (proposed)</td><td>Silicone: supplier colour chip, pending</td><td>Proposed</td></tr>
+<tr><td>Lane Yellow: highlights</td><td>#F4C21B</td><td>0 22 95 0 (proposed)</td><td>PANTONE 123 C (proposed)</td><td>Enamel and vinyl: supplier sample</td><td>Proposed</td></tr>
+<tr><td>Grout: rules, tables</td><td>#C9D3D8</td><td>20 8 8 0 (proposed)</td><td>n.a.</td><td>Screen only for now</td><td>Proposed</td></tr>
+</tbody>
+</table>
+<p>Red is reserved for safety notices and swim caps. A red Lido Brava mark on a white ground reads as a warning.</p>
+</section>
+<section class="chapter" style="page: ch08"><header class="chapter-head"><span class="chapter-no">08</span><h2 id="typography">Typography</h2></header>
+<figure><img src="sheets/06-typography.svg" alt="Type specimen and role table" style="width: 1440px"><figcaption>Type specimen and role table</figcaption></figure>
+<p>Barlow Condensed is used for signs, numbers and labels; Barlow for paragraphs and screen text. Both are by Jeremy Tribby and released under the SIL Open Font License 1.1, version 1.408, from <a href="https://github.com/google/fonts/tree/main/ofl/barlowcondensed">github.com/google/fonts</a>. The OFL allows use and redistribution with the licence. Barlow's forms come from Californian highway and transit lettering, which suits an outdoor municipal facility read from a distance.</p>
+<table>
+<thead><tr><th>Text role</th><th>Family, style and weight</th><th>Size / leading / unit</th><th>Spacing and width</th><th>Verified fallback</th></tr></thead>
+<tbody>
+<tr><td>Sign heading</td><td>Barlow Condensed SemiBold, capitals</td><td>cap height ≥ 60 mm on signs</td><td>+1 %</td><td>Arial Narrow Bold (wider: check line length)</td></tr>
+<tr><td>Timetable</td><td>Barlow Condensed Medium, capitals</td><td>32 / 40 px; 80 mm cap on the lane board</td><td>+2 %</td><td>Arial Narrow</td></tr>
+<tr><td>Screen heading</td><td>Barlow SemiBold</td><td>28 / 34 px</td><td>0</td><td>Arial Bold</td></tr>
+<tr><td>Body</td><td>Barlow Regular</td><td>18 / 28 px, 60–70 characters a line</td><td>0</td><td>Arial</td></tr>
+<tr><td>Label</td><td>Barlow Condensed SemiBold, capitals</td><td>14 / 18 px</td><td>+8 %</td><td>Arial Narrow Bold</td></tr>
+</tbody>
+</table>
+<p>The name in the lockups is an outline drawn from Barlow Condensed SemiBold and re-spaced: tracking +26/1000, word space −64/1000, pairs LI −10, AV +6, VA +6, RA −4. Typed in the font, the name comes out looser and loses its alignment to the coping and the first rung. Always use the file.</p>
+</section>
+<section class="chapter" style="page: ch09"><header class="chapter-head"><span class="chapter-no">09</span><h2 id="co-branding">Co-branding</h2></header>
+<p>With the city council or a sponsor:</p>
+<ul>
+<li>Use the horizontal lockup.</li>
+<li>Match <strong>visual weight</strong>, not width. Set the partner logo so its cap height or main mass equals the Lido Brava name's cap height (11u at lockup scale, 34 % of the symbol).</li>
+<li>Align both to the same baseline.</li>
+<li>Separate the two with a Grout vertical rule, keeping a gap of at least the ideal clear space (3R) on each side.</li>
+<li>Lido Brava sits on the left when the pool is the host; the council on the left on council-wide material.</li>
+<li>State the relationship in text ("A City of Brava facility").</li>
+<li>Test with the longest partner name before approving a layout.</li>
+</ul>
+</section>
+<section class="chapter" style="page: ch10"><header class="chapter-head"><span class="chapter-no">10</span><h2 id="applications">Applications</h2></header>
+<figure><img src="sheets/08-applications.svg" alt="Entrance sign, swim cap, wristband, lane timetable and app icon" style="width: 1440px"><figcaption>Entrance sign, swim cap, wristband, lane timetable and app icon</figcaption></figure>
+<table>
+<thead><tr><th>Piece</th><th>Size</th><th>File</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Entrance sign</td><td>2400 × 600 mm enamel, Deep End</td><td>lockup-horizontal reversed</td><td>Lockup height 300 mm (half the panel), name cap 103 mm; a Lane Yellow panel shows the water temperature</td></tr>
+<tr><td>Swim cap</td><td>silicone, one paint</td><td>lockup-stacked reversed</td><td>White on Lifeguard Red; print test pending</td></tr>
+<tr><td>Wristband</td><td>250 × 25 mm, Lido Blue</td><td>lockup-horizontal reversed</td><td>Lockup 14 mm tall, twice the minimum</td></tr>
+<tr><td>Lane timetable</td><td>1200 × 450 mm</td><td>lockup-horizontal reversed</td><td>Barlow Condensed Medium; Lane Yellow marks the session in progress</td></tr>
+<tr><td>App icon</td><td>1024 px unmasked, plus a foreground layer</td><td>appicon, appicon-foreground</td><td>Symbol 47 % of the canvas (Android 66 dp circle, 40 % maskable circle). At 40 px the symbol would be 19 px tall, so the 16 px micro is used</td></tr>
+</tbody>
+</table>
+</section>
+<section class="chapter" style="page: ch11"><header class="chapter-head"><span class="chapter-no">11</span><h2 id="misuse">Misuse</h2></header>
+<figure><img src="sheets/07-misuse.svg" alt="Ten plausible errors, each with its fix" style="width: 1440px"><figcaption>Ten plausible errors, each with its fix</figcaption></figure>
+<table>
+<thead><tr><th>Error (figure)</th><th>Why it fails</th><th>Correction</th><th>File to use</th></tr></thead>
+<tbody>
+<tr><td>01 Stretched</td><td>Changes the rails, hooks and the name's proportions</td><td>Scale both axes together</td><td>any lockup</td></tr>
+<tr><td>02 Rounded ends</td><td>The flat cuts and the coping gaps are part of the drawing; a rounded stroke fills the gaps and the rails stop passing in front of the edge</td><td>Use the file as supplied</td><td>symbol positive</td></tr>
+<tr><td>03 Micro used large</td><td>The micro has no middle coping piece; large, the rails look like goal posts</td><td>Micro only below 32 px</td><td>symbol positive</td></tr>
+<tr><td>04 Name dropped</td><td>The name's cap line belongs on the coping top; dropped, the lockup sags</td><td>Use the lockup file</td><td>lockup-horizontal</td></tr>
+<tr><td>05 Red mark</td><td>Red is reserved for safety notices</td><td>Lido Blue or Deep End</td><td>lockup-horizontal positive</td></tr>
+<tr><td>06 Outlined</td><td>Hairlines vanish at small sizes and the mark loses mass</td><td>Solid fills only</td><td>any</td></tr>
+<tr><td>07 Wave added</td><td>The coping already says pool edge; a wave makes it generic</td><td>Remove the wave</td><td>symbol positive</td></tr>
+<tr><td>08 Inside a circle</td><td>A container shrinks the mark and hides the hooks</td><td>No containers; keep the clear space</td><td>symbol positive</td></tr>
+<tr><td>09 Tilted</td><td>The rails must stand upright to read as a ladder</td><td>Always upright</td><td>any</td></tr>
+<tr><td>10 Typed name</td><td>Typed Barlow is looser and misses the coping alignment</td><td>Use the outline lockup</td><td>lockup-horizontal</td></tr>
+</tbody>
+</table>
+</section>
+<section class="chapter" style="page: ch12"><header class="chapter-head"><span class="chapter-no">12</span><h2 id="exceptions">Exceptions</h2></header>
+<p>The Lido Brava manager approves any deviation from this manual. Send a request that contains:</p>
+<ul>
+<li>the piece</li>
+<li>the rule it breaks</li>
+<li>why no standard file works</li>
+<li>a mock-up at real size</li>
+</ul>
+<p>Approved exceptions go into the change log below with the date and approver. Every January, review them for adoption into the next edition. A sign maker who meets a case not covered here stops and asks. They do not improvise.</p>
+</section>
+<section class="chapter" style="page: ch13"><header class="chapter-head"><span class="chapter-no">13</span><h2 id="production-files-and-changes">Production, files and changes</h2></header>
+<ul>
+<li><p><strong>Source:</strong> <span class="file-ref"><code>generate.py</code></span> (Python 3 standard library) writes every master, sheet and <code>brand.json</code> from one model. Type outlines are in <span class="file-ref"><code>outlines/</code></span>. They were built once from the OFL fonts with <span class="file-ref"><code>tools/build_atlas.py</code></span> and <code>examples/_tools/outline_text.py</code>, which need <code>fonttools</code> and <code>uharfbuzz</code>. Font files are not distributed here.</p></li>
+<li><p><strong>Regenerate:</strong> run <code>python3 generate.py</code>, then <code>python3 ../../plugins/inkset/scripts/check_svg.py --manifest brand.json masters/*.svg sheets/*.svg</code>. Add <code>--render</code> for the pixel probes: <code>brand.json</code> declares each file's role, family, optical variant and minimum size, so counters are judged at the size the file is allowed to be used. The contact sheets for the symbol and the micro are in <span class="file-ref">previews/</span>.</p></li>
+<li><p><strong>Checker, v1.1 run:</strong> 0 errors on 18 masters and 8 sheets, structural and render probes, with the manifest. Accepted warnings:</p>
+<table>
+<thead><tr><th>Warning</th><th>Reason it is accepted</th></tr></thead>
+<tbody>
+<tr><td>C-5 tiny segments, C-6 almost-smooth nodes in the name</td><td>These are Barlow's own small corner roundings, about 5/1000 em. They are kept exactly as the type designer drew them.</td></tr>
+<tr><td>C-11 reversed lockups differ from the positive</td><td>Declared optical variant: the rails are thinner and the name is set in the Medium cut.</td></tr>
+<tr><td>C-12 gaps under 1 px below 32 px in the master</td><td>Expected. This is why the micro takes over below 32 px.</td></tr>
+<tr><td>C-4 app-icon edges between pixels at 16–48 px</td><td>The 1024 px files are never shown that small. Small icon sizes use the micro.</td></tr>
+<tr><td>C-9 on the composite app icon</td><td>The symbol sits on its own Lido Blue field by design. The foreground layer is delivered separately.</td></tr>
+<tr><td>C-8 and C-10 on sheets</td><td>Sheets show simulated photo grounds and white panels. The layer ids <code>ground</code>, <code>guides</code>, <code>mark</code> and <code>annotations</code> are a fixed contract for animation.</td></tr>
+<tr><td>C-3 on sheet 07</td><td>Misuse 01, "Stretched", is drawn stretched on purpose.</td></tr>
+</tbody>
+</table></li>
+<li><p><strong>Pending physical tests:</strong></p>
+<ul>
+<li>press proof for every CMYK and Pantone reference</li>
+<li>enamel sign read at 10 and 30 m</li>
+<li>silicone cap print</li>
+<li>wristband print at 14 mm</li>
+<li>print minimum sizes</li>
+</ul>
+<p>Until these are done, every print value in this manual is a proposal.</p></li>
+<li><p><strong>Change log:</strong></p>
+<ul>
+<li>1.1 (December 2026): symbol redrawn after review. The 1.0 ladder (crooks turning inward onto short anchors, with a 2u "refraction" shift under a waterline) failed two tests. It read as a Hangul syllable (ㄱ over ㅂ, like 깁), and at 16–48 px the shift looked like misregistration. The ladder now crooks outward over a coping edge, and the name centres on the symbol. Before and after: <span class="file-ref">previews/before-v0-hero.png</span>, <span class="file-ref">previews/hero.png</span>. Every master was regenerated, so file names moved to <code>_v1.1</code>.</li>
+<li>1.0 (December 2026): first edition, withdrawn.</li>
+</ul>
+<p>A change to the symbol outline affects every master, sheets 01–08, the micro switch size and <code>brand.json</code>.</p></li>
+</ul>
+</section>
+</body>
+</html>

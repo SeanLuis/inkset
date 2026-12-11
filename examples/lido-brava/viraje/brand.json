@@ -1,0 +1,48 @@
+{
+  "brand": "Viraje",
+  "version": "1.0",
+  "status": "propuesta ficticia",
+  "palette": {
+    "ink": "#123C95",
+    "paper": "#F4F5E8",
+    "float": "#FF885C",
+    "black": "#000000"
+  },
+  "typography": {
+    "name": "Archivo 800 v2.001, SIL OFL 1.1",
+    "setting": "HarfBuzz kerning, tracking −28/1000 em, shear 0.21."
+  },
+  "files": {
+    "masters/viraje-symbol.svg": {
+      "role": "positive",
+      "min_size": 16
+    },
+    "masters/viraje-name.svg": {
+      "role": "positive",
+      "min_size": 20
+    },
+    "masters/viraje-lockup.svg": {
+      "role": "positive",
+      "min_size": 24
+    },
+    "masters/viraje-lockup-reversed.svg": {
+      "role": "negative",
+      "min_size": 24,
+      "optical_variant": {
+        "of": "masters/viraje-lockup.svg",
+        "max_delta": 0.66,
+        "reason": "The light tracks are 0.7 units thinner before scaling."
+      }
+    },
+    "masters/viraje-lockup-one-color.svg": {
+      "role": "one-color",
+      "min_size": 24
+    },
+    "lane-board.svg": {
+      "role": "sheet"
+    },
+    "routes.svg": {
+      "role": "sheet"
+    }
+  }
+}

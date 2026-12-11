@@ -1,0 +1,19 @@
+{
+  "brand": "KERV",
+  "status": "proposal",
+  "id_prefix": "kerv-",
+  "palette": {
+    "ink": "#000000",
+    "paper": "#FFFFFF"
+  },
+  "files": {
+    "masters/kerv-symbol.svg": {
+      "role": "one-color",
+      "min_size": 16,
+      "padding": 0
+    },
+    "symbol-study.svg": {
+      "role": "sheet"
+    }
+  }
+}

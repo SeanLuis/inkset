@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" role="img" aria-labelledby="umbralsur-title umbralsur-desc"><title id="umbralsur-title">Reduction ladder, view at 560 px wide</title><desc id="umbralsur-desc">Master and micro symbol from 12 to 48 px. At 16 px the master channel is 1.6 px; the micro channel is 2 px.</desc>
+<rect width="560" height="270" fill="#F4F6F3"/>
+<text x="20" y="30" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1F4D3F" font-weight="700">Master</text>
+<text x="20" y="140" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1F4D3F" font-weight="700">Micro</text>
+<g transform="translate(20 66) scale(0.1500) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H80V48A32 32 0 0 0 16 48V88ZM24 88V48A24 24 0 0 1 72 48V80H64V48A16 16 0 0 0 32 48V88Z"/></g>
+<g transform="translate(20 176) scale(0.1500) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H78V48A30 30 0 0 0 18 48V88ZM28 88V48A20 20 0 0 1 68 48V80H58V48A10 10 0 0 0 38 48V88Z"/></g>
+<text x="20" y="112" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">12 px</text>
+<text x="20" y="222" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">12 px</text>
+<path d="M20 232h30" stroke="#5A3E9B" stroke-width="3"/>
+<g transform="translate(102 64) scale(0.2000) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H80V48A32 32 0 0 0 16 48V88ZM24 88V48A24 24 0 0 1 72 48V80H64V48A16 16 0 0 0 32 48V88Z"/></g>
+<g transform="translate(102 174) scale(0.2000) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H78V48A30 30 0 0 0 18 48V88ZM28 88V48A20 20 0 0 1 68 48V80H58V48A10 10 0 0 0 38 48V88Z"/></g>
+<text x="102" y="112" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">16 px</text>
+<text x="102" y="222" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">16 px</text>
+<path d="M102 232h30" stroke="#5A3E9B" stroke-width="3"/>
+<g transform="translate(184 62) scale(0.2500) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H80V48A32 32 0 0 0 16 48V88ZM24 88V48A24 24 0 0 1 72 48V80H64V48A16 16 0 0 0 32 48V88Z"/></g>
+<g transform="translate(184 172) scale(0.2500) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H78V48A30 30 0 0 0 18 48V88ZM28 88V48A20 20 0 0 1 68 48V80H58V48A10 10 0 0 0 38 48V88Z"/></g>
+<text x="184" y="112" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">20 px</text>
+<text x="184" y="222" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">20 px</text>
+<path d="M184 232h30" stroke="#5A3E9B" stroke-width="3"/>
+<g transform="translate(266 60) scale(0.3000) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H80V48A32 32 0 0 0 16 48V88ZM24 88V48A24 24 0 0 1 72 48V80H64V48A16 16 0 0 0 32 48V88Z"/></g>
+<g transform="translate(266 170) scale(0.3000) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H78V48A30 30 0 0 0 18 48V88ZM28 88V48A20 20 0 0 1 68 48V80H58V48A10 10 0 0 0 38 48V88Z"/></g>
+<text x="266" y="112" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">24 px</text>
+<text x="266" y="222" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">24 px</text>
+<g transform="translate(348 56) scale(0.4000) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H80V48A32 32 0 0 0 16 48V88ZM24 88V48A24 24 0 0 1 72 48V80H64V48A16 16 0 0 0 32 48V88Z"/></g>
+<g transform="translate(348 166) scale(0.4000) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H78V48A30 30 0 0 0 18 48V88ZM28 88V48A20 20 0 0 1 68 48V80H58V48A10 10 0 0 0 38 48V88Z"/></g>
+<text x="348" y="112" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">32 px</text>
+<text x="348" y="222" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">32 px</text>
+<g transform="translate(432 48) scale(0.6000) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H80V48A32 32 0 0 0 16 48V88ZM24 88V48A24 24 0 0 1 72 48V80H64V48A16 16 0 0 0 32 48V88Z"/></g>
+<g transform="translate(432 158) scale(0.6000) translate(-8 -8)"><path fill="#1F4D3F" d="M8 88V48A40 40 0 0 1 88 48V72H78V48A30 30 0 0 0 18 48V88ZM28 88V48A20 20 0 0 1 68 48V80H58V48A10 10 0 0 0 38 48V88Z"/></g>
+<text x="432" y="112" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">48 px</text>
+<text x="432" y="222" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1F4D3F">48 px</text>
+<text x="20" y="260" font-family="'Atkinson Hyperlegible', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5A3E9B">Violet bar: the file to use. Micro below 24 px of ink width. View at 100%.</text>
+</svg>

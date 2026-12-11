@@ -1,0 +1,15 @@
+/* Tessera manual: each landscape plate gets its own portrait page, turned 90°
+   counter-clockwise (turn the book clockwise to read it), so its type prints at about 6–7 pt
+   instead of 4.5 pt. Used by: build_manual.py manual.md --theme manual-theme.css */
+figure:has(> img[src*="/sheets/"]) {
+  break-before: page; break-after: page; break-inside: avoid;
+  position: relative; height: 246mm; margin: 0;
+}
+figure:has(> img[src*="/sheets/"]) img {
+  position: absolute; top: 0; left: 0;
+  width: 236mm !important; max-width: none; max-height: none; height: auto;
+  transform-origin: top left; transform: translate(0, 236mm) rotate(-90deg);
+}
+figure:has(> img[src*="/sheets/"]) figcaption {
+  position: absolute; left: 0; bottom: 0; width: 100%;
+}

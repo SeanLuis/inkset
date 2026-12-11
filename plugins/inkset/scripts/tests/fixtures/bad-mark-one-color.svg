@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:sketch="http://www.bohemiancoding.com/sketch/ns" viewBox="0 0 120 100">
+  <!-- Generator: Sketch -->
+  <rect width="120" height="100" fill="#FFFFFF"/>
+  <g id="Layer_1" transform="scale(1.2 1)">
+    <path fill="#1A1A1A" d="M10 90V40.123456A30 30 0 0 1 70 40V90Z"/>
+    <path fill="#FFFFFF" d="M25 90V45A15 15 0 0 1 55 45V90Z"/>
+    <path fill="none" stroke="#1A1A1A" stroke-width="3" d="M75 90L80 10L85 90"/>
+  </g>
+  <path fill="#C0392B" opacity="0.8" d="M5 95H115V98H5"/>
+  <text x="10" y="20" font-size="12">ACME</text>
+</svg>

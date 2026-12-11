@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Umbral Sur · Symbol manual · 2.0</title>
+<meta name="generator" content="Inkset build_manual.py">
+<style>
+@page {
+  size: A4;
+  margin: 23mm 18mm 21mm 18mm;
+  @top-left { content: "Umbral Sur"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; font-weight: 700; color: #1F4D3F; }
+  @top-right { content: "Symbol manual"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; }
+  @bottom-left { content: "Symbol manual · 2.0"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: top; padding-top: 5mm; }
+  @bottom-right { content: counter(page) " / " counter(pages); font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: top; padding-top: 5mm; font-variant-numeric: tabular-nums; }
+}
+@page cover {
+  margin: 0;
+  @top-left { content: none; } @top-right { content: none; }
+  @bottom-left { content: none; } @bottom-right { content: none; }
+}
+@page contents { @top-right { content: "Contents"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch01 { @top-right { content: "01  Choose a file"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch02 { @top-right { content: "02  Recognise the mark"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch03 { @top-right { content: "03  Construction"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch04 { @top-right { content: "04  Variants and minimum sizes"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch05 { @top-right { content: "05  Clear space"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch06 { @top-right { content: "06  Colour"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch07 { @top-right { content: "07  Misuse"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch08 { @top-right { content: "08  Applications"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+@page ch09 { @top-right { content: "09  Delivery and changes"; font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 7.2pt; color: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white); vertical-align: bottom; padding-bottom: 5mm; } }
+:root {
+  --ink: #1F4D3F; --paper: #F4F6F3; --accent: #1F4D3F; --text: color-mix(in oklab, #1F4D3F 28%, #141414); --head: #1F4D3F;
+  --muted: color-mix(in oklab, color-mix(in oklab, #1F4D3F 28%, #141414) 62%, white);
+  --rule: color-mix(in oklab, #1F4D3F 24%, white);
+  --hair: color-mix(in oklab, #1F4D3F 12%, white);
+  --tint: color-mix(in oklab, #F4F6F3 55%, white);
+}
+html {
+  font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 9.5pt; line-height: 1.45; color: var(--text);
+  font-kerning: normal; font-variant-numeric: lining-nums; hyphens: auto;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; text-rendering: geometricPrecision;
+}
+body { margin: 0; counter-reset: figure; }
+h1, h2, h3, h4 { font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; color: var(--head); break-after: avoid; }
+h3 { font-size: 11.5pt; line-height: 1.25; margin: 7mm 0 2mm; }
+h4 { font-size: 9.5pt; margin: 5mm 0 1.5mm; }
+p, ul, ol, blockquote, pre { max-width: 122mm; }
+p { margin: 0 0 3mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin: 0 0 1.2mm; }
+li::marker { color: var(--ink); }
+strong { font-weight: 700; color: var(--head); }
+a { color: inherit; text-decoration: underline; text-decoration-thickness: 0.4pt; text-underline-offset: 1.6pt; text-decoration-color: var(--rule); }
+code, .file-ref, pre {
+  font-family: "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 0.86em;
+}
+code { background: var(--tint); padding: 0.1em 0.3em; border-radius: 1.5pt; }
+.file-ref { font-weight: 600; color: var(--head); white-space: nowrap; }
+code { hyphens: none; }
+td code, th code { white-space: nowrap; }
+pre { background: var(--tint); padding: 3mm 4mm; white-space: pre-wrap; break-inside: avoid; }
+pre code { background: none; padding: 0; }
+blockquote { margin: 4mm 0 5mm; padding: 2.5mm 4mm; border-left: 2pt solid var(--ink); background: var(--tint); break-inside: avoid; }
+blockquote p:last-child { margin-bottom: 0; }
+hr { border: 0; border-top: 0.5pt solid var(--rule); margin: 6mm 0; }
+table {
+  width: 100%; border-collapse: collapse; margin: 3mm 0 7mm; font-size: 8.2pt; line-height: 1.35;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th { text-align: left; font-weight: 700; color: var(--head); border-bottom: 0.9pt solid var(--ink); padding: 0 3mm 1.6mm 0; vertical-align: bottom; }
+td { border-bottom: 0.4pt solid var(--hair); padding: 1.7mm 3mm 1.7mm 0; vertical-align: top; }
+th:last-child, td:last-child { padding-right: 0; }
+figure { margin: 4mm 0 7mm; break-inside: avoid; counter-increment: figure; }
+figure img { display: block; width: 100%; max-width: 100%; max-height: 170mm; height: auto; object-fit: contain; object-position: left top; }
+figcaption { font-size: 7.8pt; line-height: 1.4; color: var(--muted); margin-top: 2.2mm; max-width: 122mm; }
+figcaption::before { content: "Figure " counter(figure) "\2003"; font-weight: 700; color: var(--head); }
+img { max-width: 100%; }
+
+/* Cover */
+.cover {
+  page: cover; box-sizing: border-box; width: 210mm; height: 297mm; overflow: hidden;
+  padding: 22mm 20mm 20mm; display: flex; flex-direction: column;
+  background: #1F4D3F; color: #F4F6F3; break-after: page;
+}
+.cover .mark { width: 44mm; height: auto; display: block; }
+.cover .titles { margin-top: auto; }
+.cover .brand { font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 40pt; line-height: 1.02; font-weight: 700; letter-spacing: -0.015em; margin: 0; color: #F4F6F3; }
+.cover .doc-title { font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", "Arial", sans-serif; font-size: 17pt; line-height: 1.2; margin: 3mm 0 0; font-weight: 400; color: #F4F6F3; }
+.cover .meta { display: flex; gap: 10mm; font-size: 8.5pt; margin-top: 9mm; padding-top: 3mm; border-top: 0.8pt solid #F4F6F3; font-variant-numeric: tabular-nums; }
+.cover .meta b { display: block; font-weight: 700; }
+.cover .use { font-size: 8.5pt; line-height: 1.45; max-width: 118mm; margin-top: 7mm; }
+.cover .use strong { color: inherit; }
+
+/* Contents and chapters */
+.contents { page: contents; break-after: page; }
+.chapter { break-before: page; }
+.chapter.flow { break-before: auto; margin-top: 12mm; }
+.chapter-head { border-top: 1.4pt solid var(--ink); padding-top: 2.6mm; margin: 0 0 9mm; break-inside: avoid; break-after: avoid; }
+.flow .chapter-head { margin-bottom: 6mm; }
+.flow .chapter-no { margin-bottom: 3mm; }
+.chapter-no { display: block; font-size: 8.5pt; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); font-variant-numeric: tabular-nums; margin-bottom: 7mm; }
+.chapter-head h2 { font-size: 24pt; line-height: 1.08; letter-spacing: -0.012em; margin: 0; max-width: 150mm; }
+.about { max-width: 122mm; margin: 0 0 10mm; font-size: 10.5pt; line-height: 1.45; }
+.toc { list-style: none; padding: 0; margin: 0; max-width: none; }
+.toc li { margin: 0; }
+.toc a { display: flex; align-items: baseline; gap: 4mm; text-decoration: none; padding: 2.2mm 0; border-bottom: 0.4pt solid var(--hair); font-size: 11pt; }
+.toc .n { width: 9mm; font-size: 8.5pt; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+.toc .t { flex: 1; color: var(--head); }
+.toc .p { font-variant-numeric: tabular-nums; color: var(--muted); }
+
+
+</style>
+</head>
+<body>
+<section class="cover"><img class="mark" src="negative.svg" alt="Umbral Sur mark"><div class="titles"><h1 class="brand">Umbral Sur</h1><p class="doc-title">Symbol manual</p><div class="meta"><div><b>Edition</b>2.0</div><div><b>Contents</b>9 chapters</div><div><b>Built</b>2026-12-10</div></div><div class="use"><p><strong>Intended use.</strong> Staff and volunteers of Umbral Sur, a fictional neighbourhood reading room, plus the sign maker and whoever runs its social accounts. This edition covers the symbol only; the name is set in text beside it. Updated by the room's design lead. Fictional case for the Inkset plugin.</p></div></div></section>
+<section class="contents" id="contents"><div class="chapter-head"><span class="chapter-no">Symbol manual</span><h2>Contents</h2></div><div class="about"><p><strong>The brief in one line.</strong> A person on the pavement recognises the entrance, and a follower finds the programme from a 40 px avatar. The two arcs are two successive doorways; the stepped feet on the right are the step from one room into the next.</p></div><ol class="toc"><li><a href="#choose-a-file"><span class="n">01</span><span class="t">Choose a file</span><span class="p">3</span></a></li>
+<li><a href="#recognise-the-mark"><span class="n">02</span><span class="t">Recognise the mark</span><span class="p">4</span></a></li>
+<li><a href="#construction"><span class="n">03</span><span class="t">Construction</span><span class="p">5</span></a></li>
+<li><a href="#variants-and-minimum-sizes"><span class="n">04</span><span class="t">Variants and minimum sizes</span><span class="p">6</span></a></li>
+<li><a href="#clear-space"><span class="n">05</span><span class="t">Clear space</span><span class="p">7</span></a></li>
+<li><a href="#colour"><span class="n">06</span><span class="t">Colour</span><span class="p">8</span></a></li>
+<li><a href="#misuse"><span class="n">07</span><span class="t">Misuse</span><span class="p">9</span></a></li>
+<li><a href="#applications"><span class="n">08</span><span class="t">Applications</span><span class="p">10</span></a></li>
+<li><a href="#delivery-and-changes"><span class="n">09</span><span class="t">Delivery and changes</span><span class="p">11</span></a></li></ol></section>
+<section class="chapter" style="page: ch01"><header class="chapter-head"><span class="chapter-no">01</span><h2 id="choose-a-file">Choose a file</h2></header>
+<table>
+<thead><tr><th>I need</th><th>File</th><th>Size, background and condition</th></tr></thead>
+<tbody>
+<tr><td>The symbol on paper or a light wall</td><td><span class="file-ref">symbol.svg</span></td><td>Ink width 24 px or more on screen. Bookcloth green on index-card white</td></tr>
+<tr><td>The symbol on bookcloth green</td><td><span class="file-ref">negative.svg</span></td><td>Optical variant with thinner bands. Never recolour <code>symbol.svg</code> instead</td></tr>
+<tr><td>One ink: stamp, photocopy, laser engraving</td><td><span class="file-ref">one-color.svg</span></td><td>Black or any single ink on a light ground</td></tr>
+<tr><td>An avatar or favicon smaller than 24 px of ink</td><td><span class="file-ref">symbol-micro.svg</span></td><td>Wider band and channel, so each stays at least 2 px at 16 px</td></tr>
+<tr><td>To change a measurement</td><td><span class="file-ref">generate.py</span></td><td>Edit the MODEL block, regenerate everything, rerun the checks</td></tr>
+<tr><td>Values for code or another tool</td><td><span class="file-ref">brand.json</span></td><td>Palette, unit, clear space, minimum sizes, file roles</td></tr>
+</tbody>
+</table>
+</section>
+<section class="chapter" style="page: ch02"><header class="chapter-head"><span class="chapter-no">02</span><h2 id="recognise-the-mark">Recognise the mark</h2></header>
+<p>Two concentric arches stand on a common base. The right foot of each arch stops short, and the outer one stops higher, so the pair reads as a step through two doorways. That step is the feature to protect. A copy that evens out the feet, fills the channel or rotates the mark has lost it.</p>
+</section>
+<section class="chapter" style="page: ch03"><header class="chapter-head"><span class="chapter-no">03</span><h2 id="construction">Construction</h2></header>
+<figure><img src="construction.svg" alt="Two concentric arches on a 4-unit grid with radii, band, channel and step dimensions" style="width: 960px"><figcaption>Two concentric arches on a 4-unit grid with radii, band, channel and step dimensions</figcaption></figure>
+<p>The grid is for audits and large-format rebuilds, such as a cut-metal sign. Everyone else uses the files above and never redraws the mark.</p>
+<table>
+<thead><tr><th>Element</th><th>Value</th><th>Measured from</th></tr></thead>
+<tbody>
+<tr><td>Module u</td><td>4 master units</td><td>—</td></tr>
+<tr><td>Centre of all four semicircles</td><td>(48, 48)</td><td>Master origin, top left</td></tr>
+<tr><td>Outer radii</td><td>10u and 6u</td><td>Centre</td></tr>
+<tr><td>Band thickness and channel width</td><td>2u each</td><td>Edge to edge, radially</td></tr>
+<tr><td>Right feet, outer and inner</td><td>4u and 2u above the base</td><td>Base line y = 88</td></tr>
+<tr><td>Ink box</td><td>(8, 8) to (88, 88)</td><td>The delivered SVG is cropped to it</td></tr>
+</tbody>
+</table>
+<p>To rebuild a join, start at (8, 88), rise to (8, 48) and draw the radius-40 semicircle to (88, 48). Drop to y = 72 and return 8 units. Rise along x = 80, then follow the radius-32 arc back. At each join the radius is horizontal and the straight is vertical, so the curve meets the stem with no kink.</p>
+</section>
+<section class="chapter" style="page: ch04"><header class="chapter-head"><span class="chapter-no">04</span><h2 id="variants-and-minimum-sizes">Variants and minimum sizes</h2></header>
+<figure><img src="reductions.svg" alt="Master and micro symbol from 12 to 48 px" style="width: 560px"><figcaption>Master and micro symbol from 12 to 48 px</figcaption></figure>
+<table>
+<thead><tr><th>File</th><th>Use when the ink width is</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td><code>symbol.svg</code></td><td>24 px or more; 8 mm or more in print (pending a print proof)</td><td>At 16 px the 2u channel is only 1.6 px and its edges blur</td></tr>
+<tr><td><code>symbol-micro.svg</code></td><td>12 to 23 px</td><td>Band and channel widen from 8 to 10 units, so each stays at 2 px at 16 px</td></tr>
+<tr><td><code>negative.svg</code></td><td>Any size on a dark ground</td><td>Each inner radius moves out by 0.5 units, because light ink on dark spreads</td></tr>
+</tbody>
+</table>
+<p>View the ladder at 560 px wide and 100% zoom, so one SVG unit equals one CSS pixel. The 8 mm print minimum is a proposal. Confirm it with a proof on the final paper and process before it becomes a rule.</p>
+</section>
+<section class="chapter" style="page: ch05"><header class="chapter-head"><span class="chapter-no">05</span><h2 id="clear-space">Clear space</h2></header>
+<figure><img src="clearspace.svg" alt="Ideal, minimum and too-tight clear space measured from the ink" style="width: 720px"><figcaption>Ideal, minimum and too-tight clear space measured from the ink</figcaption></figure>
+<ul>
+<li><strong>Ideal:</strong> keep 2u (one band) of empty space on every side, measured from the ink.</li>
+<li><strong>Minimum:</strong> 1u, for crowded interfaces only, such as a toolbar or a dense footer.</li>
+<li>The clean SVG stops at the ink. The component that holds it must add the clear space; at 40 px of ink, add 4 px per side for the ideal.</li>
+</ul>
+</section>
+<section class="chapter" style="page: ch06"><header class="chapter-head"><span class="chapter-no">06</span><h2 id="colour">Colour</h2></header>
+<table>
+<thead><tr><th>Role</th><th>sRGB</th><th>Contrast on index-card white</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td>Bookcloth green · ink</td><td><code>#1F4D3F</code></td><td>8.8:1</td><td>The mark, text, plaque and avatar grounds</td></tr>
+<tr><td>Index-card white · paper</td><td><code>#F4F6F3</code></td><td>—</td><td>Light grounds and the negative mark</td></tr>
+<tr><td>Date-stamp violet · annotation</td><td><code>#5A3E9B</code></td><td>7.4:1</td><td>Guides and callouts on sheets only, never the mark</td></tr>
+<tr><td>One ink</td><td><code>#000000</code></td><td>19.3:1</td><td>Stamps, photocopies, engraving</td></tr>
+</tbody>
+</table>
+<p><strong>By background value:</strong> on white or a light ground, use <code>symbol.svg</code>. On bookcloth green or any dark ground, use <code>negative.svg</code>. On a mid-value ground or a busy photo, place the mark on a flat paper or ink panel first. The CMYK and spot equivalents need a printed swatch approved on the final stock, so they are not specified yet.</p>
+<p>The sheets are set in Atkinson Hyperlegible (SIL OFL), chosen for a reading room whose users include people with low vision. They fall back to Segoe UI, Helvetica Neue or Arial. The delivery includes no font files.</p>
+</section>
+<section class="chapter" style="page: ch07"><header class="chapter-head"><span class="chapter-no">07</span><h2 id="misuse">Misuse</h2></header>
+<figure><img src="misuse.svg" alt="Six common errors, each with the file or rule that fixes it" style="width: 900px"><figcaption>Six common errors, each with the file or rule that fixes it</figcaption></figure>
+<p>Every error has a fix: scale uniformly; use <code>symbol.svg</code> instead of a filled channel; use <code>one-color.svg</code> instead of an outline; put the mark on ink or paper only; keep the feet pointing down; and never use the annotation violet for the mark.</p>
+<p><strong>Exceptions.</strong> Ask the design lead before any use these pages do not cover. An approved exception goes into the change log below with its date, the piece and the reason, so the next person can find the precedent.</p>
+</section>
+<section class="chapter" style="page: ch08"><header class="chapter-head"><span class="chapter-no">08</span><h2 id="applications">Applications</h2></header>
+<figure><img src="applications.svg" alt="Entrance plaque and circular avatar on bookcloth green" style="width: 640px"><figcaption>Entrance plaque and circular avatar on bookcloth green</figcaption></figure>
+<p>The plaque is 440 × 156 units with a 72-unit negative mark. The text block starts 28 units right of the mark and is left-aligned. On the 140-unit avatar the mark is 70 units, half the diameter, so a 48 px avatar still gives 24 px of ink. That is the master's minimum, so no micro file is needed at that size.</p>
+</section>
+<section class="chapter" style="page: ch09"><header class="chapter-head"><span class="chapter-no">09</span><h2 id="delivery-and-changes">Delivery and changes</h2></header>
+<table>
+<thead><tr><th>File</th><th>Medium</th><th>Minimum</th><th>Background</th><th>Version</th></tr></thead>
+<tbody>
+<tr><td>symbol.svg</td><td>Screen, print</td><td>24 px / 8 mm (proposal)</td><td>Paper</td><td>2.0</td></tr>
+<tr><td>negative.svg</td><td>Screen, print</td><td>24 px / 8 mm (proposal)</td><td>Ink</td><td>2.0</td></tr>
+<tr><td>symbol-micro.svg</td><td>Screen</td><td>12 px</td><td>Paper</td><td>2.0</td></tr>
+<tr><td>one-color.svg</td><td>Stamp, photocopy, engraving</td><td>Proof pending</td><td>Light</td><td>2.0</td></tr>
+</tbody>
+</table>
+<p><strong>Pending physical tests:</strong> the print minimum, the plaque material and reading distance, and the CMYK and spot matches. None of these has been checked on a real sample.</p>
+<p><strong>Change log.</strong> 2.0: palette taken from the brief (bookcloth, index card, date stamp) instead of a generic cream and terracotta; micro and optical negative variants; sheet captions generated from the model; misuse page; <code>brand.json</code>. 1.0: first edition.</p>
+</section>
+</body>
+</html>

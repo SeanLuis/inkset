@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T21:45:19+00:00",
+  "title": "Design System: Inkset",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Press Ink",
+        "canonical": "oklch(15.4% 0.003 248)",
+        "tonalRamp": [
+          "oklch(15% 0.003 248)",
+          "oklch(26% 0.003 248)",
+          "oklch(38% 0.003 248)",
+          "oklch(49% 0.003 248)",
+          "oklch(61% 0.003 248)",
+          "oklch(72% 0.003 248)",
+          "oklch(84% 0.003 248)",
+          "oklch(95% 0.003 248)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Sheet Paper",
+        "canonical": "oklch(96.3% 0.005 106.5)",
+        "tonalRamp": [
+          "oklch(15% 0.005 106.5)",
+          "oklch(26% 0.005 106.5)",
+          "oklch(38% 0.005 106.5)",
+          "oklch(49% 0.005 106.5)",
+          "oklch(61% 0.005 106.5)",
+          "oklch(72% 0.005 106.5)",
+          "oklch(84% 0.005 106.5)",
+          "oklch(95% 0.005 106.5)"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "Construction Blue",
+        "canonical": "oklch(55.2% 0.247 266)",
+        "tonalRamp": [
+          "oklch(15% 0.247 266)",
+          "oklch(26% 0.247 266)",
+          "oklch(38% 0.247 266)",
+          "oklch(49% 0.247 266)",
+          "oklch(61% 0.247 266)",
+          "oklch(72% 0.247 266)",
+          "oklch(84% 0.247 266)",
+          "oklch(95% 0.247 266)"
+        ]
+      },
+      "blue-deep": {
+        "role": "primary",
+        "displayName": "Pressed Blue",
+        "canonical": "oklch(49% 0.241 265.7)",
+        "tonalRamp": [
+          "oklch(15% 0.241 265.7)",
+          "oklch(26% 0.241 265.7)",
+          "oklch(38% 0.241 265.7)",
+          "oklch(49% 0.241 265.7)",
+          "oklch(61% 0.241 265.7)",
+          "oklch(72% 0.241 265.7)",
+          "oklch(84% 0.241 265.7)",
+          "oklch(95% 0.241 265.7)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "oklch(41.6% 0.007 264.5)",
+        "tonalRamp": [
+          "oklch(15% 0.007 264.5)",
+          "oklch(26% 0.007 264.5)",
+          "oklch(38% 0.007 264.5)",
+          "oklch(49% 0.007 264.5)",
+          "oklch(61% 0.007 264.5)",
+          "oklch(72% 0.007 264.5)",
+          "oklch(84% 0.007 264.5)",
+          "oklch(95% 0.007 264.5)"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Fog",
+        "canonical": "oklch(78.9% 0.009 121.7)",
+        "tonalRamp": [
+          "oklch(15% 0.009 121.7)",
+          "oklch(26% 0.009 121.7)",
+          "oklch(38% 0.009 121.7)",
+          "oklch(49% 0.009 121.7)",
+          "oklch(61% 0.009 121.7)",
+          "oklch(72% 0.009 121.7)",
+          "oklch(84% 0.009 121.7)",
+          "oklch(95% 0.009 121.7)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "rgba(11, 12, 13, 0.16)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headlines; the blue band runs larger, the One model band smaller."
+      },
+      "title-large": {
+        "displayName": "Title Large",
+        "purpose": "The eight step names in the method list."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Worked-example names; wide cases scale up to 6rem."
+      },
+      "title-small": {
+        "displayName": "Title Small",
+        "purpose": "Install column heads and the Limits heading."
+      },
+      "body-large": {
+        "displayName": "Body Large",
+        "purpose": "Section ledes, 38 to 52ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text, 34 to 52ch."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Navigation, link rows, install notes, skill descriptions."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Copy buttons and the film play label."
+      },
+      "label": {
+        "displayName": "Label (mono)",
+        "purpose": "Commands, captions, size labels, step numerals, measured notes."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "The only easing in the system: fast out, long settle."
+      },
+      {
+        "name": "state",
+        "value": ".3s",
+        "purpose": "Copy button background change."
+      },
+      {
+        "name": "control",
+        "value": ".5s",
+        "purpose": "Play disc scale on hover."
+      },
+      {
+        "name": "image",
+        "value": "1.2s",
+        "purpose": "Case and film image scale on hover (1.01 to 1.02)."
+      },
+      {
+        "name": "entrance",
+        "value": "1.1s",
+        "purpose": "Hero headline and body rise 18px from a 6px blur; body delayed .25s. Disabled under reduced motion."
+      },
+      {
+        "name": "draw",
+        "value": "1.4s",
+        "purpose": "Construction guides draw by stroke-dash, staggered .15s to 1.84s; the mark inks in at 2.1s."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "960px"
+      },
+      {
+        "name": "sm",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Install Line",
+      "kind": "custom",
+      "refersTo": "install-line",
+      "description": "The primary action: one command in an ink bar with a blue Copy button attached.",
+      "html": "<div class=\"ds-install\"><code>/plugin marketplace add SeanLuis/inkset</code><button class=\"ds-copy\" type=\"button\">Copy</button></div>",
+      "css": ".ds-install { display: flex; align-items: stretch; max-width: 34rem; background: var(--ink, #0B0C0D); color: var(--paper, #F3F3EF); } .ds-install code { flex: 1; min-width: 0; padding: 1rem 1.15rem; font: 400 .95rem/1.4 ui-monospace, 'SF Mono', Menlo, Consolas, monospace; white-space: nowrap; overflow-x: auto; } .ds-copy { flex: none; min-width: 6.5rem; padding: 0 1.25rem; border: 0; border-radius: 0; cursor: pointer; background: var(--blue, #2E5BFF); color: #fff; font: 800 .95rem/1 Archivo, system-ui, sans-serif; letter-spacing: -.01em; transition: background-color .3s cubic-bezier(.16,1,.3,1); } .ds-copy:hover { background: #1F47E6; } .ds-copy:focus-visible { outline: 3px solid var(--blue, #2E5BFF); outline-offset: 3px; } .ds-copy:active { background: var(--paper, #F3F3EF); color: var(--ink, #0B0C0D); }"
+    },
+    {
+      "name": "Copy Button",
+      "kind": "button",
+      "refersTo": "button-copy",
+      "description": "Square blue block; hover deepens, success turns paper with ink text for 1.8s.",
+      "html": "<div class=\"ds-copyrow\"><button class=\"ds-copy-btn\" type=\"button\">Copy</button><button class=\"ds-copy-btn is-done\" type=\"button\">Copied</button></div>",
+      "css": ".ds-copyrow { display: inline-flex; background: var(--ink, #0B0C0D); padding: .5rem; gap: .5rem; } .ds-copy-btn { min-width: 6.5rem; padding: 1rem 1.25rem; border: 0; border-radius: 0; cursor: pointer; background: var(--blue, #2E5BFF); color: #fff; font: 800 .95rem/1 Archivo, system-ui, sans-serif; letter-spacing: -.01em; transition: background-color .3s cubic-bezier(.16,1,.3,1); } .ds-copy-btn:hover { background: #1F47E6; } .ds-copy-btn:focus-visible { outline: 3px solid var(--blue, #2E5BFF); outline-offset: 3px; } .ds-copy-btn.is-done { background: var(--paper, #F3F3EF); color: var(--ink, #0B0C0D); }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "nav-link",
+      "description": "Inherits text colour, 1px underline that thickens on hover; external links carry a drawn arrow.",
+      "html": "<p class=\"ds-links\"><a href=\"#\">All install options</a><a href=\"#\">Read the source on GitHub<svg class=\"ds-arrow\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M3 9 9 3M4 3h5v5\"/></svg></a></p>",
+      "css": ".ds-links { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; margin: 0; font: 400 1rem/1.55 Archivo, system-ui, sans-serif; color: var(--ink, #0B0C0D); } .ds-links a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; } .ds-links a:hover { text-decoration-thickness: 2px; } .ds-links a:focus-visible { outline: 3px solid var(--blue, #2E5BFF); outline-offset: 3px; } .ds-arrow { display: inline-block; width: .7em; height: .7em; margin-left: .3em; vertical-align: .05em; fill: none; stroke: currentColor; stroke-width: 1.6; }"
+    },
+    {
+      "name": "Top Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Wordmark left at 28px, plain section links right, underline only on hover.",
+      "html": "<header class=\"ds-top\"><span class=\"ds-brand\">Inkset</span><nav class=\"ds-nav\"><a href=\"#\">Method</a><a href=\"#\">Work</a><a href=\"#\">Skills</a><a href=\"#\">Install</a><a href=\"#\">GitHub<svg class=\"ds-arrow\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M3 9 9 3M4 3h5v5\"/></svg></a></nav></header>",
+      "css": ".ds-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.25rem 2rem; background: var(--paper, #F3F3EF); color: var(--ink, #0B0C0D); } .ds-brand { font: 800 28px/1 Archivo, system-ui, sans-serif; letter-spacing: -.045em; } .ds-nav { display: flex; gap: 2rem; font: 400 1rem/1.55 Archivo, system-ui, sans-serif; } .ds-nav a { color: inherit; text-decoration: none; text-underline-offset: .2em; } .ds-nav a:hover { text-decoration: underline; } .ds-nav a:focus-visible { outline: 3px solid var(--blue, #2E5BFF); outline-offset: 3px; } .ds-arrow { display: inline-block; width: .7em; height: .7em; margin-left: .3em; vertical-align: .05em; fill: none; stroke: currentColor; stroke-width: 1.6; }"
+    },
+    {
+      "name": "Step Row",
+      "kind": "custom",
+      "refersTo": "step-numeral",
+      "description": "Method step on the 12-column grid: blue mono numeral, poster-weight name, graphite description; name turns blue on hover.",
+      "html": "<ol class=\"ds-steps\"><li><span class=\"ds-n\">03</span><h3>Grid</h3><p>A dimensioned construction from one model of constants. Every guide has a reason.</p></li><li><span class=\"ds-n\">04</span><h3>Refine</h3><p>Curves, terminals and counters are judged at usage size.</p></li></ol>",
+      "css": ".ds-steps { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink, #0B0C0D); background: var(--paper, #F3F3EF); color: var(--ink, #0B0C0D); font: 400 1.125rem/1.55 Archivo, system-ui, sans-serif; } .ds-steps li { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 1.5rem; align-items: baseline; padding: 1.75rem 0; border-bottom: 1px solid rgba(11, 12, 13, .16); } .ds-n { grid-column: 1 / 2; font: 400 .95rem/1 ui-monospace, 'SF Mono', Menlo, Consolas, monospace; color: var(--blue, #2E5BFF); } .ds-steps h3 { grid-column: 2 / 7; margin: 0; font-weight: 800; font-size: 3.25rem; line-height: .92; letter-spacing: -.035em; } .ds-steps p { grid-column: 7 / 13; margin: 0; max-width: 46ch; color: var(--ink-2, #4A4C50); } .ds-steps li:hover h3 { color: var(--blue, #2E5BFF); }"
+    },
+    {
+      "name": "Blue Band",
+      "kind": "card",
+      "refersTo": "band-blue",
+      "description": "The single drenched field: oversized white headline, white body, command block on ink at 22%.",
+      "html": "<section class=\"ds-blue\"><h2>Tests,<br>not taste.</h2><div><p>The SVG checker renders every mark at small sizes and writes a contact sheet.</p><code>python3 plugins/inkset/scripts/check_svg.py masters/*.svg --render</code></div></section>",
+      "css": ".ds-blue { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 1.5rem; padding: 5rem 2rem; background: var(--blue, #2E5BFF); color: #fff; font: 400 1.125rem/1.55 Archivo, system-ui, sans-serif; } .ds-blue h2 { grid-column: 1 / 7; margin: 0; font-weight: 800; font-size: 5rem; line-height: .84; letter-spacing: -.035em; } .ds-blue div { grid-column: 7 / 13; align-self: end; min-width: 0; } .ds-blue p { margin: 0; max-width: 44ch; } .ds-blue code { display: block; margin-top: 1.5rem; padding: .9rem 1rem; background: rgba(11, 12, 13, .22); color: #fff; font: 400 .82rem/1.4 ui-monospace, 'SF Mono', Menlo, Consolas, monospace; white-space: nowrap; overflow-x: auto; }"
+    },
+    {
+      "name": "Skill Index Row",
+      "kind": "custom",
+      "refersTo": "band-ink",
+      "description": "Definition list on ink: paper mono skill name with a fog prefix, fog description, paper hairlines.",
+      "html": "<dl class=\"ds-index\"><div><dt><code>new</code></dt><dd>Run a whole identity project through to the manual</dd></div><div><dt><code>logo</code></dt><dd>Create or redraw a logo and its usage files</dd></div></dl>",
+      "css": ".ds-index { margin: 0; padding: 0 2rem; background: var(--ink, #0B0C0D); border-top: 1px solid rgba(243, 243, 239, .35); } .ds-index div { display: grid; grid-template-columns: minmax(8.5rem, 32%) 1fr; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid rgba(243, 243, 239, .14); align-items: baseline; } .ds-index code { font: 400 1.25rem/1.4 ui-monospace, 'SF Mono', Menlo, Consolas, monospace; color: var(--paper, #F3F3EF); } .ds-index code::before { content: '/inkset:'; color: var(--paper-2, #B9BBB5); } .ds-index dd { margin: 0; color: var(--paper-2, #B9BBB5); font: 400 1rem/1.55 Archivo, system-ui, sans-serif; }"
+    },
+    {
+      "name": "Film Play Control",
+      "kind": "button",
+      "refersTo": "band-ink",
+      "description": "Blue disc with a white triangle and a label, bottom-left of a dimmed 16:9 poster.",
+      "html": "<div class=\"ds-film\"><button class=\"ds-play\" type=\"button\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\"><circle cx=\"48\" cy=\"48\" r=\"47\"/><path d=\"M39 31v34l27-17z\"/></svg><span>Play the film · 0:48 · sound on</span></button></div>",
+      "css": ".ds-film { position: relative; aspect-ratio: 16 / 9; max-width: 40rem; background: #000; } .ds-play { position: absolute; left: 1.5rem; bottom: 1.5rem; display: flex; align-items: center; gap: 1rem; border: 0; background: none; padding: 0; cursor: pointer; color: var(--paper, #F3F3EF); font: 800 1.1rem/1 Archivo, system-ui, sans-serif; letter-spacing: -.01em; } .ds-play svg { width: 4rem; } .ds-play circle { fill: var(--blue, #2E5BFF); transform-origin: center; transition: transform .5s cubic-bezier(.16,1,.3,1); } .ds-play path { fill: #fff; } .ds-play:hover circle { transform: scale(1.06); } .ds-play:focus-visible { outline: 3px solid var(--blue, #2E5BFF); outline-offset: 3px; }"
+    },
+    {
+      "name": "Construction Figure",
+      "kind": "custom",
+      "refersTo": "band-paper",
+      "description": "A mark drawn over its own construction: blue axis and circles draw in, then the ink mark appears. Generated from the master, never hand-drawn.",
+      "html": "<figure class=\"ds-cx\"><svg viewBox=\"-34 -50 90 74\" role=\"img\" aria-label=\"HANDOFF on its construction\"><line class=\"g ax\" x1=\"-97.66\" y1=\"69.74\" x2=\"97.66\" y2=\"-69.74\" pathLength=\"1\"/><circle class=\"g ci\" cx=\"0\" cy=\"0\" r=\"5\" pathLength=\"1\"/><circle class=\"g ci\" cx=\"0\" cy=\"0\" r=\"11\" pathLength=\"1\"/><circle class=\"g ci\" cx=\"22.14\" cy=\"-15.81\" r=\"5\" pathLength=\"1\"/><circle class=\"g ci\" cx=\"22.14\" cy=\"-15.81\" r=\"11\" pathLength=\"1\"/><circle class=\"dot\" cx=\"0\" cy=\"0\" r=\"0.7\"/><circle class=\"dot\" cx=\"22.14\" cy=\"-15.81\" r=\"0.7\"/><path class=\"mk\" d=\"M10.75 -15.18L6.96 -7.59L-1.58 -4.74A5 5 0 0 0 -4.74 1.58A5 5 0 0 0 1.58 4.74L9.17 2.21L5.38 9.8L3.48 10.44A11 11 0 0 1 -10.44 3.48A11 11 0 0 1 -3.48 -10.44Z M11.38 -0.63L15.18 -8.22L23.72 -11.07A5 5 0 0 0 26.88 -17.39A5 5 0 0 0 20.55 -20.55L12.97 -18.02L16.76 -25.61L18.66 -26.25A11 11 0 0 1 32.57 -19.29A11 11 0 0 1 25.61 -5.38Z\"/></svg><figcaption>HANDOFF. Radii 5 and 11, a 1:3 axis, cuts at 2:1.</figcaption></figure>",
+      "css": ".ds-cx { margin: 0; max-width: 28rem; background: var(--paper, #F3F3EF); } .ds-cx svg { display: block; width: 100%; height: auto; } .ds-cx .g { fill: none; stroke-width: .17; stroke-dasharray: 1; animation: ds-draw 1.4s cubic-bezier(.16,1,.3,1) backwards; } .ds-cx .ax { stroke: var(--blue, #2E5BFF); animation-delay: .15s; } .ds-cx .ci { stroke: var(--blue, #2E5BFF); animation-delay: .55s; } .ds-cx .dot { fill: var(--blue, #2E5BFF); } .ds-cx .mk { fill: var(--ink, #0B0C0D); animation: ds-ink 1.1s cubic-bezier(.16,1,.3,1) 1.6s backwards; } .ds-cx figcaption { margin-top: .5rem; text-align: right; font: 400 .8rem/1.4 ui-monospace, 'SF Mono', Menlo, Consolas, monospace; color: var(--ink-2, #4A4C50); } @keyframes ds-draw { from { stroke-dashoffset: 1; } } @keyframes ds-ink { from { opacity: 0; transform: translate(0, 1.5px); } } @media (prefers-reduced-motion: reduce) { .ds-cx .g, .ds-cx .mk { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Construction Sheet",
+    "overview": "Inkset presents itself the way an identity studio presents a mark: on a dimensioned sheet, drawn from its master geometry, with the measurements printed beside it. The page is a sequence of full-bleed bands in three grounds (paper, ink, and one drenched electric blue), set on a 12-column grid and divided by 1px rules. Type does the heavy lifting: Archivo 800 at poster scale, tightly tracked and set solid, against Archivo 400 for reading and a system monospace for anything a person would copy or measure.\n\nThe world is inherited from the Inkset promo film and stays in it. Blue is the colour of construction: the axis and circles in the hero drawing, the cut lines, the step numerals, the one word that resolves the headline, the focus ring, and a single band drenched in it. Everything else is ink on paper or paper on ink. There are no shadows, no rounded containers, no gradients and no decorative imagery; the pictures are the work itself (construction sheets and applications from the worked examples).\n\nDensity is low and the scale contrast is extreme. A section usually holds one poster headline, one lede of under 40 characters per line, and one structured block (a numbered list, a definition index, a case grid). Motion is one authored moment: the hero construction draws itself line by line and the mark inks in last.",
+    "keyCharacteristics": [
+      "Three grounds only: paper, ink, and one blue field per page.",
+      "Archivo in two weights, 400 and 800; monospace only for commands, measurements, numerals and captions.",
+      "Headings set solid (line-height 0.84 to 0.92) with negative tracking.",
+      "12-column grid inside every band; 1px rules as the only structural lines.",
+      "Flat and square: depth comes from changing ground, never from shadow.",
+      "The construction drawing is generated from the real master, never hand-drawn."
+    ],
+    "rules": [
+      {
+        "name": "The One Drenched Field Rule",
+        "body": "Blue floods one full band per page and no more. Everywhere else it is a line, a numeral, a single word or a control.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Grounds Rule",
+        "body": "Every band is paper, ink or blue. No tints, no grey cards, no gradients between them. Alternate grounds to separate sections; do not add boxes to separate content inside a band.",
+        "section": "colors"
+      },
+      {
+        "name": "The Blue Is Construction Rule",
+        "body": "Blue marks what is built or what acts: guides, cuts, numerals, the resolving word, focus, the primary control. It is never a decorative fill or a background wash behind text on paper.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "Archivo appears at 400 or 800, nothing in between. Emphasis inside body text is 800 (`strong`), never a colour change alone.",
+        "section": "typography"
+      },
+      {
+        "name": "The Set Solid Rule",
+        "body": "Every Archivo 800 heading has line-height below 1 and negative tracking. Loose-leaded display type does not belong to this world.",
+        "section": "typography"
+      },
+      {
+        "name": "The Drafting Hand Rule",
+        "body": "Monospace is reserved for what is measured, numbered or copied. Never use it for prose, headings or decoration.",
+        "section": "typography"
+      },
+      {
+        "name": "The Twelve Columns Rule",
+        "body": "Every band composes on the same 12 columns with the same gap. Asymmetric splits are expected; centred single columns are not.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "Nothing floats. If two things need separating, change the ground or draw a rule.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** build every band on paper, ink or blue, and give the page exactly one blue band.",
+      "**Do** set headings in Archivo 800 with line-height below 1 and tracking between -0.035em and -0.045em.",
+      "**Do** keep Archivo to 400 and 800, and put every command, measurement and numeral in the monospace.",
+      "**Do** separate content with 1px rules and changes of ground.",
+      "**Do** generate construction drawings and mark reductions from the master geometry, and print the real measurements beside them.",
+      "**Do** use Graphite (#4A4C50) for secondary text on paper, Fog (#B9BBB5) on ink and white on blue.",
+      "**Do** keep the primary action as an install line: command in an ink bar, blue Copy button attached.",
+      "**Do** show the work itself (construction sheets, applications) as imagery."
+    ],
+    "donts": [
+      "**Don't** add box-shadows, rounded containers or gradient fills.",
+      "**Don't** use blue as a decorative wash or as a second filled band.",
+      "**Don't** set blue text on ink; it measures 3.78:1. On ink, blue appears only as a filled shape (the play disc).",
+      "**Don't** set secondary text on the blue band in a blue tint; the build's #DCE4FF measures 4.09:1 there. Use white.",
+      "**Don't** use Archivo weights between 400 and 800, or loose-leaded display type.",
+      "**Don't** hand-edit coordinates in the inlined construction SVG; change the generator and rerun it.",
+      "**Don't** set the wordmark below 24px tall."
+    ]
+  }
+}
